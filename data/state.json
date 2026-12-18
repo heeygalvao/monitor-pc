@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T21:25:34.173Z",
-   "lastOkAt": "2026-12-18T21:25:34.173Z",
+   "fetchedAt": "2026-12-18T21:30:29.613Z",
+   "lastOkAt": "2026-12-18T21:30:29.613Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T21:25:34.173Z",
-   "errorCount": 222,
+   "fetchedAt": "2026-12-18T21:30:29.613Z",
+   "errorCount": 223,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T21:25:34.173Z",
-   "lastOkAt": "2026-12-18T21:25:34.173Z",
+   "fetchedAt": "2026-12-18T21:30:29.613Z",
+   "lastOkAt": "2026-12-18T21:30:29.613Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T21:25:34.173Z",
-   "lastOkAt": "2026-12-18T21:25:34.173Z",
+   "fetchedAt": "2026-12-18T21:30:29.613Z",
+   "lastOkAt": "2026-12-18T21:30:29.613Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T21:25:34.173Z",
-   "lastOkAt": "2026-12-18T21:25:34.173Z",
+   "fetchedAt": "2026-12-18T21:30:29.613Z",
+   "lastOkAt": "2026-12-18T21:30:29.613Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/905255"
     }
    ],
-   "similarAt": "2026-12-18T21:25:34.173Z",
+   "similarAt": "2026-12-18T21:30:29.613Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-18T21:25:34.173Z",
+   "similarAt": "2026-12-18T21:30:29.613Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,16 +297,31 @@
      "url": "https://www.kabum.com.br/produto/1071534"
     }
    ],
-   "similarAt": "2026-12-18T21:25:34.173Z",
+   "similarAt": "2026-12-18T21:30:29.613Z",
    "similarError": null
   }
  },
  "telegram": {
   "promobit": 32787,
   "pichauofertas": 56229,
-  "hardwareofertas": 65835
+  "hardwareofertas": 65836
  },
  "deals": [
+  {
+   "itemId": "gpu",
+   "channel": "hardwareofertas",
+   "postUrl": "https://t.me/hardwareofertas/65836",
+   "date": "2026-12-18T21:28:10+00:00",
+   "title": "Placa de Video MSI RTX 5060 Shadow 2X OC, 8GB, GDDR7-912-V537-037 | 8GB GDDR7 (28Gbps/128-bit), PCIe 5.0 - HDMI 2.1b, 3 x DisplayPort 2.1b",
+   "price": 3419,
+   "card": null,
+   "coupon": "ZAFADINHO10",
+   "store": "amazon",
+   "link": "https://www.amazon.com.br/dp/B09729YMPT?tag=cmdias-20&linkCode=ogi&th=1&psc=1",
+   "resolvedUrl": "https://www.amazon.com.br/dp/B09729YMPT?tag=cmdias-20&linkCode=ogi&th=1&psc=1",
+   "offerId": null,
+   "foundAt": "2026-12-18T21:30:29.613Z"
+  },
   {
    "itemId": "gpu",
    "channel": "hardwareofertas",
@@ -504,7 +519,7 @@
   "https://www.kabum.com.br/produto/1076356@3699.99": "2026-12-18T21:10:42.260Z",
   "https://www.kabum.com.br/produto/1078272@3799.99": "2026-12-18T21:20:23.989Z"
  },
- "checkedAt": "2026-12-18T21:25:34.173Z",
- "hash": "8b7056ae1424516780695d7a907838e52bfd9386",
- "lastCommitAt": "2026-12-18T21:25:34.173Z"
+ "checkedAt": "2026-12-18T21:30:29.613Z",
+ "hash": "81f39f40cff26cebca787ebef1b6f3e7479b5c42",
+ "lastCommitAt": "2026-12-18T21:30:29.613Z"
 }

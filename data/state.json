@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T21:00:49.316Z",
-   "lastOkAt": "2026-12-18T21:00:49.316Z",
+   "fetchedAt": "2026-12-18T21:05:23.524Z",
+   "lastOkAt": "2026-12-18T21:05:23.524Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T21:00:49.316Z",
-   "errorCount": 217,
+   "fetchedAt": "2026-12-18T21:05:23.524Z",
+   "errorCount": 218,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T21:00:49.316Z",
-   "lastOkAt": "2026-12-18T21:00:49.316Z",
+   "fetchedAt": "2026-12-18T21:05:23.524Z",
+   "lastOkAt": "2026-12-18T21:05:23.524Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T21:00:49.316Z",
-   "lastOkAt": "2026-12-18T21:00:49.316Z",
+   "fetchedAt": "2026-12-18T21:05:23.524Z",
+   "lastOkAt": "2026-12-18T21:05:23.524Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T21:00:49.316Z",
-   "lastOkAt": "2026-12-18T21:00:49.316Z",
+   "fetchedAt": "2026-12-18T21:05:23.524Z",
+   "lastOkAt": "2026-12-18T21:05:23.524Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1053808"
     }
    ],
-   "similarAt": "2026-12-18T21:00:49.316Z",
+   "similarAt": "2026-12-18T21:05:23.524Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-18T21:00:49.316Z",
+   "similarAt": "2026-12-18T21:05:23.524Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,16 +297,31 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-18T21:00:49.316Z",
+   "similarAt": "2026-12-18T21:05:23.524Z",
    "similarError": null
   }
  },
  "telegram": {
-  "promobit": 32786,
-  "pichauofertas": 56228,
+  "promobit": 32787,
+  "pichauofertas": 56229,
   "hardwareofertas": 65832
  },
  "deals": [
+  {
+   "itemId": "gpu",
+   "channel": "promobit",
+   "postUrl": "https://t.me/ofertasdecomputador/32787",
+   "date": "2026-12-18T21:05:12+00:00",
+   "title": "Placa de Vídeo GeForce RTX 5060 8GB Zotac 288-1N780-200Z6",
+   "price": 2716,
+   "card": null,
+   "coupon": "HTTPS",
+   "store": null,
+   "link": "https://ofertou.ai/Zzkt-Magalu",
+   "resolvedUrl": null,
+   "offerId": null,
+   "foundAt": "2026-12-18T21:05:23.524Z"
+  },
   {
    "itemId": "ssd",
    "channel": "hardwareofertas",
@@ -472,7 +487,7 @@
   "https://www.kabum.com.br/produto/1078268@3599.99": "2026-12-18T15:50:27.285Z",
   "https://www.kabum.com.br/produto/877565@3699.99": "2026-12-18T17:45:24.634Z"
  },
- "checkedAt": "2026-12-18T21:00:49.316Z",
- "hash": "43974244f9ba8b5adeb6ee1398ddeb0c0f0cc17e",
- "lastCommitAt": "2026-12-18T21:00:49.316Z"
+ "checkedAt": "2026-12-18T21:05:23.524Z",
+ "hash": "93c9560554248ed8fafe7bd6ecdf2ea23e6fd900",
+ "lastCommitAt": "2026-12-18T21:05:23.524Z"
 }

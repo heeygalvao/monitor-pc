@@ -1,6 +1,6 @@
 # 🖥️ Monitor do PC
 
-Monitor de preços das peças do PC: lê KaBuM!, Pichau e Amazon a cada ~5 min, compara Pix × cartão,
+Monitor de preços das peças do PC: lê KaBuM!, Pichau, Amazon e Mercado Livre a cada ~5 min, compara Pix × cartão,
 procura similares mais baratos na KaBuM!, varre canais públicos de promoção no Telegram atrás de
 cupons e manda alerta no Telegram (e opcionalmente WhatsApp). Tudo roda de graça, sem depender do seu computador:
 
@@ -20,6 +20,17 @@ cupons e manda alerta no Telegram (e opcionalmente WhatsApp). Tudo roda de graç
    - `TELEGRAM_BOT_TOKEN`
    - `TELEGRAM_CHAT_ID`
    - (opcional, WhatsApp) `CALLMEBOT_PHONE` e `CALLMEBOT_APIKEY`
+
+### Mercado Livre (só se for monitorar links de lá)
+O Mercado Livre não deixa robôs lerem o site e a API dele exige credenciais (grátis).
+1. Entre em **developers.mercadolivre.com.br** com sua conta → **Minhas aplicações → Criar aplicação**.
+2. Preencha nome e descrição; em *URI de redirect* coloque o endereço do painel
+   (`https://monitor-pc-mauve.vercel.app`); escopo **read** basta. Salve.
+3. Copie o **Client ID** e a **Secret Key** pros segredos do repositório (mesmo lugar do Telegram):
+   - `ML_CLIENT_ID`
+   - `ML_CLIENT_SECRET`
+
+Sem isso, links do Mercado Livre aparecem com aviso e usam ✏️ preço manual ou o preço de posts do Telegram.
 
 ### 2. Painel (Vercel) — o token do GitHub fica só no servidor
 1. Crie um token em **GitHub → Settings → Developer settings → Fine-grained tokens**:
@@ -56,6 +67,9 @@ Trocar a senha ou o token derruba todas as sessões abertas.
   no Telegram, segue o link curto (`pruuu.me`) só até descobrir pra qual produto ele aponta (sem abrir a Pichau)
   e, se for um produto que você monitora, usa o preço do post por 24h (📣 no painel). Fora das promoções,
   use ✏️ preço manual.
+- **Mercado Livre** só é lido com as credenciais da seção de configuração. O preço do anúncio vale pra Pix e
+  cartão (o Mercado Livre não costuma dar desconto no Pix). Links curtos (`meli.la`, `mercadolivre.com/sec/…`)
+  colados no painel são resolvidos pelo robô.
 - **Amazon** às vezes pede captcha; a próxima rodada costuma passar.
 - O preço no cartão da KaBuM! considera até 10x sem juros. Frete não está incluso.
 

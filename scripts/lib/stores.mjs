@@ -104,6 +104,73 @@ export async function amazon(url) {
   };
 }
 
+// ---------------- Mercado Livre (API oficial; exige credenciais de app grátis) ----------------
+// O site do Mercado Livre manda robôs pra uma tela de verificação, e a API pública passou a exigir
+// token em 2025. Com ML_CLIENT_ID/ML_CLIENT_SECRET (app de desenvolvedor, grátis) o robô pega um
+// token de aplicativo (client_credentials), sem login de usuário.
+const ML_API = 'https://api.mercadolibre.com';
+let mlToken = null;
+async function mlFetch(path) {
+  if (!mlToken) {
+    const { ML_CLIENT_ID: id, ML_CLIENT_SECRET: secret } = process.env;
+    if (!id || !secret) throw new Error('Mercado Livre precisa das credenciais ML_CLIENT_ID/ML_CLIENT_SECRET (veja o README) — enquanto isso use ✏️ preço manual');
+    const r = await fetch(`${ML_API}/oauth/token`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded', Accept: 'application/json' },
+      body: new URLSearchParams({ grant_type: 'client_credentials', client_id: id, client_secret: secret }),
+      signal: AbortSignal.timeout(15000),
+    });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.access_token) throw new Error(`Mercado Livre recusou as credenciais (${j.error || r.status})`);
+    mlToken = j.access_token;
+  }
+  const r = await fetch(`${ML_API}${path}`, { headers: { Authorization: `Bearer ${mlToken}`, Accept: 'application/json' }, signal: AbortSignal.timeout(15000) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error(`API do Mercado Livre respondeu ${r.status} (${j.message || j.error || 'erro'})`), { status: r.status });
+  return j;
+}
+
+/** MLB do anúncio (item) ou do produto de catálogo (/p/MLB…) a partir do link */
+export function mlIds(url) {
+  const u = new URL(url);
+  const catalog = u.pathname.match(/\/p\/(MLB\d+)/i)?.[1]?.toUpperCase() || null;
+  const fromQuery = (u.searchParams.get('item_id') || u.searchParams.get('wid') || '').match(/MLB-?(\d+)/i);
+  const fromPath = u.pathname.match(/MLB-?(\d{6,})/i);
+  const item = fromQuery ? `MLB${fromQuery[1]}` : !catalog && fromPath ? `MLB${fromPath[1]}` : null;
+  return { item, catalog };
+}
+
+export async function mercadolivre(url) {
+  const { item, catalog } = mlIds(url);
+  if (!item && !catalog) throw new Error('link do Mercado Livre sem código MLB');
+  let it = null, title = null;
+  if (item) it = await mlFetch(`/items/${item}`);
+  else {
+    const p = await mlFetch(`/products/${catalog}`);
+    title = p.name;
+    if (p.buy_box_winner?.item_id) it = await mlFetch(`/items/${p.buy_box_winner.item_id}`).catch(() => ({ ...p.buy_box_winner, title: p.name, status: 'active' }));
+    else {
+      // sem vencedor na "caixa de compra": pega o anúncio mais barato do produto
+      const list = await mlFetch(`/products/${catalog}/items`).catch(() => ({ results: [] }));
+      it = (list.results || []).sort((a, b) => a.price - b.price)[0];
+      if (!it) return { title: p.name, pix: null, card: null, installments: null, available: false, seller: null, coupon: null, image: p.pictures?.[0]?.url || null };
+    }
+  }
+  const price = +it.price;
+  if (!price) throw new Error('preço não encontrado no Mercado Livre');
+  const off = it.original_price && it.original_price > price ? Math.round((1 - price / it.original_price) * 100) : 0;
+  return {
+    title: title || it.title,
+    pix: price, // no Mercado Livre o preço anunciado vale pra Pix e cartão (parcelado sem juros quando a loja oferece)
+    card: price,
+    installments: null,
+    available: (it.status || 'active') === 'active' && it.available_quantity !== 0,
+    seller: it.seller_id ? `vendedor ${it.seller_id}` : null,
+    coupon: off ? { text: `${off}% off sobre ${it.original_price.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}` } : null,
+    image: it.thumbnail || it.pictures?.[0]?.url || null,
+  };
+}
+
 // ---------------- Qualquer outra loja: tenta JSON-LD ----------------
 export async function generic(url) {
   const html = await fetchText(url);
@@ -123,7 +190,7 @@ export async function generic(url) {
   };
 }
 
-const HANDLERS = { kabum, pichau, amazon };
+const HANDLERS = { kabum, pichau, amazon, mercadolivre };
 
 export async function scrapeOffer(url) {
   const store = storeOf(url);

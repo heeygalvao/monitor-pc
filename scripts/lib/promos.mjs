@@ -33,7 +33,7 @@ export function matches(text, matchers) {
 // Encurtadores que levam direto pra loja. Seguimos só o redirecionamento (cabeçalho Location),
 // sem nunca abrir a página da loja.
 const STORE_HOST = /(^|\.)(pichau\.com\.br|kabum\.com\.br|amazon\.com\.br|terabyteshop\.com\.br|mercadolivre\.com\.br)$/i;
-export const SHORTENER_HOST = /(^|\.)(pruuu\.me|ofertou\.ai|eioferta\.com\.br|amzn\.to|link\.amazon|meli\.la|bit\.ly|tinyurl\.com)$/i;
+export const SHORTENER_HOST = /(^|\.)(pruuu\.me|ofertou\.ai|eioferta\.com\.br|amzn\.to|link\.amazon|meli\.la|mercadolivre\.com|bit\.ly|tinyurl\.com)$/i;
 
 function storeUrlInside(u) {
   // links de afiliado costumam carregar o destino num parâmetro (ued=, url=, u=, destination=)
@@ -81,6 +81,12 @@ export function productKey(url) {
     if (kab) return `kabum:${kab[1]}`;
     const asin = u.pathname.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
     if (asin) return `amazon:${asin[1].toUpperCase()}`;
+    if (/mercadoli/.test(host)) {
+      const cat = u.pathname.match(/\/p\/(MLB\d+)/i);
+      if (cat) return `ml:${cat[1].toUpperCase()}`;
+      const it = (u.searchParams.get('item_id') || u.searchParams.get('wid') || u.pathname).match(/MLB-?(\d{6,})/i);
+      if (it) return `ml:MLB${it[1]}`;
+    }
     return host + u.pathname.replace(/\/+$/, '').toLowerCase();
   } catch {
     return null;

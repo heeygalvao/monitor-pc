@@ -53,6 +53,14 @@ function fmtOffer(o) {
 // ---------------------------------------------------------------- 0) Canais de promoção (Telegram)
 // Lido ANTES das lojas: se um post for exatamente de um produto monitorado (link resolvido),
 // o preço do post serve de fonte quando a loja bloqueia o robô (ex.: Pichau).
+// Links encurtados colados no painel (amzn.to, meli.la, mercadolivre.com/sec…): resolve só o redirecionamento
+for (const item of config.items || []) for (const off of item.offers || []) {
+  try {
+    if (!SHORTENER_HOST.test(new URL(off.url).hostname)) continue;
+    const r = await resolveLink(off.url);
+    if (r) { console.log(`↪ ${off.url} → ${r}`); off.url = r; }
+  } catch {}
+}
 const offerByKey = new Map();
 for (const item of config.items || []) for (const off of item.offers || []) offerByKey.set(productKey(off.url), { item, off });
 const DEAL_TTL_MS = 24 * 3600 * 1000;

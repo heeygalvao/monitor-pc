@@ -64,3 +64,8 @@ Trocar a senha ou o token derruba todas as sessões abertas.
 DRY_RUN=1 node scripts/scrape.mjs   # não envia alertas
 python3 -m http.server 8765         # e abra http://localhost:8765/dashboard/?local
 ```
+
+## Onde ficam os dados
+
+- `main`: código e a lista de peças (`data/config.json`, editada pelo painel).
+- `dados`: preços (`data/state.json`) e histórico (`data/history.json`), gravados pelo robô a cada rodada. Assim os commits automáticos não poluem o `main`.

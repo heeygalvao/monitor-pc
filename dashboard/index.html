@@ -184,7 +184,7 @@ function guessRepo() {
   return null;
 }
 
-let config, state, history, configSha;
+let config, state, history, configSha, settingsLoaded = false;
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const brl = (n) => (n == null || !isFinite(n) ? '—' : n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }));
@@ -487,8 +487,12 @@ $('#dlgItem').addEventListener('close', async () => {
 $('#btnSettings').onclick = () => {
   const f = $('#formSettings');
   f.repo.value = ls.repo; f.token.value = ls.token;
+  // só deixa editar canais/alerta se a configuração já foi carregada (senão salvaria campos vazios)
+  settingsLoaded = !!config;
   f.channels.value = (config?.settings?.telegramChannels || []).join(', ');
   f.minDrop.value = config?.settings?.minDropPercent ?? 2;
+  f.channels.disabled = f.minDrop.disabled = !settingsLoaded;
+  f.channels.placeholder = settingsLoaded ? 'promobit' : 'cole o token e salve; depois reabra para editar';
   $('#dlgSettings').showModal();
 };
 $('#dlgSettings').addEventListener('close', async () => {
@@ -500,7 +504,7 @@ $('#dlgSettings').addEventListener('close', async () => {
   const channels = f.channels.value.split(',').map((s) => s.trim().replace(/^@/, '')).filter((s) => /^[A-Za-z0-9_]{4,}$/.test(s));
   const minDrop = parseFloat(f.minDrop.value);
   const s = config?.settings || {};
-  if (config && JSON.stringify(channels) !== JSON.stringify(s.telegramChannels || []) || minDrop !== s.minDropPercent) {
+  if (settingsLoaded && config && JSON.stringify(channels) !== JSON.stringify(s.telegramChannels || []) || minDrop !== s.minDropPercent) {
     await saveConfig((c) => { c.settings = { ...(c.settings || {}), telegramChannels: channels, minDropPercent: isFinite(minDrop) ? minDrop : 2 }; }, 'configurações');
   } else { toast('Configurações salvas neste navegador.'); loadAll(); }
 });

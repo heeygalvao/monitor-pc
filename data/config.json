@@ -1,6 +1,8 @@
 {
   "settings": {
-    "telegramChannels": [],
+    "telegramChannels": [
+      "promobit"
+    ],
     "minDropPercent": 2,
     "alertOnPromoPosts": true
   },

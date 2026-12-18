@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:55:25.876Z",
-   "lastOkAt": "2026-12-18T17:55:25.876Z",
+   "fetchedAt": "2026-12-18T18:00:32.848Z",
+   "lastOkAt": "2026-12-18T18:00:32.848Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T17:55:25.876Z",
-   "errorCount": 182,
+   "fetchedAt": "2026-12-18T18:00:32.848Z",
+   "errorCount": 183,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:55:25.876Z",
-   "lastOkAt": "2026-12-18T17:55:25.876Z",
+   "fetchedAt": "2026-12-18T18:00:32.848Z",
+   "lastOkAt": "2026-12-18T18:00:32.848Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:55:25.876Z",
-   "lastOkAt": "2026-12-18T17:55:25.876Z",
+   "fetchedAt": "2026-12-18T18:00:32.848Z",
+   "lastOkAt": "2026-12-18T18:00:32.848Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:55:25.876Z",
-   "lastOkAt": "2026-12-18T17:55:25.876Z",
+   "fetchedAt": "2026-12-18T18:00:32.848Z",
+   "lastOkAt": "2026-12-18T18:00:32.848Z",
    "errorCount": 0
   }
  },
@@ -120,13 +120,6 @@
    },
    "targetAlerted": false,
    "similar": [
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - ZT-B50600H-10A",
-     "pix": 3549.99,
-     "card": 4176.46,
-     "url": "https://www.kabum.com.br/produto/1078272"
-    },
     {
      "store": "kabum",
      "title": "Placa de Vídeo MSI RTX 5060 8G VENTUS 2X OC Geforce NVIDIA, 8GB, GDDR7, 128 bits, 2535 MHz, DLSS 4, Ray Tracing - G5060-8V2C",
@@ -161,9 +154,16 @@
      "pix": 3926.9,
      "card": 4363.22,
      "url": "https://www.kabum.com.br/produto/905255"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo ASUS RTX 5060 Dual OC NVIDIA GeForce, 8GB GDDR7 - 90YV0PS0-M0NA00",
+     "pix": 3999.99,
+     "card": 4705.87,
+     "url": "https://www.kabum.com.br/produto/1052410"
     }
    ],
-   "similarAt": "2026-12-18T17:55:25.876Z",
+   "similarAt": "2026-12-18T18:00:32.848Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-18T17:55:25.876Z",
+   "similarAt": "2026-12-18T18:00:32.848Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -270,6 +270,13 @@
     },
     {
      "store": "kabum",
+     "title": "Memória Ram Samsung 8GB Ddr4 3200mhz Sodimm1.2v M471a1k43db1",
+     "pix": 419,
+     "card": 419,
+     "url": "https://www.kabum.com.br/produto/942518"
+    },
+    {
+     "store": "kabum",
      "title": "Memória Ram Keepdata 8GB Ddr4 3200mhz Dimm Desktop Para PC",
      "pix": 427.41,
      "card": 449.9,
@@ -288,23 +295,16 @@
      "pix": 448.73,
      "card": 575.29,
      "url": "https://www.kabum.com.br/produto/994702"
-    },
-    {
-     "store": "kabum",
-     "title": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
-     "pix": 449.99,
-     "card": 529.4,
-     "url": "https://www.kabum.com.br/produto/922165"
     }
    ],
-   "similarAt": "2026-12-18T17:55:25.876Z",
+   "similarAt": "2026-12-18T18:00:32.848Z",
    "similarError": null
   }
  },
  "telegram": {
-  "promobit": 32765,
+  "promobit": 32766,
   "pichauofertas": 56224,
-  "hardwareofertas": 65810
+  "hardwareofertas": 65812
  },
  "deals": [
   {
@@ -472,7 +472,7 @@
   "https://www.kabum.com.br/produto/1078268@3599.99": "2026-12-18T15:50:27.285Z",
   "https://www.kabum.com.br/produto/877565@3699.99": "2026-12-18T17:45:24.634Z"
  },
- "checkedAt": "2026-12-18T17:55:25.876Z",
- "hash": "5473ffdb83f2896cde9c5d1eb84305eef98b6b4c",
- "lastCommitAt": "2026-12-18T17:55:25.876Z"
+ "checkedAt": "2026-12-18T18:00:32.848Z",
+ "hash": "bdc65adc0ea53b11a30b7c93e873b21b385ca61a",
+ "lastCommitAt": "2026-12-18T18:00:32.848Z"
 }

@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T15:25:21.477Z",
-   "lastOkAt": "2026-12-18T15:25:21.477Z",
+   "fetchedAt": "2026-12-18T15:30:29.650Z",
+   "lastOkAt": "2026-12-18T15:30:29.650Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T15:25:21.477Z",
-   "errorCount": 152,
+   "fetchedAt": "2026-12-18T15:30:29.650Z",
+   "errorCount": 153,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -53,12 +53,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/909006",
    "itemId": "ram",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-18T15:25:21.477Z",
-   "lastOkAt": "2026-12-18T15:20:43.318Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-18T15:30:29.650Z",
+   "lastOkAt": "2026-12-18T15:30:29.650Z",
+   "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
    "title": "Memória Gamer Xpg Gammix D35 8GB, DDR4, 3200Mhz, Branco - Ax4u32008g16a-swhd35",
@@ -75,12 +75,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/512392",
    "itemId": "ram",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-18T15:25:21.477Z",
-   "lastOkAt": "2026-12-18T15:20:43.318Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-18T15:30:29.650Z",
+   "lastOkAt": "2026-12-18T15:30:29.650Z",
+   "errorCount": 0
   },
   "ram-kabum-risemode-z": {
    "title": "Memória RAM Rise Mode Z 8GB 3200MHz DDR4 CL19 Branco - RM-D4-8G-3200ZW",
@@ -97,12 +97,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/564708",
    "itemId": "ram",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-18T15:25:21.477Z",
-   "lastOkAt": "2026-12-18T15:20:43.318Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-18T15:30:29.650Z",
+   "lastOkAt": "2026-12-18T15:30:29.650Z",
+   "errorCount": 0
   }
  },
  "items": {
@@ -130,41 +130,41 @@
     {
      "store": "kabum",
      "title": "Placa de Vídeo MSI RTX 5060 8G SHADOW 2X OC Geforce NVIDIA, 8GB GDDR7, 128 bits, 2535 MHz, DLSS 4, Ray Tracing - G5060-8S2C",
-     "pix": 3799.99,
-     "card": 4470.58,
+     "pix": 3599.99,
+     "card": 4235.28,
      "url": "https://www.kabum.com.br/produto/877566"
     },
     {
      "store": "kabum",
      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, DLSS 4 - ZT-B50600H-10M",
-     "pix": 3799.99,
-     "card": 4222.21,
+     "pix": 3599.99,
+     "card": 3999.99,
      "url": "https://www.kabum.com.br/produto/1078268"
     },
     {
      "store": "kabum",
-     "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",
-     "pix": 3799.99,
-     "card": 3799.99,
-     "url": "https://www.kabum.com.br/produto/1000741"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo Gigabyte RTX 5060 GAMING OC 8G NVIDIA GeForce, 8GB GDDR7, 128bits, DLSS, Triple Fan, Ray Tracing - GV-N5060GAMING OC-8GD",
-     "pix": 3799.99,
-     "card": 3799.99,
-     "url": "https://www.kabum.com.br/produto/777073"
+     "title": "Placa de Vídeo Gigabyte RTX 5060 EAGLE OC 8G NVIDIA GeForce, 8GB GDDR7, 128bits, DLSS, Ray Tracing - GV-N5060EAGLE OC-8GD",
+     "pix": 3599.99,
+     "card": 3999.99,
+     "url": "https://www.kabum.com.br/produto/777075"
     },
     {
      "store": "kabum",
      "title": "Placa de Vídeo Gainward Ghost RTX 5060 NVIDIA GeForce, 8GB GDDR7, 128-bit - NE75060019P1-GB2063B",
-     "pix": 3799.99,
-     "card": 4222.21,
+     "pix": 3599.99,
+     "card": 3999.99,
      "url": "https://www.kabum.com.br/produto/1053809"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo MSI RTX 5060 8G VENTUS 2X OC Geforce NVIDIA, 8GB, GDDR7, 128 bits, 2535 MHz, DLSS 4, Ray Tracing - G5060-8V2C",
+     "pix": 3699.99,
+     "card": 4352.93,
+     "url": "https://www.kabum.com.br/produto/877565"
     }
    ],
-   "similarAt": "2026-12-18T15:20:43.318Z",
-   "similarError": "HTTP 403"
+   "similarAt": "2026-12-18T15:30:29.650Z",
+   "similarError": null
   },
   "ssd": {
    "best": {
@@ -231,8 +231,8 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-18T15:20:43.318Z",
-   "similarError": "HTTP 403",
+   "similarAt": "2026-12-18T15:30:29.650Z",
+   "similarError": null,
    "lowestEver": {
     "pix": 829.99,
     "at": "2026-12-18T02:00:52.070Z",
@@ -297,12 +297,12 @@
      "url": "https://www.kabum.com.br/produto/922165"
     }
    ],
-   "similarAt": "2026-12-18T15:20:43.318Z",
-   "similarError": "HTTP 403"
+   "similarAt": "2026-12-18T15:30:29.650Z",
+   "similarError": null
   }
  },
  "telegram": {
-  "promobit": 32753,
+  "promobit": 32754,
   "pichauofertas": 56221,
   "hardwareofertas": 65800
  },
@@ -452,9 +452,10 @@
   "https://www.kabum.com.br/produto/1078272@3549.99": "2026-12-18T12:15:25.144Z",
   "https://www.kabum.com.br/produto/1096226@3399.99": "2026-12-18T12:30:28.210Z",
   "https://www.kabum.com.br/produto/934694@730.56": "2026-12-18T13:35:26.194Z",
-  "https://www.kabum.com.br/produto/877566@3799.99": "2026-12-18T14:50:26.135Z"
+  "https://www.kabum.com.br/produto/877566@3799.99": "2026-12-18T14:50:26.135Z",
+  "https://www.kabum.com.br/produto/877566@3599.99": "2026-12-18T15:30:29.650Z"
  },
- "checkedAt": "2026-12-18T15:25:21.477Z",
- "hash": "24fd504903af01d52e64ec1848d94623caa754ca",
- "lastCommitAt": "2026-12-18T15:25:21.477Z"
+ "checkedAt": "2026-12-18T15:30:29.650Z",
+ "hash": "13757d3e1eea06c6ca2a66cf700ac47d21e91f6f",
+ "lastCommitAt": "2026-12-18T15:30:29.650Z"
 }

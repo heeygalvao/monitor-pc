@@ -8,7 +8,7 @@ cupons e manda alerta no Telegram (e opcionalmente WhatsApp). Tudo roda de graç
 | --- | --- |
 | Robô (`scripts/scrape.mjs`) | GitHub Actions, `cron` a cada 30 min (repo privado: ~1.500 dos 2.000 min grátis/mês) |
 | Dados (`data/*.json`) | no próprio repositório (privado) |
-| Painel (`dashboard/index.html`) | Vercel (só a página; os dados são lidos com o seu token) |
+| Painel (`dashboard/`) | Vercel: página + funções `/api` que guardam o token do GitHub |
 
 ## Configuração (uma vez só)
 
@@ -21,13 +21,18 @@ cupons e manda alerta no Telegram (e opcionalmente WhatsApp). Tudo roda de graç
    - `TELEGRAM_CHAT_ID`
    - (opcional, WhatsApp) `CALLMEBOT_PHONE` e `CALLMEBOT_APIKEY`
 
-### 2. Token pro painel editar
-Crie um token em **GitHub → Settings → Developer settings → Fine-grained tokens**:
-- Repository access: **só este repositório**
-- Permissions: **Contents: Read and write** e **Actions: Read and write**
+### 2. Painel (Vercel) — o token do GitHub fica só no servidor
+1. Crie um token em **GitHub → Settings → Developer settings → Fine-grained tokens**:
+   - Repository access: **só este repositório**
+   - Permissions: **Contents: Read and write** e **Actions: Read and write**
+2. Na Vercel: projeto **monitor-pc → Settings → Environment Variables**, crie (ambiente *Production*):
+   - `GITHUB_TOKEN` = o token acima
+   - `DASHBOARD_PASSWORD` = a senha que você vai usar pra entrar no painel
+3. Em **Deployments**, no último deploy: **⋯ → Redeploy** (variáveis novas só valem depois disso).
 
-No painel, clique em ⚙️ e cole o token (uma vez em cada navegador/celular). Ele fica salvo só no navegador
-e só é enviado para api.github.com. Sem ele o painel não mostra nada, porque o repositório é privado.
+O navegador nunca vê o token: o painel fala com as funções `dashboard/api/*` da Vercel, que usam o token
+lá no servidor. Entrar no painel pede a senha e cria uma sessão de 30 dias (cookie HttpOnly).
+Trocar a senha ou o token derruba todas as sessões abertas.
 
 ## Como usar o painel
 - **+ Nova peça**: nome, links (um por linha), palavras pra achar promoção no Telegram e termo de busca de similares.
@@ -57,5 +62,5 @@ e só é enviado para api.github.com. Sem ele o painel não mostra nada, porque 
 ## Rodar local
 ```bash
 DRY_RUN=1 node scripts/scrape.mjs   # não envia alertas
-python3 -m http.server 8765         # e abra http://localhost:8765/dashboard/
+python3 -m http.server 8765         # e abra http://localhost:8765/dashboard/?local
 ```

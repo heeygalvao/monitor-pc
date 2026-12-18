@@ -85,9 +85,7 @@
 </header>
 
 <main>
-  <div id="tokenBanner" class="banner" hidden>
-    O repositório é privado: cole seu token do GitHub em ⚙️ Configurações pra ver os preços e editar as peças (uma vez por navegador/celular).
-  </div>
+  <div id="cfgBanner" class="banner" hidden></div>
 
   <section class="kpis" id="kpis"></section>
 
@@ -154,35 +152,32 @@
 <dialog id="dlgSettings">
   <form method="dialog" id="formSettings" style="display:grid;gap:12px">
     <h3>⚙️ Configurações</h3>
-    <label>Repositório no GitHub<input name="repo" placeholder="usuario/monitor-pc" /></label>
-    <label>Token do GitHub (fine-grained, só deste repositório: Contents + Actions = Read and write)
-      <input name="token" type="password" placeholder="github_pat_…" autocomplete="off" />
-    </label>
-    <div class="muted" style="font-size:12px">O token fica salvo só neste navegador (localStorage) e só é enviado para api.github.com.</div>
-    <hr style="border:0;border-top:1px solid var(--line);width:100%" />
     <label>Canais públicos do Telegram para vigiar (separados por vírgula, sem @)<input name="channels" /></label>
     <label>Avisar quando o preço cair pelo menos (%)<input name="minDrop" type="number" step="0.5" min="0" /></label>
     <div class="row" style="justify-content:flex-end">
+      <button type="button" id="btnLogout" class="ghost" style="margin-right:auto">Sair do painel</button>
       <button value="cancel" formnovalidate class="ghost">Cancelar</button>
       <button value="ok" class="primary">Salvar</button>
     </div>
   </form>
 </dialog>
 
+<!-- Login -->
+<dialog id="dlgLogin">
+  <form id="formLogin" style="display:grid;gap:12px">
+    <h3>🔒 Monitor do PC</h3>
+    <label>Senha do painel<input name="password" type="password" required autocomplete="current-password" autofocus /></label>
+    <div class="err" id="loginErr"></div>
+    <div class="row" style="justify-content:flex-end"><button class="primary">Entrar</button></div>
+  </form>
+</dialog>
+
 <script>
 // ---------------------------------------------------------------- config / dados
-const DEFAULT_REPO = 'heeygalvao/monitor-pc';
-const LOCAL = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+const LOCAL = location.protocol === 'file:' || new URLSearchParams(location.search).has('local'); // ?local = lê ../data sem servidor
 const STORES = { kabum: 'KaBuM!', pichau: 'Pichau', amazon: 'Amazon', terabyte: 'Terabyte', mercadolivre: 'Mercado Livre' };
-const ls = { get repo() { return localStorage.getItem('repo') || guessRepo() || DEFAULT_REPO; }, get token() { return localStorage.getItem('ghToken') || ''; } };
-function guessRepo() {
-  if (location.hostname.endsWith('.github.io')) {
-    const owner = location.hostname.split('.')[0];
-    const repo = location.pathname.split('/').filter(Boolean)[0];
-    if (repo) return `${owner}/${repo}`;
-  }
-  return null;
-}
+// versões antigas guardavam o token do GitHub no navegador: apaga se ainda existir
+localStorage.removeItem('ghToken'); localStorage.removeItem('repo');
 
 let config, state, history, configSha, settingsLoaded = false;
 const $ = (s) => document.querySelector(s);
@@ -193,56 +188,78 @@ const storeName = (s) => STORES[s] || s;
 const ago = (iso) => { if (!iso) return '—'; const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 1 ? 'agora' : m < 60 ? `há ${m} min` : m < 1440 ? `há ${Math.round(m / 60)} h` : `há ${Math.round(m / 1440)} d`; };
 function toast(msg, ms = 3500) { const t = document.createElement('div'); t.className = 'toast'; t.innerHTML = msg; document.body.append(t); setTimeout(() => t.remove(), ms); }
 
-const gh = (path, opts = {}) =>
-  fetch(`https://api.github.com/repos/${ls.repo}${path}`, {
-    ...opts,
-    headers: { Accept: 'application/vnd.github+json', ...(ls.token ? { Authorization: `Bearer ${ls.token}` } : {}), ...(opts.headers || {}) },
-  });
+// Tudo passa pelas funções /api da Vercel; o token do GitHub fica só lá no servidor.
+class AuthError extends Error {}
+async function api(path, opts = {}) {
+  const r = await fetch(path, { credentials: 'same-origin', ...opts, headers: { 'Content-Type': 'application/json', ...(opts.headers || {}) } });
+  const body = await r.json().catch(() => ({}));
+  if (r.status === 401) { showLogin(); throw new AuthError('login necessário'); }
+  if (r.status === 503) { showCfgBanner(body.error); throw new Error(body.error); }
+  if (!r.ok) throw new Error(body.error || `HTTP ${r.status}`);
+  return body;
+}
 
 async function loadFile(name) {
   if (LOCAL) return (await fetch(`../data/${name}?t=${Date.now()}`)).json();
-  // repositório privado: tudo passa pela API do GitHub com o seu token
-  if (!ls.token) throw new Error('sem token');
-  const r = await gh(`/contents/data/${name}?ref=main`, { headers: { Accept: 'application/vnd.github.raw+json' } });
-  if (r.status === 401 || r.status === 403) throw new Error('token inválido ou sem permissão');
-  if (!r.ok) throw new Error(`${name}: HTTP ${r.status}`);
-  return r.json();
+  return (await api(`/api/data?file=${name.replace('.json', '')}&t=${Date.now()}`)).data;
 }
 
+function showLogin() {
+  const d = $('#dlgLogin');
+  if (!d.open) { $('#loginErr').textContent = ''; d.showModal(); }
+}
+function showCfgBanner(msg) {
+  const b = $('#cfgBanner');
+  b.hidden = false;
+  b.innerHTML = `⚙️ ${esc(msg)} Veja o passo a passo no README do repositório.`;
+}
+$('#dlgLogin').addEventListener('cancel', (e) => e.preventDefault()); // sem senha, sem painel
+$('#formLogin').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = e.target.querySelector('button'); btn.disabled = true;
+  try {
+    const r = await fetch('/api/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: e.target.password.value }) });
+    const body = await r.json().catch(() => ({}));
+    if (!r.ok) { $('#loginErr').textContent = body.error || 'não deu certo'; return; }
+    e.target.reset(); $('#dlgLogin').close();
+    await loadAll();
+  } finally { btn.disabled = false; }
+});
+
 async function loadAll() {
-  [config, state, history] = await Promise.all([loadFile('config.json'), loadFile('state.json').catch(() => ({ offers: {}, items: {}, deals: [] })), loadFile('history.json').catch(() => ({ items: {}, offers: {} }))]);
+  config = await loadFile('config.json'); // primeiro: se pedir login, para aqui
+  [state, history] = await Promise.all([loadFile('state.json').catch(() => ({ offers: {}, items: {}, deals: [] })), loadFile('history.json').catch(() => ({ items: {}, offers: {} }))]);
   render();
   loadRunStatus();
 }
 
-// ---------------------------------------------------------------- gravação (GitHub API)
-const b64 = (s) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+// ---------------------------------------------------------------- gravação (via /api)
 async function saveConfig(mutate, msg) {
-  if (!ls.token) { toast('⚠️ Cole seu token do GitHub em ⚙️ Configurações primeiro.'); $('#dlgSettings').showModal(); return false; }
-  // relê a versão mais nova antes de alterar (evita sobrescrever outra edição)
-  const cur = await gh('/contents/data/config.json?ref=main');
-  if (!cur.ok) { toast(`Erro lendo config (${cur.status}). Confira repo/token.`); return false; }
-  const meta = await cur.json();
-  const fresh = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(meta.content.replace(/\n/g, '')), (c) => c.charCodeAt(0))));
-  mutate(fresh);
-  const put = await gh('/contents/data/config.json', {
-    method: 'PUT',
-    body: JSON.stringify({ message: `painel: ${msg}`, content: b64(JSON.stringify(fresh, null, 2) + '\n'), sha: meta.sha, branch: 'main' }),
-  });
-  if (!put.ok) { toast(`Erro ao salvar (${put.status}). O token tem permissão Contents: write?`); return false; }
-  config = fresh;
-  render();
-  toast(`✅ ${esc(msg)} — buscando preços…`);
-  setTimeout(pollRun, 8000); // salvar config.json já dispara o workflow "monitor"
-  return true;
+  if (LOCAL) { toast('Modo local: edição desativada.'); return false; }
+  try {
+    // relê a versão mais nova antes de alterar (evita sobrescrever outra edição)
+    const cur = await api(`/api/data?file=config&t=${Date.now()}`);
+    const fresh = cur.data;
+    mutate(fresh);
+    await api('/api/config', { method: 'PUT', body: JSON.stringify({ config: fresh, sha: cur.sha, message: msg }) });
+    config = fresh;
+    render();
+    toast(`✅ ${esc(msg)} — buscando preços…`);
+    setTimeout(pollRun, 8000); // salvar config.json já dispara o robô
+    return true;
+  } catch (e) {
+    if (!(e instanceof AuthError)) toast(`Erro ao salvar: ${esc(e.message)}`);
+    return false;
+  }
 }
 
 async function triggerRun(quiet) {
-  if (!ls.token) { toast('⚠️ Precisa do token do GitHub (⚙️) pra forçar uma verificação.'); return; }
-  const r = await gh('/actions/workflows/monitor.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main' }) });
-  if (!r.ok) { toast(`Não consegui iniciar (${r.status}). O token tem permissão Actions: write?`); return; }
-  if (!quiet) toast('⟳ Verificação iniciada. Leva ~1–2 min.');
-  setTimeout(pollRun, 6000);
+  if (LOCAL) return toast('Modo local.');
+  try {
+    await api('/api/run', { method: 'POST', body: '{}' });
+    if (!quiet) toast('⟳ Verificação iniciada. Leva ~1 min.');
+    setTimeout(pollRun, 6000);
+  } catch (e) { if (!(e instanceof AuthError)) toast(`Não consegui iniciar: ${esc(e.message)}`); }
 }
 async function pollRun() {
   const run = await loadRunStatus();
@@ -252,8 +269,7 @@ async function pollRun() {
 async function loadRunStatus() {
   if (LOCAL) { setStatus('ok', `dados locais · verificado ${ago(state?.checkedAt)}`); return null; }
   try {
-    const r = await gh('/actions/workflows/monitor.yml/runs?per_page=1');
-    const run = (await r.json()).workflow_runs?.[0];
+    const run = await api('/api/run');
     if (!run) { setStatus('', `verificado ${ago(state?.checkedAt)}`); return null; }
     if (run.status !== 'completed') setStatus('run', 'verificando preços agora…');
     else setStatus(run.conclusion === 'success' ? 'ok' : 'fail', `última verificação ${ago(run.updated_at)}${run.conclusion !== 'success' ? ' (falhou)' : ''}`);
@@ -298,7 +314,6 @@ function render() {
   const t = totals();
   const N = config.items.length;
   const dealsToday = (state.deals || []).filter((d) => Date.now() - new Date(d.date || d.foundAt) < 864e5).length;
-  $('#tokenBanner').hidden = !!ls.token || LOCAL;
   $('#kpis').innerHTML = `
     <div class="kpi"><div class="l">Melhor combinação · Pix / à vista</div><div class="v" style="color:var(--green)">${brl(t.bestPix)}</div><div class="h">menor preço de cada peça, misturando lojas${t.missing.length ? ` · faltam ${t.missing.length}` : ''}</div></div>
     <div class="kpi"><div class="l">Melhor combinação · cartão</div><div class="v">${brl(t.bestCard)}</div><div class="h">diferença pro Pix: ${brl(t.bestCard - t.bestPix)}</div></div>
@@ -487,34 +502,28 @@ $('#dlgItem').addEventListener('close', async () => {
 
 $('#btnSettings').onclick = () => {
   const f = $('#formSettings');
-  f.repo.value = ls.repo; f.token.value = ls.token;
   // só deixa editar canais/alerta se a configuração já foi carregada (senão salvaria campos vazios)
   settingsLoaded = !!config;
   f.channels.value = (config?.settings?.telegramChannels || []).join(', ');
   f.minDrop.value = config?.settings?.minDropPercent ?? 2;
   f.channels.disabled = f.minDrop.disabled = !settingsLoaded;
-  f.channels.placeholder = settingsLoaded ? 'promobit' : 'cole o token e salve; depois reabra para editar';
+  f.channels.placeholder = settingsLoaded ? 'promobit' : 'entre no painel primeiro';
   $('#dlgSettings').showModal();
 };
 $('#dlgSettings').addEventListener('close', async () => {
   if ($('#dlgSettings').returnValue !== 'ok') return;
   const f = $('#formSettings');
-  const repo = f.repo.value.trim(), token = f.token.value.trim();
-  if (repo) localStorage.setItem('repo', repo); else localStorage.removeItem('repo');
-  if (token) localStorage.setItem('ghToken', token); else localStorage.removeItem('ghToken');
   const channels = f.channels.value.split(',').map((s) => s.trim().replace(/^@/, '')).filter((s) => /^[A-Za-z0-9_]{4,}$/.test(s));
   const minDrop = parseFloat(f.minDrop.value);
   const s = config?.settings || {};
-  if (settingsLoaded && config && JSON.stringify(channels) !== JSON.stringify(s.telegramChannels || []) || minDrop !== s.minDropPercent) {
+  if (settingsLoaded && config && (JSON.stringify(channels) !== JSON.stringify(s.telegramChannels || []) || minDrop !== s.minDropPercent)) {
     await saveConfig((c) => { c.settings = { ...(c.settings || {}), telegramChannels: channels, minDropPercent: isFinite(minDrop) ? minDrop : 2 }; }, 'configurações');
-  } else { toast('Configurações salvas neste navegador.'); loadAll(); }
+  }
 });
 $('#btnRefresh').onclick = () => triggerRun(false);
+$('#btnLogout').onclick = async () => { await fetch('/api/login', { method: 'DELETE' }); location.reload(); };
 
-loadAll().catch((e) => {
-  setStatus('fail', 'erro ao carregar: ' + e.message);
-  if (!LOCAL && (!ls.token || /token/.test(e.message))) { $('#tokenBanner').hidden = false; $('#btnSettings').click(); }
-});
+loadAll().catch((e) => { setStatus(e instanceof AuthError ? '' : 'fail', e instanceof AuthError ? 'entre com a senha' : 'erro ao carregar: ' + e.message); });
 setInterval(() => { if (!document.hidden) loadAll().catch(() => {}); }, 5 * 60 * 1000);
 </script>
 </body>

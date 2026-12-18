@@ -43,7 +43,30 @@
   .chip.red { color: var(--red); border-color: #5a1f27; background: #2a1418; }
   .chip.amber { color: var(--amber); border-color: #5a4320; background: #2a2114; }
   .chip.accent { color: #b9a8ff; border-color: #3b2f7a; background: #1d1838; }
-  .store { font-weight: 600; } .store.kabum { color: #ff8a3d; } .store.amazon { color: #ffb547; } .store.pichau { color: #ff5d6c; } .store.terabyte { color: #4ea1ff; }
+  .store { font-weight: 600; } .store.kabum { color: #e76624; } .store.amazon { color: #338ced; } .store.pichau { color: #00a888; } .store.terabyte { color: #d28e05; } .store.mercadolivre { color: #e24d8b; }
+  /* abas */
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: -8px; }
+  .tabs button { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent; color: var(--muted); padding: 8px 14px; }
+  .tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+  .view { display: grid; gap: 22px; } .view[hidden] { display: none; }
+  /* gráfico de histórico */
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .seg button { border: 0; border-radius: 0; background: transparent; color: var(--muted); padding: 6px 11px; }
+  .seg button + button { border-left: 1px solid var(--line); }
+  .seg button[aria-pressed="true"] { background: var(--panel2); color: var(--text); }
+  .hist-controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .hist-controls select { width: auto; min-width: 220px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 4px 0 10px; font-size: 12.5px; }
+  .legend .k { display: inline-block; width: 16px; height: 2px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  .legend .muted { margin-left: 4px; }
+  .chart-wrap { position: relative; }
+  .chart-wrap svg { display: block; width: 100%; overflow: visible; touch-action: pan-y; }
+  .chart-wrap .axis { fill: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+  .chart-wrap .dlabel { font-size: 11.5px; fill: var(--text); font-variant-numeric: tabular-nums; }
+  .chart-tip { position: absolute; pointer-events: none; background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font-size: 12px; min-width: 150px; box-shadow: 0 8px 24px rgba(0,0,0,.4); z-index: 3; }
+  .chart-tip .when { color: var(--muted); margin-bottom: 4px; }
+  .chart-tip .r { display: flex; align-items: center; gap: 8px; } .chart-tip .r b { font-variant-numeric: tabular-nums; }
+  .chart-tip .k { width: 12px; height: 2px; border-radius: 2px; flex: none; }
   .items { display: grid; gap: 16px; }
   .item-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
   .item-head h3 { margin: 0; font-size: 16px; }
@@ -91,6 +114,12 @@
 <main>
   <div id="cfgBanner" class="banner" hidden></div>
 
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="painel" aria-selected="true">🧩 Painel</button>
+    <button role="tab" data-tab="historico" aria-selected="false">📈 Histórico de preços</button>
+  </nav>
+
+  <div class="view" id="view-painel">
   <section class="kpis" id="kpis"></section>
 
   <section class="panel">
@@ -112,6 +141,26 @@
     <div class="muted" style="font-size:12.5px;margin:-6px 0 8px">Posts de canais públicos do Telegram que citam suas peças. Clique no cupom pra copiar.</div>
     <div id="deals"></div>
   </section>
+  </div>
+
+  <div class="view" id="view-historico" hidden>
+  <section class="panel">
+    <div class="hist-controls">
+      <select id="histItem" aria-label="Peça"></select>
+      <div class="seg" id="histField" role="group" aria-label="Forma de pagamento">
+        <button data-v="1" aria-pressed="true">Pix / à vista</button><button data-v="2" aria-pressed="false">Cartão</button>
+      </div>
+      <div class="seg" id="histRange" role="group" aria-label="Período">
+        <button data-v="1">24h</button><button data-v="7">7 dias</button><button data-v="30">30 dias</button><button data-v="0" aria-pressed="true">Tudo</button>
+      </div>
+    </div>
+    <h2 id="histTitle" style="margin:16px 0 2px"></h2>
+    <div class="muted" id="histSub" style="font-size:12.5px"></div>
+    <div class="legend" id="histLegend"></div>
+    <div class="chart-wrap" id="histChart"></div>
+    <details><summary>Ver como tabela</summary><div id="histTable" style="margin-top:8px"></div></details>
+  </section>
+  </div>
 </main>
 
 <!-- Nova peça -->
@@ -349,6 +398,7 @@ function render() {
 
   $('#items').innerHTML = config.items.map(renderItem).join('') || '<div class="panel empty">Nenhuma peça. Clique em “+ Nova peça”.</div>';
   renderDeals();
+  renderHistory();
 }
 
 function sparkline(points) {
@@ -377,7 +427,7 @@ function renderItem(it) {
       <div class="best">
         ${best ? `<div class="p">${brl(best.pix)}</div><div class="c">no Pix · ${esc(storeName(best.store))}${is.lowestEver ? ` · menor já visto ${brl(is.lowestEver.pix)}` : ''}</div>` : '<div class="muted">sem preço</div>'}
       </div>
-      <div>${sparkline(history.items?.[it.id])}</div>
+      <div>${sparkline(history.items?.[it.id])}<button class="small ghost" data-act="hist" data-item="${esc(it.id)}" style="margin-top:2px">📈 histórico</button></div>
     </div>
     <table>
       <thead><tr><th>Loja</th><th>Produto</th><th class="num">Pix / à vista</th><th class="num">Cartão</th><th>Status</th><th></th></tr></thead>
@@ -447,6 +497,7 @@ document.addEventListener('click', async (e) => {
   if (!b) return;
   if (b.dataset.copy) { await navigator.clipboard.writeText(b.dataset.copy); toast(`Cupom <b>${esc(b.dataset.copy)}</b> copiado`); return; }
   const { act, item, offer } = b.dataset;
+  if (act === 'hist') { $('#histItem').value = item; localStorage.setItem('histItem', item); showTab('historico'); return; }
   if (act === 'addlink') {
     const inp = document.querySelector(`[data-newlink="${CSS.escape(item)}"]`);
     const url = inp.value.trim();
@@ -539,6 +590,177 @@ $('#dlgSettings').addEventListener('close', async () => {
 });
 $('#btnRefresh').onclick = () => triggerRun(false);
 $('#btnLogout').onclick = async () => { await fetch('/api/login', { method: 'DELETE' }); location.reload(); };
+
+// ---------------------------------------------------------------- aba de histórico
+// cor fixa por loja (paleta validada pra daltonismo no fundo escuro; a cor segue a loja, nunca a posição)
+const STORE_COLORS = { kabum: '#e76624', amazon: '#338ced', pichau: '#00a888', terabyte: '#d28e05', mercadolivre: '#e24d8b' };
+const EXTRA_COLORS = ['#9887ef', '#eb6263', '#0aac23'];
+const storeColor = (s) => STORE_COLORS[s] || EXTRA_COLORS[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % EXTRA_COLORS.length];
+const brl0 = (n) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+const fmtWhen = (t) => new Date(t).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+
+function showTab(name) {
+  for (const b of document.querySelectorAll('.tabs [data-tab]')) b.setAttribute('aria-selected', b.dataset.tab === name);
+  $('#view-painel').hidden = name !== 'painel';
+  $('#view-historico').hidden = name !== 'historico';
+  window.history.replaceState(null, '', name === 'painel' ? location.pathname + location.search : '#historico');
+  if (name === 'historico') renderHistory();
+  window.scrollTo({ top: 0 });
+}
+document.querySelector('.tabs').addEventListener('click', (e) => { const b = e.target.closest('[data-tab]'); if (b) showTab(b.dataset.tab); });
+for (const id of ['histField', 'histRange']) $('#' + id).addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  for (const x of $('#' + id).children) x.setAttribute('aria-pressed', x === b);
+  localStorage.setItem(id, b.dataset.v); renderHistory();
+});
+$('#histItem').addEventListener('change', (e) => { localStorage.setItem('histItem', e.target.value); renderHistory(); });
+for (const id of ['histField', 'histRange']) { const v = localStorage.getItem(id); if (v) for (const x of $('#' + id).children) x.setAttribute('aria-pressed', x.dataset.v === v); }
+let resizeT; window.addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(renderHistory, 150); });
+
+// Uma série por loja: em cada instante, o menor preço entre os links daquela loja (o robô só grava quando o preço muda).
+function storeSeries(item, field, from, to) {
+  const byStore = {};
+  for (const off of item.offers || []) {
+    const pts = (history.offers?.[off.id] || []).map((p) => ({ t: +new Date(p[0]), v: p[field] ?? p[1] })).filter((p) => p.v != null);
+    if (!pts.length) continue;
+    (byStore[storeOf(off.url)] ||= []).push({ off, pts });
+  }
+  return Object.entries(byStore).map(([store, offs]) => {
+    const times = [...new Set(offs.flatMap((o) => o.pts.map((p) => p.t)))].sort((a, b) => a - b);
+    const valueAt = (t) => { let best = null; for (const o of offs) { let cur = null; for (const p of o.pts) { if (p.t <= t) cur = p.v; else break; } if (cur != null && (best == null || cur < best)) best = cur; } return best; };
+    let pts = [];
+    const start = valueAt(from);
+    if (start != null) pts.push({ t: from, v: start, carry: true });
+    for (const t of times) if (t > from && t <= to) { const v = valueAt(t); if (v != null && (!pts.length || pts[pts.length - 1].v !== v)) pts.push({ t, v }); }
+    if (!pts.length) return null;
+    const all = times.map(valueAt).filter((v) => v != null);
+    return { store, color: storeColor(store), pts, last: pts[pts.length - 1].v, min: Math.min(...pts.map((p) => p.v)), minEver: Math.min(...all), valueAt };
+  }).filter(Boolean).sort((a, b) => a.last - b.last);
+}
+
+function niceTicks(lo, hi, n = 5) {
+  const span = hi - lo || Math.abs(hi) || 1, raw = span / n, mag = 10 ** Math.floor(Math.log10(raw));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw);
+  const out = []; for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(2));
+  return out;
+}
+
+function renderHistory() {
+  if (!config || $('#view-historico').hidden) return;
+  const sel = $('#histItem');
+  const want = sel.value || localStorage.getItem('histItem');
+  sel.innerHTML = config.items.map((i) => `<option value="${esc(i.id)}">${esc(i.name)}</option>`).join('');
+  sel.value = config.items.some((i) => i.id === want) ? want : config.items[0]?.id || '';
+  const item = config.items.find((i) => i.id === sel.value);
+  const box = $('#histChart');
+  if (!item) { box.innerHTML = '<div class="empty">Nenhuma peça no monitor.</div>'; return; }
+
+  const field = +($('#histField [aria-pressed="true"]')?.dataset.v || 1);
+  const days = +($('#histRange [aria-pressed="true"]')?.dataset.v ?? 0);
+  const to = Math.max(Date.now(), +new Date(state.checkedAt || 0));
+  const firstT = Math.min(...(item.offers || []).flatMap((o) => (history.offers?.[o.id] || []).map((p) => +new Date(p[0]))), to);
+  const from = days ? to - days * 864e5 : firstT;
+  const series = storeSeries(item, field, from, to);
+  const label = field === 1 ? 'Pix / à vista' : 'cartão';
+
+  $('#histTitle').textContent = `${item.name} · preço no ${label} por loja`;
+  $('#histSub').textContent = series.length
+    ? `De ${fmtWhen(from)} até agora. Quando uma loja tem mais de um link, vale o mais barato. O robô registra só quando o preço muda.`
+    : '';
+  const legend = $('#histLegend'); legend.replaceChildren();
+  for (const s of series) {
+    const el = document.createElement('span');
+    const k = document.createElement('span'); k.className = 'k'; k.style.background = s.color;
+    const n = document.createElement('b'); n.textContent = storeName(s.store);
+    const v = document.createElement('span'); v.className = 'muted'; v.textContent = `agora ${brl(s.last)} · menor no período ${brl(s.min)}`;
+    el.append(k, n, v); legend.append(el);
+  }
+  renderHistTable(item, field, from);
+  if (!series.length) { box.innerHTML = '<div class="empty">Ainda não há preços registrados pra essa peça neste período. O histórico começa quando a peça entra no monitor.</div>'; return; }
+
+  // geometria
+  const W = Math.max(320, box.clientWidth || 800), H = 320;
+  const m = { l: 74, r: W < 560 ? 12 : 128, t: 12, b: 30 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const vals = series.flatMap((s) => s.pts.map((p) => p.v));
+  const target = field === 1 && item.targetPix ? item.targetPix : null;
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  if (target && target >= lo * 0.75) { lo = Math.min(lo, target); hi = Math.max(hi, target); }
+  const pad = (hi - lo) * 0.12 || hi * 0.04 || 10; lo -= pad; hi += pad;
+  const yt = niceTicks(lo, hi); lo = Math.min(lo, yt[0]); hi = Math.max(hi, yt[yt.length - 1]);
+  const X = (t) => m.l + ((t - from) / (to - from || 1)) * iw;
+  const Y = (v) => m.t + (1 - (v - lo) / (hi - lo || 1)) * ih;
+
+  // eixo X
+  const span = to - from, xt = [];
+  const stepH = [1, 2, 3, 6, 12, 24, 48, 72, 168, 336, 720].find((h) => span / (h * 36e5) <= Math.max(3, Math.floor(iw / 90))) || 720;
+  const first = new Date(from); first.setMinutes(0, 0, 0); if (stepH >= 24) first.setHours(0);
+  for (let t = +first; t <= to; t += stepH * 36e5) if (t >= from) xt.push(t);
+  const fmtX = (t) => stepH >= 24 ? new Date(t).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }) : new Date(t).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }) + (new Date(t).getHours() === 0 || t === xt[0] ? ' ' + new Date(t).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }) : '');
+
+  let svg = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Histórico de preço de ${esc(item.name)} por loja">`;
+  svg += yt.map((v) => `<line x1="${m.l}" x2="${m.l + iw}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="1"/><text class="axis" x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${esc(brl0(v))}</text>`).join('');
+  svg += xt.map((t) => `<text class="axis" x="${X(t)}" y="${H - 8}" text-anchor="middle">${esc(fmtX(t))}</text>`).join('');
+  if (target) svg += `<line x1="${m.l}" x2="${m.l + iw}" y1="${Y(target)}" y2="${Y(target)}" stroke="var(--muted)" stroke-dasharray="4 4" stroke-width="1"/><text class="axis" x="${m.l + 4}" y="${Y(target) - 5}">meta ${esc(brl(target))}</text>`;
+  for (const s of series) {
+    let d = '';
+    s.pts.forEach((p, i) => { d += i ? `H${X(p.t).toFixed(1)}V${Y(p.v).toFixed(1)}` : `M${X(p.t).toFixed(1)},${Y(p.v).toFixed(1)}`; });
+    d += `H${X(to).toFixed(1)}`;
+    svg += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    svg += s.pts.filter((p) => !p.carry).map((p) => `<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="4" fill="${s.color}" stroke="var(--panel)" stroke-width="2"/>`).join('');
+  }
+  // rótulos diretos no fim de cada linha (afastados pra não sobrepor)
+  if (m.r > 60) {
+    const labs = series.map((s) => ({ s, y: Y(s.last) })).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < labs.length; i++) labs[i].y = Math.max(labs[i].y, labs[i - 1].y + 28);
+    svg += labs.map(({ s, y }) => `<text class="dlabel" x="${m.l + iw + 8}" y="${y - 2}"><tspan font-weight="600">${esc(storeName(s.store))}</tspan><tspan x="${m.l + iw + 8}" dy="13" fill="var(--muted)">${esc(brl(s.last))}</tspan></text>`).join('');
+  }
+  svg += `<g id="histCross" style="display:none"><line y1="${m.t}" y2="${m.t + ih}" stroke="var(--muted)" stroke-width="1"/>${series.map((s) => `<circle r="5" fill="${s.color}" stroke="var(--panel)" stroke-width="2"/>`).join('')}</g>`;
+  svg += `<rect x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" id="histHit"/></svg>`;
+  box.innerHTML = svg;
+
+  // crosshair + tooltip: encaixa no instante mais próximo em que algum preço mudou
+  const snaps = [...new Set([from, to, ...series.flatMap((s) => s.pts.map((p) => p.t))])].sort((a, b) => a - b);
+  const tip = document.createElement('div'); tip.className = 'chart-tip'; tip.hidden = true; box.append(tip);
+  const svgEl = box.querySelector('svg'), cross = svgEl.querySelector('#histCross');
+  const move = (ev) => {
+    const r = svgEl.getBoundingClientRect(), px = ((ev.clientX - r.left) / r.width) * W;
+    const tRaw = from + ((px - m.l) / iw) * (to - from);
+    const t = snaps.reduce((a, b) => (Math.abs(b - tRaw) < Math.abs(a - tRaw) ? b : a));
+    const x = X(t);
+    cross.style.display = ''; cross.querySelector('line').setAttribute('x1', x); cross.querySelector('line').setAttribute('x2', x);
+    const rows = series.map((s, i) => ({ s, v: s.valueAt(t), dot: cross.querySelectorAll('circle')[i] }));
+    for (const { v, dot } of rows) { dot.style.display = v == null ? 'none' : ''; if (v != null) { dot.setAttribute('cx', x); dot.setAttribute('cy', Y(v)); } }
+    tip.replaceChildren();
+    const w = document.createElement('div'); w.className = 'when'; w.textContent = t === to ? 'agora' : fmtWhen(t); tip.append(w);
+    for (const { s, v } of rows.filter((r) => r.v != null).sort((a, b) => a.v - b.v)) {
+      const row = document.createElement('div'); row.className = 'r';
+      const k = document.createElement('span'); k.className = 'k'; k.style.background = s.color;
+      const b = document.createElement('b'); b.textContent = brl(v);
+      const n = document.createElement('span'); n.className = 'muted'; n.textContent = storeName(s.store);
+      row.append(k, b, n); tip.append(row);
+    }
+    tip.hidden = false;
+    const sx = (x / W) * r.width, tw = tip.offsetWidth;
+    tip.style.left = `${sx + 14 + tw > r.width ? sx - tw - 14 : sx + 14}px`; tip.style.top = `${m.t + 6}px`;
+  };
+  const hit = svgEl.querySelector('#histHit');
+  hit.addEventListener('pointermove', move); hit.addEventListener('pointerdown', move);
+  hit.addEventListener('pointerleave', () => { cross.style.display = 'none'; tip.hidden = true; });
+}
+
+function renderHistTable(item, field, from) {
+  const rows = [];
+  for (const off of item.offers || []) {
+    const title = offerData(off).title || off.url;
+    for (const p of history.offers?.[off.id] || []) if (+new Date(p[0]) >= from) rows.push({ t: +new Date(p[0]), store: storeOf(off.url), title, pix: p[1], card: p[2] });
+  }
+  rows.sort((a, b) => b.t - a.t);
+  $('#histTable').innerHTML = rows.length ? `<table><thead><tr><th>Quando</th><th>Loja</th><th>Produto</th><th class="num">Pix / à vista</th><th class="num">Cartão</th></tr></thead><tbody>
+    ${rows.slice(0, 300).map((r) => `<tr><td style="white-space:nowrap">${esc(fmtWhen(r.t))}</td><td><span class="store ${esc(r.store)}">${esc(storeName(r.store))}</span></td><td class="title-cell"><span class="t">${esc(r.title)}</span></td><td class="num"${field === 1 ? ' style="font-weight:700"' : ''}>${brl(r.pix)}</td><td class="num"${field === 2 ? ' style="font-weight:700"' : ''}>${brl(r.card)}</td></tr>`).join('')}
+  </tbody></table>` : '<div class="empty">Sem mudanças de preço neste período.</div>';
+}
+if (location.hash === '#historico') showTab('historico');
 
 loadAll().catch((e) => { setStatus(e instanceof AuthError ? '' : 'fail', e instanceof AuthError ? 'entre com a senha' : 'erro ao carregar: ' + e.message); });
 setInterval(() => { if (!document.hidden) loadAll().catch(() => {}); }, 5 * 60 * 1000);

@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T14:20:41.009Z",
-   "lastOkAt": "2026-12-18T14:20:41.009Z",
+   "fetchedAt": "2026-12-18T14:25:20.044Z",
+   "lastOkAt": "2026-12-18T14:25:20.044Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T14:20:41.009Z",
-   "errorCount": 139,
+   "fetchedAt": "2026-12-18T14:25:20.044Z",
+   "errorCount": 140,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T14:20:41.009Z",
-   "lastOkAt": "2026-12-18T14:20:41.009Z",
+   "fetchedAt": "2026-12-18T14:25:20.044Z",
+   "lastOkAt": "2026-12-18T14:25:20.044Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T14:20:41.009Z",
-   "lastOkAt": "2026-12-18T14:20:41.009Z",
+   "fetchedAt": "2026-12-18T14:25:20.044Z",
+   "lastOkAt": "2026-12-18T14:25:20.044Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T14:20:41.009Z",
-   "lastOkAt": "2026-12-18T14:20:41.009Z",
+   "fetchedAt": "2026-12-18T14:25:20.044Z",
+   "lastOkAt": "2026-12-18T14:25:20.044Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/905255"
     }
    ],
-   "similarAt": "2026-12-18T14:20:41.009Z",
+   "similarAt": "2026-12-18T14:25:20.044Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-18T14:20:41.009Z",
+   "similarAt": "2026-12-18T14:25:20.044Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,16 +297,46 @@
      "url": "https://www.kabum.com.br/produto/922165"
     }
    ],
-   "similarAt": "2026-12-18T14:20:41.009Z",
+   "similarAt": "2026-12-18T14:25:20.044Z",
    "similarError": null
   }
  },
  "telegram": {
-  "promobit": 32746,
-  "pichauofertas": 56217,
-  "hardwareofertas": 65786
+  "promobit": 32747,
+  "pichauofertas": 56218,
+  "hardwareofertas": 65788
  },
  "deals": [
+  {
+   "itemId": "ram",
+   "channel": "hardwareofertas",
+   "postUrl": "https://t.me/hardwareofertas/65787",
+   "date": "2026-12-18T14:20:58+00:00",
+   "title": "Memória DDR4 16GB (2x 8GB) / 3.200MHz Corsair Vengeance LPX CMK16GX4M2B3200C16 Preto",
+   "price": 338,
+   "card": null,
+   "coupon": null,
+   "store": "amazon",
+   "link": "https://www.amazon.com.br/dp/B0143UM4TC?tag=cmdias-20&linkCode=ogi&th=1&psc=1",
+   "resolvedUrl": "https://www.amazon.com.br/dp/B0143UM4TC?tag=cmdias-20&linkCode=ogi&th=1&psc=1",
+   "offerId": null,
+   "foundAt": "2026-12-18T14:25:20.044Z"
+  },
+  {
+   "itemId": "ram",
+   "channel": "promobit",
+   "postUrl": "https://t.me/ofertasdecomputador/32747",
+   "date": "2026-12-18T14:20:35+00:00",
+   "title": "Memória DDR4 16GB (2x 8GB) / 3.200MHz Corsair Vengeance LPX CMK16GX4M2B3200C16 Preto",
+   "price": 350,
+   "card": null,
+   "coupon": "HTTPS",
+   "store": "amazon",
+   "link": "https://link.amazon/B03mVhctf",
+   "resolvedUrl": "https://www.amazon.com.br/dp/B0143UM4TC?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&ascsubtag=srctok-6c35b411d7c67a52&btn_type=ss&btn_ref=srctok-6c35b411d7c67a52",
+   "offerId": null,
+   "foundAt": "2026-12-18T14:25:20.044Z"
+  },
   {
    "itemId": "gpu",
    "channel": "promobit",
@@ -423,7 +453,7 @@
   "https://www.kabum.com.br/produto/1096226@3399.99": "2026-12-18T12:30:28.210Z",
   "https://www.kabum.com.br/produto/934694@730.56": "2026-12-18T13:35:26.194Z"
  },
- "checkedAt": "2026-12-18T14:20:41.009Z",
- "hash": "d75397f3f2b45bea1a13bc78c392977717f0b117",
- "lastCommitAt": "2026-12-18T14:20:41.009Z"
+ "checkedAt": "2026-12-18T14:25:20.044Z",
+ "hash": "51789dbf079b93d7d32eecc0df4b731906fa1678",
+ "lastCommitAt": "2026-12-18T14:25:20.044Z"
 }

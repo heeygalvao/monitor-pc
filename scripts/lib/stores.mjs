@@ -29,7 +29,13 @@ export async function kabum(url) {
 
 // ---------------- Pichau (Cloudflare: costuma bloquear servidores) ----------------
 export async function pichau(url) {
-  const html = await fetchText(url);
+  let html;
+  try {
+    html = await fetchText(url);
+  } catch (e) {
+    if (e.status === 403) throw new Error('Pichau bloqueou o robô (403) — use ✏️ preço manual');
+    throw e;
+  }
   if (/Site em Manuten|Just a moment|cf-chl/i.test(html) && !/application\/ld\+json/.test(html))
     throw new Error('bloqueado pela proteção anti-robô da Pichau');
   const p = jsonLdProduct(html);

@@ -404,7 +404,7 @@ function renderDeals() {
 }
 
 // ---------------------------------------------------------------- ações
-const slug = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 30);
+const slug = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 30);
 const newOfferId = (itemId, url) => `${itemId}-${storeOf(url)}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}`;
 const validUrl = (u) => { try { return /^https?:$/.test(new URL(u).protocol); } catch { return false; } };
 
@@ -498,8 +498,8 @@ $('#dlgSettings').addEventListener('close', async () => {
   if (token) localStorage.setItem('ghToken', token); else localStorage.removeItem('ghToken');
   const channels = f.channels.value.split(',').map((s) => s.trim().replace(/^@/, '')).filter((s) => /^[A-Za-z0-9_]{4,}$/.test(s));
   const minDrop = parseFloat(f.minDrop.value);
-  const s = config.settings || {};
-  if (JSON.stringify(channels) !== JSON.stringify(s.telegramChannels || []) || minDrop !== s.minDropPercent) {
+  const s = config?.settings || {};
+  if (config && JSON.stringify(channels) !== JSON.stringify(s.telegramChannels || []) || minDrop !== s.minDropPercent) {
     await saveConfig((c) => { c.settings = { ...(c.settings || {}), telegramChannels: channels, minDropPercent: isFinite(minDrop) ? minDrop : 2 }; }, 'configurações');
   } else { toast('Configurações salvas neste navegador.'); loadAll(); }
 });

@@ -1,6 +1,8 @@
 {
   "settings": {
-    "telegramChannels": ["promobit"],
+    "telegramChannels": [
+      "promobit"
+    ],
     "minDropPercent": 2,
     "alertOnPromoPosts": true
   },
@@ -11,16 +13,36 @@
       "category": "GPU",
       "qty": 1,
       "targetPix": null,
-      "keywords": [{ "all": ["rtx", "5060"], "none": ["ti", "notebook", "pc", "computador"] }],
+      "keywords": [
+        {
+          "all": [
+            "rtx",
+            "5060"
+          ],
+          "none": [
+            "ti",
+            "notebook",
+            "pc",
+            "computador"
+          ]
+        }
+      ],
       "similar": {
         "query": "rtx 5060",
         "menu": "Hardware/Placa de vídeo",
-        "include": ["5060"],
-        "exclude": ["ti"],
+        "include": [
+          "5060"
+        ],
+        "exclude": [
+          "ti"
+        ],
         "limit": 6
       },
       "offers": [
-        { "id": "gpu-amz-gigabyte-aero", "url": "https://www.amazon.com.br/dp/B0F6NK1VXP" }
+        {
+          "id": "gpu-amz-gigabyte-aero",
+          "url": "https://www.amazon.com.br/dp/B0F6NK1VXP"
+        }
       ]
     },
     {
@@ -30,22 +52,65 @@
       "qty": 1,
       "targetPix": null,
       "keywords": [
-        { "all": ["sandisk", "5100"] },
-        { "all": ["ssd", "nvme", "500gb"], "none": ["externo"] },
-        { "all": ["ssd", "nvme", "512gb"], "none": ["externo"] }
+        {
+          "all": [
+            "sandisk",
+            "5100"
+          ]
+        },
+        {
+          "all": [
+            "ssd",
+            "nvme",
+            "500gb"
+          ],
+          "none": [
+            "externo"
+          ]
+        },
+        {
+          "all": [
+            "ssd",
+            "nvme",
+            "512gb"
+          ],
+          "none": [
+            "externo"
+          ]
+        }
       ],
       "similar": {
         "query": "ssd nvme 500gb",
         "menu": "Hardware/SSD",
-        "include": ["nvme"],
-        "anyOf": ["500gb", "512gb", "500 gb", "512 gb"],
-        "exclude": ["dissipador", "case", "gaveta", "adaptador", "externo", "kit"],
+        "include": [
+          "nvme"
+        ],
+        "anyOf": [
+          "500gb",
+          "512gb",
+          "500 gb",
+          "512 gb"
+        ],
+        "exclude": [
+          "dissipador",
+          "case",
+          "gaveta",
+          "adaptador",
+          "externo",
+          "kit"
+        ],
         "limit": 8
       },
       "offers": [
         {
           "id": "ssd-pichau-sandisk-5100",
-          "url": "https://www.pichau.com.br/ssd-sandisk-optimus-5100-500-gb-m-2-2280-pcie-nvme-leitura-6600-mb-s-gravacao-5600-mb-s-sdsp51500gan-000e0"
+          "url": "https://www.pichau.com.br/ssd-sandisk-optimus-5100-500-gb-m-2-2280-pcie-nvme-leitura-6600-mb-s-gravacao-5600-mb-s-sdsp51500gan-000e0",
+          "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
+          "manual": {
+            "pix": 829.99,
+            "card": 976.46,
+            "at": "2026-12-18T01:30:00.000Z"
+          }
         }
       ]
     },
@@ -55,18 +120,48 @@
       "category": "RAM",
       "qty": 1,
       "targetPix": null,
-      "keywords": [{ "all": ["ddr4", "8gb", "3200"], "none": ["notebook", "sodimm"] }],
+      "keywords": [
+        {
+          "all": [
+            "ddr4",
+            "8gb",
+            "3200"
+          ],
+          "none": [
+            "notebook",
+            "sodimm"
+          ]
+        }
+      ],
       "similar": {
         "query": "memoria ddr4 8gb 3200mhz",
         "menu": "Hardware/Memória RAM",
-        "include": ["8gb", "3200"],
-        "exclude": ["notebook", "sodimm", "kit", "16gb", "2x8gb"],
+        "include": [
+          "8gb",
+          "3200"
+        ],
+        "exclude": [
+          "notebook",
+          "sodimm",
+          "kit",
+          "16gb",
+          "2x8gb"
+        ],
         "limit": 6
       },
       "offers": [
-        { "id": "ram-kabum-risemode-aura", "url": "https://www.kabum.com.br/produto/909006" },
-        { "id": "ram-kabum-xpg-d35", "url": "https://www.kabum.com.br/produto/512392" },
-        { "id": "ram-kabum-risemode-z", "url": "https://www.kabum.com.br/produto/564708" }
+        {
+          "id": "ram-kabum-risemode-aura",
+          "url": "https://www.kabum.com.br/produto/909006"
+        },
+        {
+          "id": "ram-kabum-xpg-d35",
+          "url": "https://www.kabum.com.br/produto/512392"
+        },
+        {
+          "id": "ram-kabum-risemode-z",
+          "url": "https://www.kabum.com.br/produto/564708"
+        }
       ]
     }
   ]

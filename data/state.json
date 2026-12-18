@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:15:26.245Z",
-   "lastOkAt": "2026-12-18T17:15:26.245Z",
+   "fetchedAt": "2026-12-18T17:20:24.001Z",
+   "lastOkAt": "2026-12-18T17:20:24.001Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T17:15:26.245Z",
-   "errorCount": 174,
+   "fetchedAt": "2026-12-18T17:20:24.001Z",
+   "errorCount": 175,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:15:26.245Z",
-   "lastOkAt": "2026-12-18T17:15:26.245Z",
+   "fetchedAt": "2026-12-18T17:20:24.001Z",
+   "lastOkAt": "2026-12-18T17:20:24.001Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:15:26.245Z",
-   "lastOkAt": "2026-12-18T17:15:26.245Z",
+   "fetchedAt": "2026-12-18T17:20:24.001Z",
+   "lastOkAt": "2026-12-18T17:20:24.001Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:15:26.245Z",
-   "lastOkAt": "2026-12-18T17:15:26.245Z",
+   "fetchedAt": "2026-12-18T17:20:24.001Z",
+   "lastOkAt": "2026-12-18T17:20:24.001Z",
    "errorCount": 0
   }
  },
@@ -136,13 +136,6 @@
     },
     {
      "store": "kabum",
-     "title": "Placa de Vídeo Gainward Ghost RTX 5060 NVIDIA GeForce, 8GB GDDR7, 128-bit - NE75060019P1-GB2063B",
-     "pix": 3599.99,
-     "card": 3999.99,
-     "url": "https://www.kabum.com.br/produto/1053809"
-    },
-    {
-     "store": "kabum",
      "title": "Placa de Vídeo MSI RTX 5060 8G VENTUS 2X OC Geforce NVIDIA, 8GB, GDDR7, 128 bits, 2535 MHz, DLSS 4, Ray Tracing - G5060-8V2C",
      "pix": 3699.99,
      "card": 4352.93,
@@ -150,20 +143,27 @@
     },
     {
      "store": "kabum",
-     "title": "Placa de Vídeo ASUS Dual NVIDIA GeForce RTX 5060 EVO OC Edition, 8GB GDDR7, 128-bits, Dual Fan, DLSS 4, Preto- DUAL-RTX5060-O8G-EVO",
-     "pix": 3699.99,
-     "card": 4111.1,
-     "url": "https://www.kabum.com.br/produto/1076356"
-    },
-    {
-     "store": "kabum",
      "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",
      "pix": 3799.99,
      "card": 3799.99,
      "url": "https://www.kabum.com.br/produto/1000741"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Video Inno3D RTX 5060 Twin X2 NVIDIA Geforce, 8GB, 128bits, 2497MHz, FP4 e DLSS 4, Ray Tracing - N50602-08D7-195071N",
+     "pix": 3799.99,
+     "card": 4470.58,
+     "url": "https://www.kabum.com.br/produto/777056"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo Palit Infinity 2 OC NVIDIA GeForce RTX 5060, 8GB, GDDR7 - NE75060V19P1-GB2051L",
+     "pix": 3799.99,
+     "card": 4222.21,
+     "url": "https://www.kabum.com.br/produto/1080040"
     }
    ],
-   "similarAt": "2026-12-18T17:15:26.245Z",
+   "similarAt": "2026-12-18T17:20:24.001Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/632571"
     }
    ],
-   "similarAt": "2026-12-18T17:15:26.245Z",
+   "similarAt": "2026-12-18T17:20:24.001Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,14 +297,14 @@
      "url": "https://www.kabum.com.br/produto/922165"
     }
    ],
-   "similarAt": "2026-12-18T17:15:26.245Z",
+   "similarAt": "2026-12-18T17:20:24.001Z",
    "similarError": null
   }
  },
  "telegram": {
   "promobit": 32760,
   "pichauofertas": 56224,
-  "hardwareofertas": 65804
+  "hardwareofertas": 65805
  },
  "deals": [
   {
@@ -471,7 +471,7 @@
   "https://www.kabum.com.br/produto/877566@3599.99": "2026-12-18T15:30:29.650Z",
   "https://www.kabum.com.br/produto/1078268@3599.99": "2026-12-18T15:50:27.285Z"
  },
- "checkedAt": "2026-12-18T17:15:26.245Z",
- "hash": "1b2697530cacfd59432d9e59ee6bb795013bbd6f",
- "lastCommitAt": "2026-12-18T17:15:26.245Z"
+ "checkedAt": "2026-12-18T17:20:24.001Z",
+ "hash": "874b468de6cfdcbf48c45719c3621b190257c893",
+ "lastCommitAt": "2026-12-18T17:20:24.001Z"
 }

@@ -48,7 +48,7 @@ Trocar a senha ou o token derruba todas as sessões abertas.
 ### 3. Disparo de reserva (cron-job.org)
 O agendamento do GitHub atrasa, pula rodadas e às vezes demora horas pra começar. Por isso um agendador
 externo grátis chama o painel a cada 5 min, e o painel manda o GitHub rodar o robô
-(`dashboard/api/tick.js`; ele não dispara se o robô já estiver rodando ou tiver rodado há menos de 4 min).
+(`dashboard/api/tick.js`; ele não dispara se o robô já estiver rodando ou tiver rodado há menos de 2 min).
 1. Gere uma chave aleatória de 24+ caracteres (gerador de senhas, ou `openssl rand -hex 24` no Terminal).
 2. Na Vercel, crie a variável `TICK_KEY` com essa chave e faça **Redeploy**.
 3. Em **cron-job.org**, crie uma conta e um *cronjob*:

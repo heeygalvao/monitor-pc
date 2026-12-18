@@ -4,7 +4,7 @@
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { gh } from './_lib.js';
 
-const MIN_GAP_MS = 4 * 60 * 1000; // não dispara se o robô começou há menos de 4 min
+const MIN_GAP_MS = 2 * 60 * 1000; // não dispara se o robô começou há menos de 2 min (o agendador atrasa uns segundos)
 
 function keyOk(req) {
   const real = process.env.TICK_KEY || '';

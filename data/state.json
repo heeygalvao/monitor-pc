@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T02:13:17.120Z",
-   "lastOkAt": "2026-12-18T02:13:17.120Z",
+   "fetchedAt": "2026-12-18T02:19:19.472Z",
+   "lastOkAt": "2026-12-18T02:19:19.472Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T02:13:17.120Z",
-   "errorCount": 5,
+   "fetchedAt": "2026-12-18T02:19:19.472Z",
+   "errorCount": 6,
    "title": "https://www.pichau.com.br/ssd-sandisk-optimus-5100-500-gb-m-2-2280-pcie-nvme-leitura-6600-mb-s-gravacao-5600-mb-s-sdsp51500gan-000e0",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T02:13:17.120Z",
-   "lastOkAt": "2026-12-18T02:13:17.120Z",
+   "fetchedAt": "2026-12-18T02:19:19.472Z",
+   "lastOkAt": "2026-12-18T02:19:19.472Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T02:13:17.120Z",
-   "lastOkAt": "2026-12-18T02:13:17.120Z",
+   "fetchedAt": "2026-12-18T02:19:19.472Z",
+   "lastOkAt": "2026-12-18T02:19:19.472Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T02:13:17.120Z",
-   "lastOkAt": "2026-12-18T02:13:17.120Z",
+   "fetchedAt": "2026-12-18T02:19:19.472Z",
+   "lastOkAt": "2026-12-18T02:19:19.472Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/905255"
     }
    ],
-   "similarAt": "2026-12-18T02:13:17.120Z",
+   "similarAt": "2026-12-18T02:19:19.472Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-18T02:13:17.120Z",
+   "similarAt": "2026-12-18T02:19:19.472Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,14 +297,61 @@
      "url": "https://www.kabum.com.br/produto/1071534"
     }
    ],
-   "similarAt": "2026-12-18T02:13:17.120Z",
+   "similarAt": "2026-12-18T02:19:19.472Z",
    "similarError": null
   }
  },
  "telegram": {
-  "promobit": 32706
+  "promobit": 32706,
+  "pichauofertas": 56211,
+  "hardwareofertas": 65744
  },
  "deals": [
+  {
+   "itemId": "gpu",
+   "channel": "hardwareofertas",
+   "postUrl": "https://t.me/hardwareofertas/65740",
+   "date": "2026-12-17T22:11:40+00:00",
+   "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce",
+   "price": 3194,
+   "card": null,
+   "coupon": "ZAFADINHO10",
+   "store": "kabum",
+   "link": "https://eioferta.com.br/67c383-jer-Kabum",
+   "resolvedUrl": "https://www.kabum.com.br/produto/1078272/placa-de-video-nvidia-zotac-rtx-5060-8gb-twin-edge-oc-gddr7-128bits-zotac-zt-b50600h-10a",
+   "offerId": null,
+   "foundAt": "2026-12-18T02:19:19.472Z"
+  },
+  {
+   "itemId": "ram",
+   "channel": "hardwareofertas",
+   "postUrl": "https://t.me/hardwareofertas/65732",
+   "date": "2026-12-17T19:45:56+00:00",
+   "title": "Memória RAM JUHOR DDR4 8GB 3200MHz CL16 de Alto Desempenho para Desktop",
+   "price": 349,
+   "card": null,
+   "coupon": "SNBR07",
+   "store": null,
+   "link": "https://s.click.aliexpress.com/e/_c3KQ2PmH",
+   "resolvedUrl": null,
+   "offerId": null,
+   "foundAt": "2026-12-18T02:19:19.472Z"
+  },
+  {
+   "itemId": "gpu",
+   "channel": "hardwareofertas",
+   "postUrl": "https://t.me/hardwareofertas/65727",
+   "date": "2026-12-17T18:16:09+00:00",
+   "title": "Placa de Vídeo Zotac RTX 5060TI 16GB TWIN EDGE OC",
+   "price": 5039.99,
+   "card": null,
+   "coupon": "ZAFADINHO10",
+   "store": "kabum",
+   "link": "https://eioferta.com.br/6a9d0b-jer-Kabum",
+   "resolvedUrl": "https://www.kabum.com.br/produto/1078274/placa-de-video-nvidia-zotac-rtx-5060ti-16gb-twin-edge-oc-gddr7-128bits-zotac-zt-b50620h-10m",
+   "offerId": null,
+   "foundAt": "2026-12-18T02:19:19.472Z"
+  },
   {
    "itemId": "gpu",
    "channel": "promobit",
@@ -326,7 +373,7 @@
   "https://www.kabum.com.br/produto/996354@649.98": "2026-12-18T02:00:52.070Z",
   "https://www.kabum.com.br/produto/538417@717.21": "2026-12-18T02:00:52.070Z"
  },
- "checkedAt": "2026-12-18T02:13:17.120Z",
- "hash": "30d37dab6681f5e1dc7966ae4340383a8b76e7ec",
- "lastCommitAt": "2026-12-18T02:13:17.120Z"
+ "checkedAt": "2026-12-18T02:19:19.472Z",
+ "hash": "7140ea257c1c652c1765d9e48069a4fd6460422b",
+ "lastCommitAt": "2026-12-18T02:19:19.472Z"
 }

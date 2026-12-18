@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:40:24.169Z",
-   "lastOkAt": "2026-12-18T17:40:24.169Z",
+   "fetchedAt": "2026-12-18T17:45:24.634Z",
+   "lastOkAt": "2026-12-18T17:45:24.634Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T17:40:24.169Z",
-   "errorCount": 179,
+   "fetchedAt": "2026-12-18T17:45:24.634Z",
+   "errorCount": 180,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:40:24.169Z",
-   "lastOkAt": "2026-12-18T17:40:24.169Z",
+   "fetchedAt": "2026-12-18T17:45:24.634Z",
+   "lastOkAt": "2026-12-18T17:45:24.634Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:40:24.169Z",
-   "lastOkAt": "2026-12-18T17:40:24.169Z",
+   "fetchedAt": "2026-12-18T17:45:24.634Z",
+   "lastOkAt": "2026-12-18T17:45:24.634Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T17:40:24.169Z",
-   "lastOkAt": "2026-12-18T17:40:24.169Z",
+   "fetchedAt": "2026-12-18T17:45:24.634Z",
+   "lastOkAt": "2026-12-18T17:45:24.634Z",
    "errorCount": 0
   }
  },
@@ -126,13 +126,6 @@
      "pix": 3549.99,
      "card": 4176.46,
      "url": "https://www.kabum.com.br/produto/1078272"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, DLSS 4 - ZT-B50600H-10M",
-     "pix": 3599.99,
-     "card": 3999.99,
-     "url": "https://www.kabum.com.br/produto/1078268"
     },
     {
      "store": "kabum",
@@ -161,9 +154,16 @@
      "pix": 3799.99,
      "card": 4222.21,
      "url": "https://www.kabum.com.br/produto/1080040"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa De Video Zotac RTX 5060 Twin Edge 8GB Oc Gddr7 128bits - Zt-b50600h-10m",
+     "pix": 3926.9,
+     "card": 4363.22,
+     "url": "https://www.kabum.com.br/produto/905255"
     }
    ],
-   "similarAt": "2026-12-18T17:40:24.169Z",
+   "similarAt": "2026-12-18T17:45:24.634Z",
    "similarError": null
   },
   "ssd": {
@@ -174,13 +174,6 @@
     "card": 976.46
    },
    "similar": [
-    {
-     "store": "kabum",
-     "title": "SSD Lexar Nm610 Pro, 500gb, M.2 Nvme, Leitura De 3000mbs, Gravação 1700mbs, Preto, Lnm610p500g-rnnng",
-     "pix": 661.99,
-     "card": 848.71,
-     "url": "https://www.kabum.com.br/produto/1029699"
-    },
     {
      "store": "kabum",
      "title": "SSD M.2 PCie 3.0 Sandisk Plus 500gb, Nvme, Leitura 2400mb/s, Gravação 1500mb/s - Sdssda3n-500g-g26",
@@ -229,9 +222,16 @@
      "pix": 799.99,
      "card": 799.99,
      "url": "https://www.kabum.com.br/produto/621161"
+    },
+    {
+     "store": "kabum",
+     "title": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 Leitura 5000mb/s Gravação 6000mb/s- Snv3s/500g",
+     "pix": 804.64,
+     "card": 846.99,
+     "url": "https://www.kabum.com.br/produto/632571"
     }
    ],
-   "similarAt": "2026-12-18T17:40:24.169Z",
+   "similarAt": "2026-12-18T17:45:24.634Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/922165"
     }
    ],
-   "similarAt": "2026-12-18T17:40:24.169Z",
+   "similarAt": "2026-12-18T17:45:24.634Z",
    "similarError": null
   }
  },
@@ -469,9 +469,10 @@
   "https://www.kabum.com.br/produto/934694@730.56": "2026-12-18T13:35:26.194Z",
   "https://www.kabum.com.br/produto/877566@3799.99": "2026-12-18T14:50:26.135Z",
   "https://www.kabum.com.br/produto/877566@3599.99": "2026-12-18T15:30:29.650Z",
-  "https://www.kabum.com.br/produto/1078268@3599.99": "2026-12-18T15:50:27.285Z"
+  "https://www.kabum.com.br/produto/1078268@3599.99": "2026-12-18T15:50:27.285Z",
+  "https://www.kabum.com.br/produto/877565@3699.99": "2026-12-18T17:45:24.634Z"
  },
- "checkedAt": "2026-12-18T17:40:24.169Z",
- "hash": "5f0cf26746d894412e8d18a259c2ccf0f8ae77a2",
- "lastCommitAt": "2026-12-18T17:40:24.169Z"
+ "checkedAt": "2026-12-18T17:45:24.634Z",
+ "hash": "054afa73e9152eb4f615e95775ba130c40de5a14",
+ "lastCommitAt": "2026-12-18T17:45:24.634Z"
 }

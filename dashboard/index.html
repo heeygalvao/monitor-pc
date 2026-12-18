@@ -52,6 +52,10 @@
   .best .c { color: var(--muted); font-size: 12px; }
   .title-cell { max-width: 420px; } .title-cell a { color: var(--text); } .title-cell .t { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .is-best td { background: rgba(47,209,124,.06); }
+  .combo-head td { background: rgba(47,209,124,.06); border-bottom: 0; }
+  .combo-row td { background: rgba(47,209,124,.03); padding-top: 6px; padding-bottom: 6px; }
+  .combo-row td:first-child { padding-left: 30px; }
+  .combo-title { color: var(--text); display: inline-block; max-width: 560px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; vertical-align: bottom; }
   .muted { color: var(--muted); } .err { color: var(--red); font-size: 12px; }
   .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } .title-cell { max-width: 200px; } }
@@ -279,19 +283,27 @@ async function loadRunStatus() {
 function setStatus(kind, text) { $('#status').innerHTML = `<span class="dot ${kind}"></span> ${esc(text)}`; }
 
 // ---------------------------------------------------------------- cálculos
-function offerData(off) { return { ...off, ...(state.offers?.[off.id] || {}), id: off.id, url: off.url, store: storeOf(off.url) }; }
+function offerData(off) {
+  const st = state.offers?.[off.id] || {};
+  const title = st.title && !/^https?:/.test(st.title) ? st.title : off.title || st.title;
+  return { ...off, ...st, title, id: off.id, url: off.url, store: storeOf(off.url) };
+}
 const usable = (o) => o.pix != null && o.available !== false && (o.ok || o.source === 'manual' || o.source === 'telegram' || o.lastOkAt);
 const effPix = (o) => Math.min(o.pix ?? Infinity, o.coupon?.priceWithCoupon ?? Infinity);
 
 function totals() {
   const stores = {};
   let bestPix = 0, bestCard = 0, missing = [];
+  const combo = []; // peça a peça: a oferta mais barata no Pix (e o cartão dessa mesma oferta)
   for (const it of config.items) {
     const qty = it.qty || 1;
     const offs = (it.offers || []).map(offerData).filter(usable);
-    if (!offs.length) { missing.push(it.name); continue; }
-    bestPix += Math.min(...offs.map(effPix)) * qty;
-    bestCard += Math.min(...offs.map((o) => o.card ?? o.pix)) * qty;
+    if (!offs.length) { missing.push(it.name); combo.push({ item: it, offer: null, qty }); continue; }
+    const o = offs.slice().sort((a, b) => effPix(a) - effPix(b))[0];
+    const pix = effPix(o) * qty, card = (o.card ?? o.pix) * qty;
+    bestPix += pix;
+    bestCard += card;
+    combo.push({ item: it, offer: o, qty, pix, card });
     for (const o of offs) {
       const s = (stores[o.store] ||= { pix: {}, card: {} });
       s.pix[it.id] = Math.min(s.pix[it.id] ?? Infinity, effPix(o) * qty);
@@ -306,7 +318,7 @@ function totals() {
       missing: config.items.filter((i) => !has.includes(i.id)).map((i) => i.name),
     };
   }).sort((a, b) => b.n - a.n || a.pix - b.pix);
-  return { bestPix, bestCard, missing, rows };
+  return { bestPix, bestCard, missing, rows, combo };
 }
 
 // ---------------------------------------------------------------- render
@@ -322,11 +334,16 @@ function render() {
 
   const cheapestFull = t.rows.filter((r) => r.n === N).sort((a, b) => a.pix - b.pix)[0];
   $('#storeTotals').innerHTML = t.rows.length ? `
-    <table><thead><tr><th>Loja</th><th>Peças</th><th class="num">Total Pix</th><th class="num">Total cartão</th><th>Falta nessa loja</th></tr></thead><tbody>
+    <table><thead><tr><th>Loja</th><th>Peças</th><th class="num">Total Pix</th><th class="num">Total cartão</th></tr></thead><tbody>
     ${t.rows.map((r) => `<tr><td><span class="store ${r.store}">${esc(storeName(r.store))}</span> ${cheapestFull === r ? '<span class="chip green">mais barata completa</span>' : ''}</td>
-      <td>${r.n}/${N}</td><td class="num"><b>${brl(r.pix)}</b></td><td class="num">${brl(r.card)}</td>
-      <td class="muted" style="font-size:12.5px">${r.missing.length ? esc(r.missing.join(', ')) : '<span class="chip green">tem tudo</span>'}</td></tr>`).join('')}
-    <tr><td><b>🏆 Melhor combinação</b></td><td>${N - t.missing.length}/${N}</td><td class="num"><b style="color:var(--green)">${brl(t.bestPix)}</b></td><td class="num">${brl(t.bestCard)}</td><td class="muted" style="font-size:12.5px">comprando cada peça onde está mais barata</td></tr>
+      <td>${r.n}/${N}</td><td class="num"><b>${brl(r.pix)}</b></td><td class="num">${brl(r.card)}</td></tr>`).join('')}
+    <tr class="combo-head"><td><b>🏆 Melhor combinação</b></td><td>${N - t.missing.length}/${N}</td><td class="num"><b style="color:var(--green)">${brl(t.bestPix)}</b></td><td class="num"><b>${brl(t.bestCard)}</b></td></tr>
+    ${t.combo.map((c) => c.offer ? `<tr class="combo-row">
+      <td colspan="2"><div class="muted" style="font-size:12px">${esc(c.item.name)}${c.qty > 1 ? ` · ${c.qty}×` : ''}</div>
+        <a href="${esc(c.offer.url)}" target="_blank" rel="noopener" class="combo-title">${esc(c.offer.title || c.offer.url)}</a>
+        <span class="store ${c.offer.store}" style="font-size:12.5px;margin-left:6px">${esc(storeName(c.offer.store))}</span></td>
+      <td class="num">${brl(c.pix)}</td><td class="num">${brl(c.card)}</td></tr>`
+      : `<tr class="combo-row"><td colspan="2"><div class="muted" style="font-size:12px">${esc(c.item.name)}</div><span class="muted">sem preço no momento</span></td><td class="num">—</td><td class="num">—</td></tr>`).join('')}
     </tbody></table>
     <div class="muted" style="font-size:12px;margin-top:8px">Dica: adicione o mesmo produto em outras lojas (ou use “+ monitorar” nos similares) pra comparar o carrinho completo de cada loja. Frete não incluso.</div>` : '<div class="empty">Sem preços ainda.</div>';
 

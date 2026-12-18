@@ -133,7 +133,7 @@ for (const item of config.items || []) {
       const pick = cands.sort((x, y) => new Date(y.at) - new Date(x.at))[0];
       if (pick) Object.assign(cur, { available: true, ...pick.apply });
       if (cur.source === 'telegram' && tg?.title && (!cur.title || /^https?:/.test(cur.title))) cur.title = tg.title;
-      if (!cur.title) cur.title = off.title || off.url;
+      if (!cur.title || /^https?:/.test(cur.title)) cur.title = off.title || cur.title || off.url;
       const via = { manual: ' (usando preço manual)', telegram: ` (usando preço do @${cur.telegramChannel})` }[cur.source] || '';
       console.log(`✘ ${item.id} ${store}: ${e.message}${via}`);
     }

@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T14:45:24.894Z",
-   "lastOkAt": "2026-12-18T14:45:24.894Z",
+   "fetchedAt": "2026-12-18T14:50:26.135Z",
+   "lastOkAt": "2026-12-18T14:50:26.135Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T14:45:24.894Z",
-   "errorCount": 144,
+   "fetchedAt": "2026-12-18T14:50:26.135Z",
+   "errorCount": 145,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T14:45:24.894Z",
-   "lastOkAt": "2026-12-18T14:45:24.894Z",
+   "fetchedAt": "2026-12-18T14:50:26.135Z",
+   "lastOkAt": "2026-12-18T14:50:26.135Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T14:45:24.894Z",
-   "lastOkAt": "2026-12-18T14:45:24.894Z",
+   "fetchedAt": "2026-12-18T14:50:26.135Z",
+   "lastOkAt": "2026-12-18T14:50:26.135Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T14:45:24.894Z",
-   "lastOkAt": "2026-12-18T14:45:24.894Z",
+   "fetchedAt": "2026-12-18T14:50:26.135Z",
+   "lastOkAt": "2026-12-18T14:50:26.135Z",
    "errorCount": 0
   }
  },
@@ -129,10 +129,24 @@
     },
     {
      "store": "kabum",
+     "title": "Placa de Vídeo MSI RTX 5060 8G SHADOW 2X OC Geforce NVIDIA, 8GB GDDR7, 128 bits, 2535 MHz, DLSS 4, Ray Tracing - G5060-8S2C",
+     "pix": 3799.99,
+     "card": 4470.58,
+     "url": "https://www.kabum.com.br/produto/877566"
+    },
+    {
+     "store": "kabum",
      "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",
      "pix": 3799.99,
      "card": 3799.99,
      "url": "https://www.kabum.com.br/produto/1000741"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo Gigabyte RTX 5060 GAMING OC 8G NVIDIA GeForce, 8GB GDDR7, 128bits, DLSS, Triple Fan, Ray Tracing - GV-N5060GAMING OC-8GD",
+     "pix": 3799.99,
+     "card": 3799.99,
+     "url": "https://www.kabum.com.br/produto/777073"
     },
     {
      "store": "kabum",
@@ -147,23 +161,9 @@
      "pix": 3799.99,
      "card": 4222.21,
      "url": "https://www.kabum.com.br/produto/1080040"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo Gigabyte RTX 5060 EAGLE MAX OC 8GB NVIDIA GeForce, 8GB GDDR7, 128bit, Triple Fan, Ray Tracing - GV-N5060EAGLEMAX OC-8GD",
-     "pix": 3899.99,
-     "card": 4588.22,
-     "url": "https://www.kabum.com.br/produto/912220"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa De Video Zotac RTX 5060 Twin Edge 8GB Oc Gddr7 128bits - Zt-b50600h-10m",
-     "pix": 3926.9,
-     "card": 4363.22,
-     "url": "https://www.kabum.com.br/produto/905255"
     }
    ],
-   "similarAt": "2026-12-18T14:45:24.894Z",
+   "similarAt": "2026-12-18T14:50:26.135Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/632571"
     }
    ],
-   "similarAt": "2026-12-18T14:45:24.894Z",
+   "similarAt": "2026-12-18T14:50:26.135Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,14 +297,14 @@
      "url": "https://www.kabum.com.br/produto/922165"
     }
    ],
-   "similarAt": "2026-12-18T14:45:24.894Z",
+   "similarAt": "2026-12-18T14:50:26.135Z",
    "similarError": null
   }
  },
  "telegram": {
   "promobit": 32747,
   "pichauofertas": 56219,
-  "hardwareofertas": 65788
+  "hardwareofertas": 65791
  },
  "deals": [
   {
@@ -451,9 +451,10 @@
   "https://www.kabum.com.br/produto/1029699@661.99": "2026-12-18T06:45:22.518Z",
   "https://www.kabum.com.br/produto/1078272@3549.99": "2026-12-18T12:15:25.144Z",
   "https://www.kabum.com.br/produto/1096226@3399.99": "2026-12-18T12:30:28.210Z",
-  "https://www.kabum.com.br/produto/934694@730.56": "2026-12-18T13:35:26.194Z"
+  "https://www.kabum.com.br/produto/934694@730.56": "2026-12-18T13:35:26.194Z",
+  "https://www.kabum.com.br/produto/877566@3799.99": "2026-12-18T14:50:26.135Z"
  },
- "checkedAt": "2026-12-18T14:45:24.894Z",
- "hash": "d44013d61cbd82cafa8e475681901ad04953f55f",
- "lastCommitAt": "2026-12-18T14:45:24.894Z"
+ "checkedAt": "2026-12-18T14:50:26.135Z",
+ "hash": "6b7ef1aeac624a839198ad301049d3d60d3ada21",
+ "lastCommitAt": "2026-12-18T14:50:26.135Z"
 }

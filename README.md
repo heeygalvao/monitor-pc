@@ -1,13 +1,13 @@
 # 🖥️ Monitor do PC
 
-Monitor de preços das peças do PC: lê KaBuM!, Pichau e Amazon a cada ~30 min, compara Pix × cartão,
+Monitor de preços das peças do PC: lê KaBuM!, Pichau e Amazon a cada ~5 min, compara Pix × cartão,
 procura similares mais baratos na KaBuM!, varre canais públicos de promoção no Telegram atrás de
 cupons e manda alerta no Telegram (e opcionalmente WhatsApp). Tudo roda de graça, sem depender do seu computador:
 
 | Parte | Onde roda |
 | --- | --- |
-| Robô (`scripts/scrape.mjs`) | GitHub Actions, `cron` a cada 30 min (repo privado: ~1.500 dos 2.000 min grátis/mês) |
-| Dados (`data/*.json`) | no próprio repositório (privado) |
+| Robô (`scripts/scrape.mjs`) | GitHub Actions, `cron` a cada 5 min (repo público: minutos ilimitados; o GitHub às vezes atrasa ou pula rodadas) |
+| Dados (`data/*.json`) | lista de peças no `main`, preços e histórico no branch `dados` |
 | Painel (`dashboard/`) | Vercel: página + funções `/api` que guardam o token do GitHub |
 
 ## Configuração (uma vez só)

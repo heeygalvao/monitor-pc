@@ -190,13 +190,18 @@ state.deals = state.deals.filter((d) => itemIds.has(d.itemId)).slice(0, 80);
 for (const id of Object.keys(history.items)) if (!itemIds.has(id)) delete history.items[id];
 
 // ---------------------------------------------------------------- 4) Alertas
-if (firstRun) {
+if (firstRun || process.env.SEND_SUMMARY === 'true') {
   const ch = channelsConfigured();
   const lines = (config.items || []).map((i) => {
     const b = state.items[i.id]?.best;
     return `• ${esc(i.name)}: ${b ? `<b>${brl(b.pix)}</b> (${storeName(b.store)})` : 'sem preço ainda'}`;
   });
-  alerts.push(`🖥️ <b>Monitor do PC ativo!</b>\nVou checar os preços a cada ~30 min.\n\n${lines.join('\n')}`);
+  const total = (config.items || []).reduce((a, i) => a + (state.items[i.id]?.best?.pix || 0) * (i.qty || 1), 0);
+  const promos = state.deals.slice(0, 3).map((d) => `• ${esc(d.title)}: <b>${brl(d.price)}</b>${d.coupon ? ` · cupom <code>${esc(d.coupon)}</code>` : ''}`);
+  alerts.push(
+    `🖥️ <b>${firstRun ? 'Monitor do PC ativo!' : 'Resumo do monitor'}</b>\nChecando os preços a cada ~30 min.\n\n${lines.join('\n')}\n\n💰 Melhor combinação no Pix: <b>${brl(total)}</b>` +
+      (promos.length ? `\n\n📣 Promos recentes:\n${promos.join('\n')}` : '')
+  );
   console.log('Primeira rodada (linha de base). Canais:', ch);
 }
 for (const a of alerts) {

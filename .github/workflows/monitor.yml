@@ -2,7 +2,7 @@ name: monitor
 
 on:
   schedule:
-    - cron: '*/10 * * * *' # a cada 10 min (o GitHub pode atrasar alguns minutos)
+    - cron: '*/30 * * * *' # a cada 30 min (repo privado: cabe nos 2.000 min grátis/mês)
   workflow_dispatch: {} # botão "Verificar agora" do painel
   push:
     branches: [main]

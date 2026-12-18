@@ -196,7 +196,7 @@ if (firstRun) {
     const b = state.items[i.id]?.best;
     return `• ${esc(i.name)}: ${b ? `<b>${brl(b.pix)}</b> (${storeName(b.store)})` : 'sem preço ainda'}`;
   });
-  alerts.push(`🖥️ <b>Monitor do PC ativo!</b>\nVou checar os preços a cada ~10 min.\n\n${lines.join('\n')}`);
+  alerts.push(`🖥️ <b>Monitor do PC ativo!</b>\nVou checar os preços a cada ~30 min.\n\n${lines.join('\n')}`);
   console.log('Primeira rodada (linha de base). Canais:', ch);
 }
 for (const a of alerts) {

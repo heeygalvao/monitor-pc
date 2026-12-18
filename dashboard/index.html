@@ -85,7 +85,7 @@
 
 <main>
   <div id="tokenBanner" class="banner" hidden>
-    Pra <b>adicionar/remover peças</b> e forçar verificação pelo painel, cole seu token do GitHub em ⚙️ Configurações. Só visualizar não precisa de nada.
+    O repositório é privado: cole seu token do GitHub em ⚙️ Configurações pra ver os preços e editar as peças (uma vez por navegador/celular).
   </div>
 
   <section class="kpis" id="kpis"></section>
@@ -200,11 +200,10 @@ const gh = (path, opts = {}) =>
 
 async function loadFile(name) {
   if (LOCAL) return (await fetch(`../data/${name}?t=${Date.now()}`)).json();
-  if (ls.token) {
-    const r = await gh(`/contents/data/${name}?ref=main`, { headers: { Accept: 'application/vnd.github.raw+json' } });
-    if (r.ok) return r.json();
-  }
-  const r = await fetch(`https://raw.githubusercontent.com/${ls.repo}/main/data/${name}?t=${Date.now()}`);
+  // repositório privado: tudo passa pela API do GitHub com o seu token
+  if (!ls.token) throw new Error('sem token');
+  const r = await gh(`/contents/data/${name}?ref=main`, { headers: { Accept: 'application/vnd.github.raw+json' } });
+  if (r.status === 401 || r.status === 403) throw new Error('token inválido ou sem permissão');
   if (!r.ok) throw new Error(`${name}: HTTP ${r.status}`);
   return r.json();
 }
@@ -506,7 +505,10 @@ $('#dlgSettings').addEventListener('close', async () => {
 });
 $('#btnRefresh').onclick = () => triggerRun(false);
 
-loadAll().catch((e) => { setStatus('fail', 'erro ao carregar: ' + e.message); });
+loadAll().catch((e) => {
+  setStatus('fail', 'erro ao carregar: ' + e.message);
+  if (!LOCAL && (!ls.token || /token/.test(e.message))) { $('#tokenBanner').hidden = false; $('#btnSettings').click(); }
+});
 setInterval(() => { if (!document.hidden) loadAll().catch(() => {}); }, 5 * 60 * 1000);
 </script>
 </body>

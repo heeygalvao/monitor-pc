@@ -1,14 +1,14 @@
 # 🖥️ Monitor do PC
 
-Monitor de preços das peças do PC: lê KaBuM!, Pichau e Amazon a cada ~10 min, compara Pix × cartão,
+Monitor de preços das peças do PC: lê KaBuM!, Pichau e Amazon a cada ~30 min, compara Pix × cartão,
 procura similares mais baratos na KaBuM!, varre canais públicos de promoção no Telegram atrás de
-cupons e manda alerta no Telegram (e opcionalmente WhatsApp). Tudo roda de graça no GitHub:
+cupons e manda alerta no Telegram (e opcionalmente WhatsApp). Tudo roda de graça, sem depender do seu computador:
 
 | Parte | Onde roda |
 | --- | --- |
-| Robô (`scripts/scrape.mjs`) | GitHub Actions, `cron` a cada 10 min |
-| Dados (`data/*.json`) | no próprio repositório |
-| Painel (`dashboard/index.html`) | GitHub Pages |
+| Robô (`scripts/scrape.mjs`) | GitHub Actions, `cron` a cada 30 min (repo privado: ~1.500 dos 2.000 min grátis/mês) |
+| Dados (`data/*.json`) | no próprio repositório (privado) |
+| Painel (`dashboard/index.html`) | Vercel (só a página; os dados são lidos com o seu token) |
 
 ## Configuração (uma vez só)
 
@@ -26,7 +26,8 @@ Crie um token em **GitHub → Settings → Developer settings → Fine-grained t
 - Repository access: **só este repositório**
 - Permissions: **Contents: Read and write** e **Actions: Read and write**
 
-No painel, clique em ⚙️ e cole o token. Ele fica salvo só no seu navegador.
+No painel, clique em ⚙️ e cole o token (uma vez em cada navegador/celular). Ele fica salvo só no navegador
+e só é enviado para api.github.com. Sem ele o painel não mostra nada, porque o repositório é privado.
 
 ## Como usar o painel
 - **+ Nova peça**: nome, links (um por linha), palavras pra achar promoção no Telegram e termo de busca de similares.

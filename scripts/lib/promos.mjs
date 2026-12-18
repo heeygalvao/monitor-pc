@@ -25,7 +25,8 @@ export function matches(text, matchers) {
     (m) =>
       (m.all || []).length > 0 &&
       m.all.every((w) => t.includes(' ' + norm(w) + ' ') || t.includes(norm(w))) &&
-      !(m.none || []).some((w) => t.includes(' ' + norm(w) + ' '))
+      // "none" vale como palavra solta ou grudada num número (ex.: "5060ti", "5060 ti")
+      !(m.none || []).some((w) => t.includes(' ' + norm(w) + ' ') || new RegExp(`\\d${norm(w)} `).test(t))
   );
 }
 

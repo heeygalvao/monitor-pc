@@ -61,13 +61,18 @@ for (const ch of settings.telegramChannels || []) {
   try {
     const posts = await readChannel(ch);
     const lastSeen = state.telegram[ch] || 0;
+    const stats = { tried: 0, resolved: 0 };
     for (const post of posts.filter((p) => p.num > lastSeen)) {
       const kwItems = (config.items || []).filter((it) => matches(post.text, it.keywords));
       const link = post.links.find((l) => !/t\.me\//.test(l));
       let resolved = null;
       let host = '';
       try { host = new URL(link).hostname; } catch {}
-      if (link && (kwItems.length || SHORTENER_HOST.test(host))) resolved = await resolveLink(link);
+      if (link && (kwItems.length || SHORTENER_HOST.test(host))) {
+        resolved = await resolveLink(link);
+        stats.tried++;
+        if (resolved) stats.resolved++;
+      }
       const exact = resolved ? offerByKey.get(productKey(resolved)) : null;
       const targets = exact ? [exact.item] : kwItems;
       if (!targets.length) continue;
@@ -83,7 +88,7 @@ for (const ch of settings.telegramChannels || []) {
       }
     }
     if (posts.length) state.telegram[ch] = Math.max(lastSeen, ...posts.map((p) => p.num));
-    console.log(`✔ canal @${ch}: ${posts.length} posts lidos`);
+    console.log(`✔ canal @${ch}: ${posts.length} posts lidos, ${stats.resolved}/${stats.tried} links resolvidos`);
   } catch (e) {
     console.log(`✘ canal @${ch}: ${e.message}`);
   }

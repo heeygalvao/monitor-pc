@@ -339,21 +339,6 @@
   },
   {
    "itemId": "gpu",
-   "channel": "hardwareofertas",
-   "postUrl": "https://t.me/hardwareofertas/65727",
-   "date": "2026-12-17T18:16:09+00:00",
-   "title": "Placa de Vídeo Zotac RTX 5060TI 16GB TWIN EDGE OC",
-   "price": 5039.99,
-   "card": null,
-   "coupon": "ZAFADINHO10",
-   "store": "kabum",
-   "link": "https://eioferta.com.br/6a9d0b-jer-Kabum",
-   "resolvedUrl": "https://www.kabum.com.br/produto/1078274/placa-de-video-nvidia-zotac-rtx-5060ti-16gb-twin-edge-oc-gddr7-128bits-zotac-zt-b50620h-10m",
-   "offerId": null,
-   "foundAt": "2026-12-18T02:19:19.472Z"
-  },
-  {
-   "itemId": "gpu",
    "channel": "promobit",
    "postUrl": "https://t.me/ofertasdecomputador/32705",
    "date": "2026-12-17T22:11:21+00:00",

@@ -1,0 +1,46 @@
+name: monitor
+
+on:
+  schedule:
+    - cron: '*/10 * * * *' # a cada 10 min (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch: {} # botão "Verificar agora" do painel
+  push:
+    branches: [main]
+    paths: ['data/config.json'] # peça adicionada/removida pelo painel → verifica na hora
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Buscar preços, promoções e mandar alertas
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+        run: node scripts/scrape.mjs
+      - name: Salvar dados
+        run: |
+          if [ ! -f .commit-needed ]; then echo "nada mudou"; exit 0; fi
+          git config user.name "monitor-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json data/history.json
+          git diff --cached --quiet && exit 0
+          git commit -m "dados: $(date -u +'%Y-%m-%d %H:%M') UTC" -q
+          for i in 1 2 3; do
+            git pull --rebase -q -X theirs origin main && git push -q && exit 0
+            sleep 5
+          done
+          exit 1

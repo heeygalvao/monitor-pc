@@ -1,0 +1,57 @@
+# 🖥️ Monitor do PC
+
+Monitor de preços das peças do PC: lê KaBuM!, Pichau e Amazon a cada ~10 min, compara Pix × cartão,
+procura similares mais baratos na KaBuM!, varre canais públicos de promoção no Telegram atrás de
+cupons e manda alerta no Telegram (e opcionalmente WhatsApp). Tudo roda de graça no GitHub:
+
+| Parte | Onde roda |
+| --- | --- |
+| Robô (`scripts/scrape.mjs`) | GitHub Actions, `cron` a cada 10 min |
+| Dados (`data/*.json`) | no próprio repositório |
+| Painel (`dashboard/index.html`) | GitHub Pages |
+
+## Configuração (uma vez só)
+
+### 1. Bot do Telegram
+1. No Telegram, fale com **@BotFather** → `/newbot` → escolha nome → copie o **token**.
+2. Mande qualquer mensagem pro seu bot novo.
+3. Abra `https://api.telegram.org/bot<TOKEN>/getUpdates` e copie o `chat.id`.
+4. Em **Settings → Secrets and variables → Actions** do repositório, crie:
+   - `TELEGRAM_BOT_TOKEN`
+   - `TELEGRAM_CHAT_ID`
+   - (opcional, WhatsApp) `CALLMEBOT_PHONE` e `CALLMEBOT_APIKEY`
+
+### 2. Token pro painel editar
+Crie um token em **GitHub → Settings → Developer settings → Fine-grained tokens**:
+- Repository access: **só este repositório**
+- Permissions: **Contents: Read and write** e **Actions: Read and write**
+
+No painel, clique em ⚙️ e cole o token. Ele fica salvo só no seu navegador.
+
+## Como usar o painel
+- **+ Nova peça**: nome, links (um por linha), palavras pra achar promoção no Telegram e termo de busca de similares.
+- **Colar link de outra loja**: adiciona a mesma peça em outra loja, pra comparar o carrinho por loja.
+- **+ monitorar** nos similares: passa a acompanhar aquele produto.
+- **✏️**: preço manual (pra quando a loja bloquear o robô).
+- **🎯 meta**: avisa quando o Pix chegar no valor.
+- **⟳ Verificar agora**: roda o robô na hora.
+
+## Alertas
+- 📉 preço caiu (≥ `minDropPercent`, padrão 2%)
+- 🏆 menor preço já visto · 🎯 meta atingida · ✅ voltou ao estoque
+- 🏷 cupom apareceu na página (Amazon)
+- 🔎 similar mais barato na KaBuM!
+- 📣 post de promoção/cupom no Telegram que cita sua peça
+
+## Limitações honestas
+- **Cupons não são “testados” no carrinho**: isso exigiria logar na sua conta da loja. O robô mostra o
+  código e o preço anunciado no post, e detecta os cupons “clicáveis” da Amazon.
+- **Pichau** às vezes bloqueia robôs; nesse caso o painel mostra ⚠️ e você pode usar ✏️ preço manual.
+- **Amazon** às vezes pede captcha; a próxima rodada costuma passar.
+- O preço no cartão da KaBuM! considera até 10x sem juros. Frete não está incluso.
+
+## Rodar local
+```bash
+DRY_RUN=1 node scripts/scrape.mjs   # não envia alertas
+python3 -m http.server 8765         # e abra http://localhost:8765/dashboard/
+```

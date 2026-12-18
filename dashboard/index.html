@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Monitor do PC</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖥️</text></svg>" />
+<style>
+  :root {
+    --bg: #0d0f14; --panel: #151922; --panel2: #1b2030; --line: #262c3d; --text: #e7eaf2; --muted: #8b93a7;
+    --accent: #7c5cff; --green: #2fd17c; --red: #ff5d6c; --amber: #ffb547; --blue: #4ea1ff;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  a { color: var(--blue); text-decoration: none; } a:hover { text-decoration: underline; }
+  header { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; padding: 14px 22px; background: rgba(13,15,20,.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 18px; margin: 0; letter-spacing: .2px; }
+  header .sub { color: var(--muted); font-size: 12.5px; }
+  header .sp { flex: 1; }
+  main { max-width: 1180px; margin: 0 auto; padding: 22px; display: grid; gap: 22px; }
+  button, .btn { font: inherit; border: 1px solid var(--line); background: var(--panel2); color: var(--text); padding: 7px 12px; border-radius: 10px; cursor: pointer; }
+  button:hover { border-color: #3a4260; } button.primary { background: var(--accent); border-color: var(--accent); color: white; }
+  button.ghost { background: transparent; } button.small { padding: 3px 8px; font-size: 12.5px; border-radius: 8px; }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  input, textarea, select { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 9px; padding: 7px 10px; width: 100%; }
+  textarea { min-height: 70px; resize: vertical; }
+  label { display: grid; gap: 4px; color: var(--muted); font-size: 12.5px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+  .panel h2 { font-size: 15px; margin: 0 0 12px; display: flex; align-items: center; gap: 8px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .kpi .l { color: var(--muted); font-size: 12.5px; } .kpi .v { font-size: 26px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .kpi .h { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: var(--muted); font-weight: 500; font-size: 12px; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tr:last-child td { border-bottom: 0; }
+  .num { text-align: right; white-space: nowrap; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 99px; font-size: 11.5px; background: var(--panel2); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+  .chip.green { color: var(--green); border-color: #1f5a3c; background: #12261c; }
+  .chip.red { color: var(--red); border-color: #5a1f27; background: #2a1418; }
+  .chip.amber { color: var(--amber); border-color: #5a4320; background: #2a2114; }
+  .chip.accent { color: #b9a8ff; border-color: #3b2f7a; background: #1d1838; }
+  .store { font-weight: 600; } .store.kabum { color: #ff8a3d; } .store.amazon { color: #ffb547; } .store.pichau { color: #ff5d6c; } .store.terabyte { color: #4ea1ff; }
+  .items { display: grid; gap: 16px; }
+  .item-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+  .item-head h3 { margin: 0; font-size: 16px; }
+  .item-head .best { margin-left: auto; text-align: right; }
+  .best .p { font-size: 20px; font-weight: 700; color: var(--green); }
+  .best .c { color: var(--muted); font-size: 12px; }
+  .title-cell { max-width: 420px; } .title-cell a { color: var(--text); } .title-cell .t { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .is-best td { background: rgba(47,209,124,.06); }
+  .muted { color: var(--muted); } .err { color: var(--red); font-size: 12px; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } .title-cell { max-width: 200px; } }
+  details { margin-top: 10px; } summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+  .spark { display: block; }
+  .deal { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .deal:last-child { border-bottom: 0; }
+  .deal .meta { color: var(--muted); font-size: 12px; }
+  .deal .price { font-weight: 700; font-size: 16px; text-align: right; }
+  code.cp { background: #1d1838; color: #cbbcff; padding: 2px 7px; border-radius: 6px; cursor: pointer; border: 1px dashed #4b3d99; }
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--panel2); border: 1px solid var(--line); padding: 10px 16px; border-radius: 12px; z-index: 50; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; width: min(560px, 94vw); }
+  dialog::backdrop { background: rgba(0,0,0,.6); }
+  dialog h3 { margin-top: 0; }
+  .banner { padding: 12px 16px; border-radius: 12px; background: #1d1838; border: 1px solid #3b2f7a; color: #d6ccff; }
+  .empty { color: var(--muted); padding: 10px 0; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; background: var(--muted); }
+  .dot.ok { background: var(--green); } .dot.run { background: var(--amber); animation: pulse 1s infinite; } .dot.fail { background: var(--red); }
+  @keyframes pulse { 50% { opacity: .3; } }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>🖥️ Monitor do PC</h1>
+    <div class="sub" id="status"><span class="dot"></span> carregando…</div>
+  </div>
+  <div class="sp"></div>
+  <button id="btnRefresh" title="Pede uma verificação agora">⟳ Verificar agora</button>
+  <button id="btnSettings" class="ghost" title="Configurações">⚙️</button>
+</header>
+
+<main>
+  <div id="tokenBanner" class="banner" hidden>
+    Pra <b>adicionar/remover peças</b> e forçar verificação pelo painel, cole seu token do GitHub em ⚙️ Configurações. Só visualizar não precisa de nada.
+  </div>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="panel">
+    <h2>🏪 Total comprando tudo em cada loja</h2>
+    <div id="storeTotals"></div>
+  </section>
+
+  <section>
+    <div class="row" style="margin-bottom:12px">
+      <h2 style="font-size:15px;margin:0">🧩 Peças</h2>
+      <div style="flex:1"></div>
+      <button class="primary" id="btnAddItem">+ Nova peça</button>
+    </div>
+    <div class="items" id="items"></div>
+  </section>
+
+  <section class="panel">
+    <h2>📣 Promoções e cupons encontrados <span class="chip" id="dealsCount"></span></h2>
+    <div class="muted" style="font-size:12.5px;margin:-6px 0 8px">Posts de canais públicos do Telegram que citam suas peças. Clique no cupom pra copiar.</div>
+    <div id="deals"></div>
+  </section>
+</main>
+
+<!-- Nova peça -->
+<dialog id="dlgItem">
+  <form method="dialog" id="formItem" class="grid" style="display:grid;gap:12px">
+    <h3>Nova peça</h3>
+    <div class="grid2">
+      <label>Nome<input name="name" required placeholder="Ex.: Fonte 650W 80 Plus Bronze" /></label>
+      <label>Categoria<input name="category" placeholder="Fonte, Processador, Gabinete…" /></label>
+    </div>
+    <div class="grid2">
+      <label>Quantidade<input name="qty" type="number" min="1" value="1" /></label>
+      <label>Meta de preço no Pix (opcional)<input name="target" type="number" step="0.01" placeholder="Ex.: 399.90" /></label>
+    </div>
+    <label>Links do produto (um por linha — KaBuM, Pichau, Amazon…)<textarea name="links" placeholder="https://www.kabum.com.br/produto/…"></textarea></label>
+    <label>Palavras pra achar promoções no Telegram (todas precisam aparecer, separadas por vírgula)<input name="keywords" placeholder="fonte, 650w" /></label>
+    <label>Buscar similares na KaBuM (opcional — termo de busca)<input name="similar" placeholder="fonte 650w 80 plus" /></label>
+    <div class="row" style="justify-content:flex-end">
+      <button value="cancel" formnovalidate class="ghost">Cancelar</button>
+      <button value="ok" class="primary">Adicionar</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Preço manual -->
+<dialog id="dlgManual">
+  <form method="dialog" id="formManual" style="display:grid;gap:12px">
+    <h3>Preço manual</h3>
+    <div class="muted" style="font-size:12.5px">Use quando a loja bloquear o robô. Vale até o robô conseguir ler um preço mais novo.</div>
+    <div class="grid2">
+      <label>Pix / à vista<input name="pix" type="number" step="0.01" required /></label>
+      <label>Total no cartão<input name="card" type="number" step="0.01" /></label>
+    </div>
+    <div class="row" style="justify-content:flex-end">
+      <button value="cancel" formnovalidate class="ghost">Cancelar</button>
+      <button value="ok" class="primary">Salvar</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Configurações -->
+<dialog id="dlgSettings">
+  <form method="dialog" id="formSettings" style="display:grid;gap:12px">
+    <h3>⚙️ Configurações</h3>
+    <label>Repositório no GitHub<input name="repo" placeholder="usuario/monitor-pc" /></label>
+    <label>Token do GitHub (fine-grained, só deste repositório: Contents + Actions = Read and write)
+      <input name="token" type="password" placeholder="github_pat_…" autocomplete="off" />
+    </label>
+    <div class="muted" style="font-size:12px">O token fica salvo só neste navegador (localStorage) e só é enviado para api.github.com.</div>
+    <hr style="border:0;border-top:1px solid var(--line);width:100%" />
+    <label>Canais públicos do Telegram para vigiar (separados por vírgula, sem @)<input name="channels" /></label>
+    <label>Avisar quando o preço cair pelo menos (%)<input name="minDrop" type="number" step="0.5" min="0" /></label>
+    <div class="row" style="justify-content:flex-end">
+      <button value="cancel" formnovalidate class="ghost">Cancelar</button>
+      <button value="ok" class="primary">Salvar</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+// ---------------------------------------------------------------- config / dados
+const DEFAULT_REPO = 'heeygalvao/monitor-pc';
+const LOCAL = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+const STORES = { kabum: 'KaBuM!', pichau: 'Pichau', amazon: 'Amazon', terabyte: 'Terabyte', mercadolivre: 'Mercado Livre' };
+const ls = { get repo() { return localStorage.getItem('repo') || guessRepo() || DEFAULT_REPO; }, get token() { return localStorage.getItem('ghToken') || ''; } };
+function guessRepo() {
+  if (location.hostname.endsWith('.github.io')) {
+    const owner = location.hostname.split('.')[0];
+    const repo = location.pathname.split('/').filter(Boolean)[0];
+    if (repo) return `${owner}/${repo}`;
+  }
+  return null;
+}
+
+let config, state, history, configSha;
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const brl = (n) => (n == null || !isFinite(n) ? '—' : n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }));
+const storeOf = (url) => { try { const h = new URL(url).hostname; return h.includes('kabum') ? 'kabum' : h.includes('pichau') ? 'pichau' : h.includes('amazon') ? 'amazon' : h.includes('terabyte') ? 'terabyte' : h.includes('mercadoli') ? 'mercadolivre' : h.replace(/^www\./, '').split('.')[0]; } catch { return '?'; } };
+const storeName = (s) => STORES[s] || s;
+const ago = (iso) => { if (!iso) return '—'; const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 1 ? 'agora' : m < 60 ? `há ${m} min` : m < 1440 ? `há ${Math.round(m / 60)} h` : `há ${Math.round(m / 1440)} d`; };
+function toast(msg, ms = 3500) { const t = document.createElement('div'); t.className = 'toast'; t.innerHTML = msg; document.body.append(t); setTimeout(() => t.remove(), ms); }
+
+const gh = (path, opts = {}) =>
+  fetch(`https://api.github.com/repos/${ls.repo}${path}`, {
+    ...opts,
+    headers: { Accept: 'application/vnd.github+json', ...(ls.token ? { Authorization: `Bearer ${ls.token}` } : {}), ...(opts.headers || {}) },
+  });
+
+async function loadFile(name) {
+  if (LOCAL) return (await fetch(`../data/${name}?t=${Date.now()}`)).json();
+  if (ls.token) {
+    const r = await gh(`/contents/data/${name}?ref=main`, { headers: { Accept: 'application/vnd.github.raw+json' } });
+    if (r.ok) return r.json();
+  }
+  const r = await fetch(`https://raw.githubusercontent.com/${ls.repo}/main/data/${name}?t=${Date.now()}`);
+  if (!r.ok) throw new Error(`${name}: HTTP ${r.status}`);
+  return r.json();
+}
+
+async function loadAll() {
+  [config, state, history] = await Promise.all([loadFile('config.json'), loadFile('state.json').catch(() => ({ offers: {}, items: {}, deals: [] })), loadFile('history.json').catch(() => ({ items: {}, offers: {} }))]);
+  render();
+  loadRunStatus();
+}
+
+// ---------------------------------------------------------------- gravação (GitHub API)
+const b64 = (s) => btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+async function saveConfig(mutate, msg) {
+  if (!ls.token) { toast('⚠️ Cole seu token do GitHub em ⚙️ Configurações primeiro.'); $('#dlgSettings').showModal(); return false; }
+  // relê a versão mais nova antes de alterar (evita sobrescrever outra edição)
+  const cur = await gh('/contents/data/config.json?ref=main');
+  if (!cur.ok) { toast(`Erro lendo config (${cur.status}). Confira repo/token.`); return false; }
+  const meta = await cur.json();
+  const fresh = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(meta.content.replace(/\n/g, '')), (c) => c.charCodeAt(0))));
+  mutate(fresh);
+  const put = await gh('/contents/data/config.json', {
+    method: 'PUT',
+    body: JSON.stringify({ message: `painel: ${msg}`, content: b64(JSON.stringify(fresh, null, 2) + '\n'), sha: meta.sha, branch: 'main' }),
+  });
+  if (!put.ok) { toast(`Erro ao salvar (${put.status}). O token tem permissão Contents: write?`); return false; }
+  config = fresh;
+  render();
+  toast(`✅ ${esc(msg)} — buscando preços…`);
+  setTimeout(pollRun, 8000); // salvar config.json já dispara o workflow "monitor"
+  return true;
+}
+
+async function triggerRun(quiet) {
+  if (!ls.token) { toast('⚠️ Precisa do token do GitHub (⚙️) pra forçar uma verificação.'); return; }
+  const r = await gh('/actions/workflows/monitor.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: 'main' }) });
+  if (!r.ok) { toast(`Não consegui iniciar (${r.status}). O token tem permissão Actions: write?`); return; }
+  if (!quiet) toast('⟳ Verificação iniciada. Leva ~1–2 min.');
+  setTimeout(pollRun, 6000);
+}
+async function pollRun() {
+  const run = await loadRunStatus();
+  if (run && run.status !== 'completed') setTimeout(pollRun, 8000);
+  else if (run) { await loadAll(); toast('Preços atualizados.'); }
+}
+async function loadRunStatus() {
+  if (LOCAL) { setStatus('ok', `dados locais · verificado ${ago(state?.checkedAt)}`); return null; }
+  try {
+    const r = await gh('/actions/workflows/monitor.yml/runs?per_page=1');
+    const run = (await r.json()).workflow_runs?.[0];
+    if (!run) { setStatus('', `verificado ${ago(state?.checkedAt)}`); return null; }
+    if (run.status !== 'completed') setStatus('run', 'verificando preços agora…');
+    else setStatus(run.conclusion === 'success' ? 'ok' : 'fail', `última verificação ${ago(run.updated_at)}${run.conclusion !== 'success' ? ' (falhou)' : ''}`);
+    return run;
+  } catch { setStatus('', `verificado ${ago(state?.checkedAt)}`); return null; }
+}
+function setStatus(kind, text) { $('#status').innerHTML = `<span class="dot ${kind}"></span> ${esc(text)}`; }
+
+// ---------------------------------------------------------------- cálculos
+function offerData(off) { return { ...off, ...(state.offers?.[off.id] || {}), id: off.id, url: off.url, store: storeOf(off.url) }; }
+const usable = (o) => o.pix != null && o.available !== false && (o.ok || o.source === 'manual' || o.lastOkAt);
+const effPix = (o) => Math.min(o.pix ?? Infinity, o.coupon?.priceWithCoupon ?? Infinity);
+
+function totals() {
+  const stores = {};
+  let bestPix = 0, bestCard = 0, missing = [];
+  for (const it of config.items) {
+    const qty = it.qty || 1;
+    const offs = (it.offers || []).map(offerData).filter(usable);
+    if (!offs.length) { missing.push(it.name); continue; }
+    bestPix += Math.min(...offs.map(effPix)) * qty;
+    bestCard += Math.min(...offs.map((o) => o.card ?? o.pix)) * qty;
+    for (const o of offs) {
+      const s = (stores[o.store] ||= { pix: {}, card: {} });
+      s.pix[it.id] = Math.min(s.pix[it.id] ?? Infinity, effPix(o) * qty);
+      s.card[it.id] = Math.min(s.card[it.id] ?? Infinity, (o.card ?? o.pix) * qty);
+    }
+  }
+  const rows = Object.entries(stores).map(([store, s]) => {
+    const has = Object.keys(s.pix);
+    return {
+      store, n: has.length,
+      pix: has.reduce((a, k) => a + s.pix[k], 0), card: has.reduce((a, k) => a + s.card[k], 0),
+      missing: config.items.filter((i) => !has.includes(i.id)).map((i) => i.name),
+    };
+  }).sort((a, b) => b.n - a.n || a.pix - b.pix);
+  return { bestPix, bestCard, missing, rows };
+}
+
+// ---------------------------------------------------------------- render
+function render() {
+  const t = totals();
+  const N = config.items.length;
+  const dealsToday = (state.deals || []).filter((d) => Date.now() - new Date(d.date || d.foundAt) < 864e5).length;
+  $('#tokenBanner').hidden = !!ls.token || LOCAL;
+  $('#kpis').innerHTML = `
+    <div class="kpi"><div class="l">Melhor combinação · Pix / à vista</div><div class="v" style="color:var(--green)">${brl(t.bestPix)}</div><div class="h">menor preço de cada peça, misturando lojas${t.missing.length ? ` · faltam ${t.missing.length}` : ''}</div></div>
+    <div class="kpi"><div class="l">Melhor combinação · cartão</div><div class="v">${brl(t.bestCard)}</div><div class="h">diferença pro Pix: ${brl(t.bestCard - t.bestPix)}</div></div>
+    <div class="kpi"><div class="l">Peças monitoradas</div><div class="v">${N}</div><div class="h">${config.items.reduce((a, i) => a + (i.offers || []).length, 0)} links em ${t.rows.length} lojas</div></div>
+    <div class="kpi"><div class="l">Promoções nas últimas 24h</div><div class="v">${dealsToday}</div><div class="h">canais: ${esc((config.settings?.telegramChannels || []).map((c) => '@' + c).join(', ') || 'nenhum')}</div></div>`;
+
+  const cheapestFull = t.rows.filter((r) => r.n === N).sort((a, b) => a.pix - b.pix)[0];
+  $('#storeTotals').innerHTML = t.rows.length ? `
+    <table><thead><tr><th>Loja</th><th>Peças</th><th class="num">Total Pix</th><th class="num">Total cartão</th><th>Falta nessa loja</th></tr></thead><tbody>
+    ${t.rows.map((r) => `<tr><td><span class="store ${r.store}">${esc(storeName(r.store))}</span> ${cheapestFull === r ? '<span class="chip green">mais barata completa</span>' : ''}</td>
+      <td>${r.n}/${N}</td><td class="num"><b>${brl(r.pix)}</b></td><td class="num">${brl(r.card)}</td>
+      <td class="muted" style="font-size:12.5px">${r.missing.length ? esc(r.missing.join(', ')) : '<span class="chip green">tem tudo</span>'}</td></tr>`).join('')}
+    <tr><td><b>🏆 Melhor combinação</b></td><td>${N - t.missing.length}/${N}</td><td class="num"><b style="color:var(--green)">${brl(t.bestPix)}</b></td><td class="num">${brl(t.bestCard)}</td><td class="muted" style="font-size:12.5px">comprando cada peça onde está mais barata</td></tr>
+    </tbody></table>
+    <div class="muted" style="font-size:12px;margin-top:8px">Dica: adicione o mesmo produto em outras lojas (ou use “+ monitorar” nos similares) pra comparar o carrinho completo de cada loja. Frete não incluso.</div>` : '<div class="empty">Sem preços ainda.</div>';
+
+  $('#items').innerHTML = config.items.map(renderItem).join('') || '<div class="panel empty">Nenhuma peça. Clique em “+ Nova peça”.</div>';
+  renderDeals();
+}
+
+function sparkline(points) {
+  if (!points || points.length < 2) return '';
+  const w = 160, h = 36, xs = points.map((p) => +new Date(p[0])), ys = points.map((p) => p[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const X = (x) => ((x - x0) / (x1 - x0 || 1)) * (w - 4) + 2, Y = (y) => h - 3 - ((y - y0) / (y1 - y0 || 1)) * (h - 6);
+  const d = points.map((p, i) => `${i ? 'L' : 'M'}${X(xs[i]).toFixed(1)},${Y(ys[i]).toFixed(1)}`).join('');
+  const up = ys[ys.length - 1] > ys[0];
+  return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-label="histórico"><path d="${d}" fill="none" stroke="${up ? 'var(--red)' : 'var(--green)'}" stroke-width="2" stroke-linejoin="round"/></svg>
+    <div class="muted" style="font-size:11px">mín ${brl(y0)} · máx ${brl(y1)}</div>`;
+}
+
+function renderItem(it) {
+  const is = state.items?.[it.id] || {};
+  const offs = (it.offers || []).map(offerData);
+  const best = is.best;
+  const deals = (state.deals || []).filter((d) => d.itemId === it.id);
+  return `<article class="panel" data-item="${esc(it.id)}">
+    <div class="item-head">
+      <h3>${esc(it.name)}</h3>
+      ${it.category ? `<span class="chip">${esc(it.category)}</span>` : ''}
+      <span class="chip" title="quantidade">× <input data-act="qty" data-item="${esc(it.id)}" type="number" min="1" value="${it.qty || 1}" style="width:46px;padding:0 4px;border:0;background:transparent" /></span>
+      <span class="chip ${it.targetPix && best && best.pix <= it.targetPix ? 'green' : ''}" title="avisa quando o Pix chegar nesse valor">🎯 <input data-act="target" data-item="${esc(it.id)}" type="number" step="1" placeholder="meta" value="${it.targetPix ?? ''}" style="width:72px;padding:0 4px;border:0;background:transparent" /></span>
+      ${deals.length ? `<a class="chip accent" href="#deals">📣 ${deals.length} promo${deals.length > 1 ? 's' : ''}</a>` : ''}
+      <div class="best">
+        ${best ? `<div class="p">${brl(best.pix)}</div><div class="c">no Pix · ${esc(storeName(best.store))}${is.lowestEver ? ` · menor já visto ${brl(is.lowestEver.pix)}` : ''}</div>` : '<div class="muted">sem preço</div>'}
+      </div>
+      <div>${sparkline(history.items?.[it.id])}</div>
+    </div>
+    <table>
+      <thead><tr><th>Loja</th><th>Produto</th><th class="num">Pix / à vista</th><th class="num">Cartão</th><th>Status</th><th></th></tr></thead>
+      <tbody>${offs.map((o) => renderOffer(it, o, best)).join('') || '<tr><td colspan="6" class="empty">Nenhum link ainda.</td></tr>'}</tbody>
+    </table>
+    <div class="row" style="margin-top:10px">
+      <input placeholder="Colar link de outra loja pra comparar…" data-newlink="${esc(it.id)}" style="flex:1;min-width:220px" />
+      <button class="small" data-act="addlink" data-item="${esc(it.id)}">+ Adicionar link</button>
+      <button class="small ghost" data-act="rmitem" data-item="${esc(it.id)}" title="Remover peça">🗑 peça</button>
+    </div>
+    ${is.similar?.length ? `<details><summary>🔎 ${is.similar.length} similares na KaBuM${best ? ` · ${is.similar.filter((s) => s.pix < best.pix).length} mais baratos que o seu melhor` : ''} <span class="muted">(${ago(is.similarAt)})</span></summary>
+      <table style="margin-top:6px"><tbody>${is.similar.map((s) => `<tr>
+        <td class="title-cell"><a href="${esc(s.url)}" target="_blank" rel="noopener"><span class="t">${esc(s.title)}</span></a></td>
+        <td class="num"><b style="color:${best && s.pix < best.pix ? 'var(--green)' : 'inherit'}">${brl(s.pix)}</b></td><td class="num muted">${brl(s.card)}</td>
+        <td><button class="small" data-act="track" data-item="${esc(it.id)}" data-url="${esc(s.url)}" data-title="${esc(s.title)}">+ monitorar</button></td></tr>`).join('')}</tbody></table></details>` : ''}
+  </article>`;
+}
+
+function renderOffer(it, o, best) {
+  const isBest = best && best.offerId === o.id;
+  let status;
+  if (o.ok === false && o.source === 'manual') status = `<span class="chip amber" title="${esc(o.error)}">✏️ manual ${ago(o.manualAt)}</span>`;
+  else if (o.ok === false) status = `<span class="chip red" title="${esc(o.error)}">⚠️ ${o.lastOkAt ? `sem leitura (última ${ago(o.lastOkAt)})` : 'não leu'}</span>`;
+  else if (o.available === false) status = '<span class="chip red">indisponível</span>';
+  else if (o.ok) status = '<span class="chip green">ok</span>';
+  else status = '<span class="chip">aguardando 1ª leitura</span>';
+  const parc = o.installments ? `<div class="muted" style="font-size:11.5px">${o.installments.n}x ${brl(o.installments.value)}</div>` : '';
+  const coupon = o.coupon ? `<div><span class="chip accent">🏷 ${esc(o.coupon.text)}${o.coupon.priceWithCoupon ? ` → ${brl(o.coupon.priceWithCoupon)}` : ''}</span></div>` : '';
+  const pixOff = o.pix && o.card && o.card > o.pix ? `<div class="muted" style="font-size:11.5px">-${Math.round((1 - o.pix / o.card) * 100)}% no Pix</div>` : '';
+  return `<tr class="${isBest ? 'is-best' : ''}">
+    <td><span class="store ${o.store}">${esc(storeName(o.store))}</span>${isBest ? '<div><span class="chip green">melhor</span></div>' : ''}</td>
+    <td class="title-cell"><a href="${esc(o.url)}" target="_blank" rel="noopener"><span class="t">${esc(o.title || o.url)}</span></a>${o.seller && o.store === 'amazon' ? `<div class="muted" style="font-size:11.5px">vendido por ${esc(o.seller)}</div>` : ''}${coupon}${o.ok === false ? `<div class="err">${esc(o.error)}</div>` : ''}</td>
+    <td class="num"><b>${brl(o.pix)}</b>${pixOff}</td>
+    <td class="num">${brl(o.card)}${parc}</td>
+    <td>${status}</td>
+    <td class="num" style="white-space:nowrap"><button class="small ghost" data-act="manual" data-item="${esc(it.id)}" data-offer="${esc(o.id)}" title="Informar preço manualmente">✏️</button><button class="small ghost" data-act="rmoffer" data-item="${esc(it.id)}" data-offer="${esc(o.id)}" title="Remover link">✕</button></td>
+  </tr>`;
+}
+
+function renderDeals() {
+  const deals = state.deals || [];
+  $('#dealsCount').textContent = deals.length;
+  const names = Object.fromEntries(config.items.map((i) => [i.id, i.name]));
+  $('#deals').id = 'deals';
+  $('#deals').innerHTML = deals.length ? deals.slice(0, 40).map((d) => {
+    const best = state.items?.[d.itemId]?.best;
+    const cheaper = d.price && best && d.price < best.pix;
+    return `<div class="deal">
+      <div>
+        <div><a href="${esc(d.link)}" target="_blank" rel="noopener">${esc(d.title)}</a></div>
+        <div class="meta">${esc(names[d.itemId] || d.itemId)} · ${d.store ? esc(storeName(d.store)) + ' · ' : ''}<a href="${esc(d.postUrl)}" target="_blank" rel="noopener">@${esc(d.channel)}</a> · ${ago(d.date || d.foundAt)}</div>
+        ${d.coupon ? `<div style="margin-top:4px">${/^[A-Z0-9_-]+$/.test(d.coupon) ? `🏷 <code class="cp" data-copy="${esc(d.coupon)}" title="copiar">${esc(d.coupon)}</code>` : `<span class="chip accent">🏷 ${esc(d.coupon)}</span>`}</div>` : ''}
+      </div>
+      <div class="price" style="color:${cheaper ? 'var(--green)' : 'inherit'}">${brl(d.price)}${cheaper ? '<div class="chip green" style="font-weight:400">abaixo do seu melhor</div>' : ''}</div>
+    </div>`;
+  }).join('') : '<div class="empty">Nada ainda — o robô avisa quando aparecer algo das suas peças.</div>';
+}
+
+// ---------------------------------------------------------------- ações
+const slug = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 30);
+const newOfferId = (itemId, url) => `${itemId}-${storeOf(url)}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}`;
+const validUrl = (u) => { try { return /^https?:$/.test(new URL(u).protocol); } catch { return false; } };
+
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-act], [data-copy]');
+  if (!b) return;
+  if (b.dataset.copy) { await navigator.clipboard.writeText(b.dataset.copy); toast(`Cupom <b>${esc(b.dataset.copy)}</b> copiado`); return; }
+  const { act, item, offer } = b.dataset;
+  if (act === 'addlink') {
+    const inp = document.querySelector(`[data-newlink="${CSS.escape(item)}"]`);
+    const url = inp.value.trim();
+    if (!validUrl(url)) return toast('Cole um link válido (https://…)');
+    b.disabled = true;
+    await saveConfig((c) => c.items.find((i) => i.id === item).offers.push({ id: newOfferId(item, url), url }), `link adicionado (${storeName(storeOf(url))})`);
+    b.disabled = false;
+  }
+  if (act === 'track') {
+    b.disabled = true;
+    await saveConfig((c) => c.items.find((i) => i.id === item).offers.push({ id: newOfferId(item, b.dataset.url), url: b.dataset.url, title: b.dataset.title }), 'similar adicionado ao monitor');
+  }
+  if (act === 'rmoffer') {
+    const o = config.items.find((i) => i.id === item)?.offers.find((x) => x.id === offer);
+    if (!confirm(`Parar de monitorar este link?\n\n${state.offers?.[offer]?.title || o?.url}`)) return;
+    await saveConfig((c) => { const it = c.items.find((i) => i.id === item); it.offers = it.offers.filter((x) => x.id !== offer); }, 'link removido');
+  }
+  if (act === 'rmitem') {
+    const it = config.items.find((i) => i.id === item);
+    if (!confirm(`Remover a peça "${it.name}" e todos os ${it.offers.length} links dela?`)) return;
+    await saveConfig((c) => { c.items = c.items.filter((i) => i.id !== item); }, `peça removida: ${it.name}`);
+  }
+  if (act === 'manual') {
+    const f = $('#formManual'), o = state.offers?.[offer] || {};
+    f.pix.value = o.pix ?? ''; f.card.value = o.card ?? '';
+    $('#dlgManual').dataset.item = item; $('#dlgManual').dataset.offer = offer;
+    $('#dlgManual').showModal();
+  }
+});
+
+document.addEventListener('change', async (e) => {
+  const el = e.target;
+  if (el.dataset.act === 'qty') {
+    const v = Math.max(1, parseInt(el.value) || 1);
+    await saveConfig((c) => { c.items.find((i) => i.id === el.dataset.item).qty = v; }, `quantidade = ${v}`);
+  }
+  if (el.dataset.act === 'target') {
+    const v = el.value ? parseFloat(el.value) : null;
+    await saveConfig((c) => { c.items.find((i) => i.id === el.dataset.item).targetPix = v; }, v ? `meta = ${brl(v)}` : 'meta removida');
+  }
+});
+document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.dataset.newlink) document.querySelector(`[data-act="addlink"][data-item="${CSS.escape(e.target.dataset.newlink)}"]`).click(); });
+
+$('#dlgManual').addEventListener('close', async () => {
+  const d = $('#dlgManual'); if (d.returnValue !== 'ok') return;
+  const f = $('#formManual'), pix = parseFloat(f.pix.value), card = parseFloat(f.card.value) || pix;
+  if (!pix) return;
+  await saveConfig((c) => { const o = c.items.find((i) => i.id === d.dataset.item).offers.find((x) => x.id === d.dataset.offer); o.manual = { pix, card, at: new Date().toISOString() }; }, `preço manual ${brl(pix)}`);
+});
+
+$('#btnAddItem').onclick = () => { $('#formItem').reset(); $('#dlgItem').showModal(); };
+$('#dlgItem').addEventListener('close', async () => {
+  if ($('#dlgItem').returnValue !== 'ok') return;
+  const f = $('#formItem');
+  const name = f.name.value.trim(); if (!name) return;
+  const links = f.links.value.split(/\s+/).map((s) => s.trim()).filter(validUrl);
+  const kw = f.keywords.value.split(',').map((s) => s.trim()).filter(Boolean);
+  const base = slug(name) || 'peca';
+  const item = {
+    id: config.items.some((i) => i.id === base) ? `${base}-${Date.now().toString(36)}` : base,
+    name, category: f.category.value.trim(), qty: Math.max(1, parseInt(f.qty.value) || 1),
+    targetPix: f.target.value ? parseFloat(f.target.value) : null,
+    keywords: kw.length ? [{ all: kw }] : [],
+    similar: f.similar.value.trim() ? { query: f.similar.value.trim(), include: f.similar.value.trim().split(/\s+/).filter((w) => w.length > 2).slice(0, 2), limit: 6 } : null,
+    offers: [],
+  };
+  item.offers = links.map((url) => ({ id: newOfferId(item.id, url), url }));
+  await saveConfig((c) => c.items.push(item), `nova peça: ${name}`);
+});
+
+$('#btnSettings').onclick = () => {
+  const f = $('#formSettings');
+  f.repo.value = ls.repo; f.token.value = ls.token;
+  f.channels.value = (config?.settings?.telegramChannels || []).join(', ');
+  f.minDrop.value = config?.settings?.minDropPercent ?? 2;
+  $('#dlgSettings').showModal();
+};
+$('#dlgSettings').addEventListener('close', async () => {
+  if ($('#dlgSettings').returnValue !== 'ok') return;
+  const f = $('#formSettings');
+  const repo = f.repo.value.trim(), token = f.token.value.trim();
+  if (repo) localStorage.setItem('repo', repo); else localStorage.removeItem('repo');
+  if (token) localStorage.setItem('ghToken', token); else localStorage.removeItem('ghToken');
+  const channels = f.channels.value.split(',').map((s) => s.trim().replace(/^@/, '')).filter((s) => /^[A-Za-z0-9_]{4,}$/.test(s));
+  const minDrop = parseFloat(f.minDrop.value);
+  const s = config.settings || {};
+  if (JSON.stringify(channels) !== JSON.stringify(s.telegramChannels || []) || minDrop !== s.minDropPercent) {
+    await saveConfig((c) => { c.settings = { ...(c.settings || {}), telegramChannels: channels, minDropPercent: isFinite(minDrop) ? minDrop : 2 }; }, 'configurações');
+  } else { toast('Configurações salvas neste navegador.'); loadAll(); }
+});
+$('#btnRefresh').onclick = () => triggerRun(false);
+
+loadAll().catch((e) => { setStatus('fail', 'erro ao carregar: ' + e.message); });
+setInterval(() => { if (!document.hidden) loadAll().catch(() => {}); }, 5 * 60 * 1000);
+</script>
+</body>
+</html>

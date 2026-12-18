@@ -264,7 +264,7 @@ function setStatus(kind, text) { $('#status').innerHTML = `<span class="dot ${ki
 
 // ---------------------------------------------------------------- cálculos
 function offerData(off) { return { ...off, ...(state.offers?.[off.id] || {}), id: off.id, url: off.url, store: storeOf(off.url) }; }
-const usable = (o) => o.pix != null && o.available !== false && (o.ok || o.source === 'manual' || o.lastOkAt);
+const usable = (o) => o.pix != null && o.available !== false && (o.ok || o.source === 'manual' || o.source === 'telegram' || o.lastOkAt);
 const effPix = (o) => Math.min(o.pix ?? Infinity, o.coupon?.priceWithCoupon ?? Infinity);
 
 function totals() {
@@ -368,6 +368,7 @@ function renderOffer(it, o, best) {
   const isBest = best && best.offerId === o.id;
   let status;
   if (o.ok === false && o.source === 'manual') status = `<span class="chip amber" title="${esc(o.error)}">✏️ manual ${ago(o.manualAt)}</span>`;
+  else if (o.ok === false && o.source === 'telegram') status = `<a class="chip accent" href="${esc(o.telegramPost)}" target="_blank" rel="noopener" title="Preço do post no Telegram; promoções relâmpago podem já ter acabado">📣 via @${esc(o.telegramChannel)} ${ago(o.telegramAt)}</a>`;
   else if (o.ok === false) status = `<span class="chip red" title="${esc(o.error)}">⚠️ ${o.lastOkAt ? `sem leitura (última ${ago(o.lastOkAt)})` : 'não leu'}</span>`;
   else if (o.available === false) status = '<span class="chip red">indisponível</span>';
   else if (o.ok) status = '<span class="chip green">ok</span>';
@@ -377,7 +378,7 @@ function renderOffer(it, o, best) {
   const pixOff = o.pix && o.card && o.card > o.pix ? `<div class="muted" style="font-size:11.5px">-${Math.round((1 - o.pix / o.card) * 100)}% no Pix</div>` : '';
   return `<tr class="${isBest ? 'is-best' : ''}">
     <td><span class="store ${o.store}">${esc(storeName(o.store))}</span>${isBest ? '<div><span class="chip green">melhor</span></div>' : ''}</td>
-    <td class="title-cell"><a href="${esc(o.url)}" target="_blank" rel="noopener"><span class="t">${esc(o.title || o.url)}</span></a>${o.seller && o.store === 'amazon' ? `<div class="muted" style="font-size:11.5px">vendido por ${esc(o.seller)}</div>` : ''}${coupon}${o.ok === false ? `<div class="err">${esc(o.error)}</div>` : ''}</td>
+    <td class="title-cell"><a href="${esc(o.url)}" target="_blank" rel="noopener"><span class="t">${esc(o.title || o.url)}</span></a>${o.seller && o.store === 'amazon' ? `<div class="muted" style="font-size:11.5px">vendido por ${esc(o.seller)}</div>` : ''}${coupon}${o.ok === false && o.source !== 'telegram' ? `<div class="err">${esc(o.error)}</div>` : ''}</td>
     <td class="num"><b>${brl(o.pix)}</b>${pixOff}</td>
     <td class="num">${brl(o.card)}${parc}</td>
     <td>${status}</td>
@@ -395,11 +396,11 @@ function renderDeals() {
     const cheaper = d.price && best && d.price < best.pix;
     return `<div class="deal">
       <div>
-        <div><a href="${esc(d.link)}" target="_blank" rel="noopener">${esc(d.title)}</a></div>
+        <div><a href="${esc(d.resolvedUrl || d.link)}" target="_blank" rel="noopener">${esc(d.title)}</a>${d.offerId ? ' <span class="chip green">🎯 é o seu produto</span>' : ''}</div>
         <div class="meta">${esc(names[d.itemId] || d.itemId)} · ${d.store ? esc(storeName(d.store)) + ' · ' : ''}<a href="${esc(d.postUrl)}" target="_blank" rel="noopener">@${esc(d.channel)}</a> · ${ago(d.date || d.foundAt)}</div>
         ${d.coupon ? `<div style="margin-top:4px">${/^[A-Z0-9_-]+$/.test(d.coupon) ? `🏷 <code class="cp" data-copy="${esc(d.coupon)}" title="copiar">${esc(d.coupon)}</code>` : `<span class="chip accent">🏷 ${esc(d.coupon)}</span>`}</div>` : ''}
       </div>
-      <div class="price" style="color:${cheaper ? 'var(--green)' : 'inherit'}">${brl(d.price)}${cheaper ? '<div class="chip green" style="font-weight:400">abaixo do seu melhor</div>' : ''}</div>
+      <div class="price" style="color:${cheaper ? 'var(--green)' : 'inherit'}">${brl(d.price)}${d.card ? `<div class="muted" style="font-size:12px;font-weight:400">cartão ${brl(d.card)}</div>` : ''}${cheaper ? '<div class="chip green" style="font-weight:400">abaixo do seu melhor</div>' : ''}</div>
     </div>`;
   }).join('') : '<div class="empty">Nada ainda — o robô avisa quando aparecer algo das suas peças.</div>';
 }

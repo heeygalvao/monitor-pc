@@ -6,7 +6,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { scrapeOffer, kabumSearch } from './lib/stores.mjs';
-import { readChannel, matches, parsePost } from './lib/promos.mjs';
+import { readChannel, matches, parsePost, resolveLink, productKey, SHORTENER_HOST } from './lib/promos.mjs';
 import { notify, esc, channelsConfigured } from './lib/notify.mjs';
 import { storeOf, STORE_NAMES, brl, sleep } from './lib/util.mjs';
 
@@ -50,6 +50,45 @@ function fmtOffer(o) {
   return `💸 Pix/à vista: <b>${brl(o.pix)}</b>\n💳 Cartão: ${brl(o.card)}${parc}`;
 }
 
+// ---------------------------------------------------------------- 0) Canais de promoção (Telegram)
+// Lido ANTES das lojas: se um post for exatamente de um produto monitorado (link resolvido),
+// o preço do post serve de fonte quando a loja bloqueia o robô (ex.: Pichau).
+const offerByKey = new Map();
+for (const item of config.items || []) for (const off of item.offers || []) offerByKey.set(productKey(off.url), { item, off });
+const DEAL_TTL_MS = 24 * 3600 * 1000;
+const newDeals = []; // { deal, item, alertable }
+for (const ch of settings.telegramChannels || []) {
+  try {
+    const posts = await readChannel(ch);
+    const lastSeen = state.telegram[ch] || 0;
+    for (const post of posts.filter((p) => p.num > lastSeen)) {
+      const kwItems = (config.items || []).filter((it) => matches(post.text, it.keywords));
+      const link = post.links.find((l) => !/t\.me\//.test(l));
+      let resolved = null;
+      let host = '';
+      try { host = new URL(link).hostname; } catch {}
+      if (link && (kwItems.length || SHORTENER_HOST.test(host))) resolved = await resolveLink(link);
+      const exact = resolved ? offerByKey.get(productKey(resolved)) : null;
+      const targets = exact ? [exact.item] : kwItems;
+      if (!targets.length) continue;
+      const d = parsePost(post);
+      if (resolved) d.store = storeOf(resolved);
+      for (const item of targets) {
+        const deal = {
+          itemId: item.id, channel: ch, postUrl: post.url, date: post.date, ...d,
+          resolvedUrl: resolved, offerId: exact && exact.item === item ? exact.off.id : null, foundAt: nowIso,
+        };
+        state.deals.unshift(deal);
+        newDeals.push({ deal, item, alertable: lastSeen > 0 });
+      }
+    }
+    if (posts.length) state.telegram[ch] = Math.max(lastSeen, ...posts.map((p) => p.num));
+    console.log(`✔ canal @${ch}: ${posts.length} posts lidos`);
+  } catch (e) {
+    console.log(`✘ canal @${ch}: ${e.message}`);
+  }
+}
+
 // ---------------------------------------------------------------- 1) Ofertas
 const liveOfferIds = new Set();
 const lastHit = {};
@@ -64,6 +103,8 @@ for (const item of config.items || []) {
     const old = state.offers[off.id];
     let cur;
     try {
+      // SIMULATE_BLOCK=pichau → testa o caminho de "loja bloqueou" sem depender da loja
+      if ((process.env.SIMULATE_BLOCK || '').split(',').includes(store)) throw new Error('bloqueio simulado (teste)');
       const r = await scrapeOffer(off.url);
       cur = { ...r, store, url: off.url, itemId: item.id, ok: true, source: 'auto', error: null, fetchedAt: nowIso, lastOkAt: nowIso, errorCount: 0 };
       console.log(`✔ ${item.id} ${store} ${brl(r.pix)} / ${brl(r.card)} ${r.available ? '' : '(indisponível)'}`);
@@ -79,16 +120,22 @@ for (const item of config.items || []) {
         fetchedAt: nowIso,
         errorCount: (old?.errorCount || 0) + 1,
       };
-      if (manual && (!old?.lastOkAt || new Date(manual.at) > new Date(old.lastOkAt))) {
-        Object.assign(cur, { pix: manual.pix, card: manual.card || manual.pix, available: true, source: 'manual', manualAt: manual.at, installments: manual.installments || null });
-      }
+      const tg = state.deals.find((d) => d.offerId === off.id && d.price && now - new Date(d.date || d.foundAt) < DEAL_TTL_MS);
+      const cands = [
+        manual && { at: manual.at, apply: { pix: manual.pix, card: manual.card || manual.pix, source: 'manual', manualAt: manual.at, installments: manual.installments || null } },
+        tg && { at: tg.date || tg.foundAt, apply: { pix: tg.price, card: tg.card || tg.price, source: 'telegram', telegramAt: tg.date, telegramPost: tg.postUrl, telegramChannel: tg.channel, installments: null } },
+      ].filter((c) => c && (!old?.lastOkAt || new Date(c.at) > new Date(old.lastOkAt)));
+      const pick = cands.sort((x, y) => new Date(y.at) - new Date(x.at))[0];
+      if (pick) Object.assign(cur, { available: true, ...pick.apply });
+      if (cur.source === 'telegram' && tg?.title && (!cur.title || /^https?:/.test(cur.title))) cur.title = tg.title;
       if (!cur.title) cur.title = off.title || off.url;
-      console.log(`✘ ${item.id} ${store}: ${e.message}${cur.source === 'manual' ? ' (usando preço manual)' : ''}`);
+      const via = { manual: ' (usando preço manual)', telegram: ` (usando preço do @${cur.telegramChannel})` }[cur.source] || '';
+      console.log(`✘ ${item.id} ${store}: ${e.message}${via}`);
     }
     if (off.title && !cur.title) cur.title = off.title;
     state.offers[off.id] = cur;
 
-    if (cur.pix != null && (cur.ok || cur.source === 'manual')) pushHistory('offers', off.id, cur.pix, cur.card);
+    if (cur.pix != null && (cur.ok || cur.source === 'manual' || cur.source === 'telegram')) pushHistory('offers', off.id, cur.pix, cur.card);
 
     // alertas por oferta (só se já tínhamos uma leitura anterior boa)
     if (!firstRun && cur.ok && old?.pix != null) {
@@ -155,35 +202,22 @@ for (const id of Object.keys(state.items)) if (!(config.items || []).some((i) =>
 // limpa memória de similares com mais de 14 dias
 for (const [k, t] of Object.entries(state.seenSimilar)) if (now - new Date(t) > 14 * 864e5) delete state.seenSimilar[k];
 
-// ---------------------------------------------------------------- 3) Canais de promoção (Telegram)
-for (const ch of settings.telegramChannels || []) {
-  try {
-    const posts = await readChannel(ch);
-    const lastSeen = state.telegram[ch] || 0;
-    for (const post of posts.filter((p) => p.num > lastSeen)) {
-      for (const item of config.items || []) {
-        if (!matches(post.text, item.keywords)) continue;
-        const d = parsePost(post);
-        const deal = { itemId: item.id, channel: ch, postUrl: post.url, date: post.date, ...d, foundAt: nowIso };
-        state.deals.unshift(deal);
-        const best = state.items[item.id]?.best;
-        const good = d.price == null || !best || d.price <= best.pix;
-        if (settings.alertOnPromoPosts && good && lastSeen > 0) {
-          alerts.push(
-            `📣 <b>Promo no @${esc(ch)}</b> — ${esc(item.name)}\n${esc(d.title)}\n` +
-              (d.price ? `💸 <b>${brl(d.price)}</b>${best ? ` (seu melhor hoje: ${brl(best.pix)})` : ''}\n` : '') +
-              (d.coupon ? `🏷 Cupom: <code>${esc(d.coupon)}</code>\n` : '') +
-              `${d.link}`
-          );
-        }
-      }
-    }
-    if (posts.length) state.telegram[ch] = Math.max(lastSeen, ...posts.map((p) => p.num));
-    console.log(`✔ canal @${ch}: ${posts.length} posts lidos`);
-  } catch (e) {
-    console.log(`✘ canal @${ch}: ${e.message}`);
-  }
+// ---------------------------------------------------------------- 3) Alertas das promoções novas
+for (const { deal: d, item, alertable } of newDeals) {
+  if (!settings.alertOnPromoPosts || !alertable) continue;
+  const best = state.items[item.id]?.best;
+  const good = d.offerId || d.price == null || !best || d.price <= best.pix;
+  if (!good) continue;
+  alerts.push(
+    `📣 <b>Promo no @${esc(d.channel)}</b> — ${esc(item.name)}\n` +
+      (d.offerId ? '🎯 <b>É exatamente o produto que você monitora!</b>\n' : '') +
+      `${esc(d.title)}${d.store ? ` (${storeName(d.store)})` : ''}\n` +
+      (d.price ? `💸 Pix/à vista: <b>${brl(d.price)}</b>${d.card ? ` · 💳 ${brl(d.card)}` : ''}${best ? `\n(seu melhor hoje: ${brl(best.pix)})` : ''}\n` : '') +
+      (d.coupon ? `🏷 Cupom: <code>${esc(d.coupon)}</code>\n` : '') +
+      `${d.resolvedUrl || d.link}`
+  );
 }
+
 // mantém só os 80 mais recentes e só de peças que ainda existem
 const itemIds = new Set((config.items || []).map((i) => i.id));
 state.deals = state.deals.filter((d) => itemIds.has(d.itemId)).slice(0, 80);
@@ -202,7 +236,7 @@ if (firstRun || process.env.SEND_SUMMARY === 'true') {
     `🖥️ <b>${firstRun ? 'Monitor do PC ativo!' : 'Resumo do monitor'}</b>\nChecando os preços a cada ~30 min.\n\n${lines.join('\n')}\n\n💰 Melhor combinação no Pix: <b>${brl(total)}</b>` +
       (promos.length ? `\n\n📣 Promos recentes:\n${promos.join('\n')}` : '')
   );
-  console.log('Primeira rodada (linha de base). Canais:', ch);
+  console.log(firstRun ? 'Primeira rodada (linha de base).' : 'Resumo pedido.', 'Canais:', ch);
 }
 for (const a of alerts) {
   await notify(a);

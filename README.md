@@ -47,7 +47,10 @@ e só é enviado para api.github.com. Sem ele o painel não mostra nada, porque 
 ## Limitações honestas
 - **Cupons não são “testados” no carrinho**: isso exigiria logar na sua conta da loja. O robô mostra o
   código e o preço anunciado no post, e detecta os cupons “clicáveis” da Amazon.
-- **Pichau** às vezes bloqueia robôs; nesse caso o painel mostra ⚠️ e você pode usar ✏️ preço manual.
+- **Pichau** bloqueia o robô quando ele roda no GitHub. Contorno: o robô lê o canal oficial **@pichauofertas**
+  no Telegram, segue o link curto (`pruuu.me`) só até descobrir pra qual produto ele aponta (sem abrir a Pichau)
+  e, se for um produto que você monitora, usa o preço do post por 24h (📣 no painel). Fora das promoções,
+  use ✏️ preço manual.
 - **Amazon** às vezes pede captcha; a próxima rodada costuma passar.
 - O preço no cartão da KaBuM! considera até 10x sem juros. Frete não está incluso.
 

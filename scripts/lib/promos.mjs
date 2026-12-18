@@ -29,24 +29,92 @@ export function matches(text, matchers) {
   );
 }
 
+// Encurtadores que levam direto pra loja. Seguimos só o redirecionamento (cabeçalho Location),
+// sem nunca abrir a página da loja.
+const STORE_HOST = /(^|\.)(pichau\.com\.br|kabum\.com\.br|amazon\.com\.br|terabyteshop\.com\.br|mercadolivre\.com\.br)$/i;
+export const SHORTENER_HOST = /(^|\.)(pruuu\.me|ofertou\.ai|eioferta\.com\.br|amzn\.to|link\.amazon|meli\.la|bit\.ly|tinyurl\.com)$/i;
+
+function storeUrlInside(u) {
+  // links de afiliado costumam carregar o destino num parâmetro (ued=, url=, u=, destination=)
+  for (const k of ['ued', 'url', 'u', 'destination', 'dest', 'murl']) {
+    const v = u.searchParams.get(k);
+    if (v && /^https?:/i.test(v)) {
+      try {
+        const inner = new URL(v);
+        if (STORE_HOST.test(inner.hostname)) return inner;
+      } catch {}
+    }
+  }
+  return null;
+}
+
+export async function resolveLink(link) {
+  let cur;
+  try {
+    cur = new URL(link);
+  } catch {
+    return null;
+  }
+  for (let hop = 0; hop < 4; hop++) {
+    if (STORE_HOST.test(cur.hostname)) return cur.href;
+    const inner = storeUrlInside(cur);
+    if (inner) return inner.href;
+    try {
+      const r = await fetch(cur.href, { redirect: 'manual', signal: AbortSignal.timeout(10000), headers: { 'User-Agent': 'Mozilla/5.0' } });
+      const loc = r.headers.get('location');
+      if (!loc) return null;
+      cur = new URL(loc, cur);
+    } catch {
+      return null;
+    }
+  }
+  return STORE_HOST.test(cur.hostname) ? cur.href : null;
+}
+
+/** chave pra comparar o mesmo produto: host + caminho (KaBuM: só o id do produto; Amazon: ASIN) */
+export function productKey(url) {
+  try {
+    const u = new URL(url);
+    const host = u.hostname.replace(/^www\./, '');
+    const kab = u.pathname.match(/produto\/(\d+)/);
+    if (kab) return `kabum:${kab[1]}`;
+    const asin = u.pathname.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/i);
+    if (asin) return `amazon:${asin[1].toUpperCase()}`;
+    return host + u.pathname.replace(/\/+$/, '').toLowerCase();
+  } catch {
+    return null;
+  }
+}
+
+const BOILERPLATE = /tempo limitado|enquanto durarem|aproveita|mais grupos|resgate o cupom|^cupom|^link|pruumo|madrugada|^\W*$/i;
+
 export function parsePost(post) {
   const t = post.text;
-  const priceM = t.match(/R\$\s*([\d.]+(?:,\d{2})?)/);
+  const vistaM = t.match(/(?:[àa] vista|no pix|via pix)[^R\n]{0,20}R\$\s*([\d.]+(?:,\d{2})?)/i) || t.match(/R\$\s*([\d.]+(?:,\d{2})?)\s*(?:[àa] vista|no pix)/i);
+  const firstM = t.match(/R\$\s*([\d.]+(?:,\d{2})?)/);
+  const cardM = t.match(/(?:parcelado|no cart[aã]o|a prazo)[^R\n]{0,20}R\$\s*([\d.]+(?:,\d{2})?)/i);
   const couponM = t.match(/cupo[mn]s?\s*[:：]?\s*([A-Z0-9][A-Z0-9_-]{3,24})\b/i);
   let coupon = couponM?.[1];
   if (coupon && /^(DO|DE|NO|NA|ANUNCIO|ATIVO|APLICADO)$/i.test(coupon)) coupon = null;
   const clipCoupon = /resgate o cupom|cupom (?:do|no) an[uú]ncio|aplique o cupom/i.test(t);
+  const all = t + ' ' + post.links.join(' ');
   const store =
-    /kabum/i.test(t + post.links.join(' ')) ? 'kabum'
-    : /amzn|amazon/i.test(t + post.links.join(' ')) ? 'amazon'
-    : /pichau/i.test(t + post.links.join(' ')) ? 'pichau'
-    : /terabyte/i.test(t + post.links.join(' ')) ? 'terabyte'
-    : /meli\.la|mercadoli/i.test(t + post.links.join(' ')) ? 'mercadolivre'
+    /kabum/i.test(all) ? 'kabum'
+    : /amzn|amazon/i.test(all) ? 'amazon'
+    : /pichau|pruuu\.me/i.test(all) ? 'pichau'
+    : /terabyte/i.test(all) ? 'terabyte'
+    : /meli\.la|mercadoli/i.test(all) ? 'mercadolivre'
     : null;
-  const title = t.split('\n').map((l) => l.replace(/^[^\p{L}\p{N}]+/u, '').trim()).find((l) => l.length > 8) || t.slice(0, 80);
+  // título = linha mais "de produto": sem preço, sem link, sem texto de propaganda; a mais longa
+  const lines = t.split('\n').map((l) => l.replace(/^[^\p{L}\p{N}]+/u, '').trim());
+  const title =
+    lines.filter((l) => l.length > 8 && !/R\$|https?:/i.test(l) && !BOILERPLATE.test(l)).sort((a, b) => b.length - a.length)[0] ||
+    t.slice(0, 80);
+  const pix = parseBRL((vistaM || firstM)?.[1]);
   return {
     title,
-    price: parseBRL(priceM?.[1]),
+    price: pix,
+    card: parseBRL(cardM?.[1]) || null,
     coupon: coupon ? coupon.toUpperCase() : clipCoupon ? 'cupom no anúncio' : null,
     store,
     link: post.links.find((l) => !/t\.me|nerdofertas\.com\/t$/.test(l)) || post.url,

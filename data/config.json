@@ -1,7 +1,9 @@
 {
   "settings": {
     "telegramChannels": [
-      "promobit"
+      "promobit",
+      "pichauofertas",
+      "hardwareofertas"
     ],
     "minDropPercent": 2,
     "alertOnPromoPosts": true

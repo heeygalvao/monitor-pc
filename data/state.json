@@ -2,11 +2,11 @@
  "offers": {
   "gpu-amz-gigabyte-aero": {
    "title": "Placa de Vídeo Gigabyte RTX 5060 Aero OC, 8GB GDDR7 - GV-N5060AERO OC-8GD",
-   "pix": 4048.88,
-   "card": 4048.88,
+   "pix": 4052.77,
+   "card": 4052.77,
    "installments": {
     "n": 10,
-    "value": 404.96
+    "value": 405.34
    },
    "available": true,
    "seller": "Amarme",
@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T12:15:25.144Z",
-   "lastOkAt": "2026-12-18T12:15:25.144Z",
+   "fetchedAt": "2026-12-18T12:20:23.801Z",
+   "lastOkAt": "2026-12-18T12:20:23.801Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-18T12:15:25.144Z",
-   "errorCount": 114,
+   "fetchedAt": "2026-12-18T12:20:23.801Z",
+   "errorCount": 115,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T12:15:25.144Z",
-   "lastOkAt": "2026-12-18T12:15:25.144Z",
+   "fetchedAt": "2026-12-18T12:20:23.801Z",
+   "lastOkAt": "2026-12-18T12:20:23.801Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T12:15:25.144Z",
-   "lastOkAt": "2026-12-18T12:15:25.144Z",
+   "fetchedAt": "2026-12-18T12:20:23.801Z",
+   "lastOkAt": "2026-12-18T12:20:23.801Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-18T12:15:25.144Z",
-   "lastOkAt": "2026-12-18T12:15:25.144Z",
+   "fetchedAt": "2026-12-18T12:20:23.801Z",
+   "lastOkAt": "2026-12-18T12:20:23.801Z",
    "errorCount": 0
   }
  },
@@ -110,8 +110,8 @@
    "best": {
     "offerId": "gpu-amz-gigabyte-aero",
     "store": "amazon",
-    "pix": 4048.88,
-    "card": 4048.88
+    "pix": 4052.77,
+    "card": 4052.77
    },
    "lowestEver": {
     "pix": 4048.88,
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1053808"
     }
    ],
-   "similarAt": "2026-12-18T12:15:25.144Z",
+   "similarAt": "2026-12-18T12:20:23.801Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-18T12:15:25.144Z",
+   "similarAt": "2026-12-18T12:20:23.801Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,16 +297,46 @@
      "url": "https://www.kabum.com.br/produto/1071534"
     }
    ],
-   "similarAt": "2026-12-18T12:15:25.144Z",
+   "similarAt": "2026-12-18T12:20:23.801Z",
    "similarError": null
   }
  },
  "telegram": {
-  "promobit": 32729,
-  "pichauofertas": 56213,
-  "hardwareofertas": 65771
+  "promobit": 32730,
+  "pichauofertas": 56214,
+  "hardwareofertas": 65773
  },
  "deals": [
+  {
+   "itemId": "gpu",
+   "channel": "hardwareofertas",
+   "postUrl": "https://t.me/hardwareofertas/65772",
+   "date": "2026-12-18T12:15:40+00:00",
+   "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - ZT-B50600H-10A",
+   "price": 3194,
+   "card": null,
+   "coupon": "ZAFADINHO10",
+   "store": "kabum",
+   "link": "https://eioferta.com.br/7cb039-jer-Kabum",
+   "resolvedUrl": "https://www.kabum.com.br/produto/1078272",
+   "offerId": null,
+   "foundAt": "2026-12-18T12:20:23.801Z"
+  },
+  {
+   "itemId": "gpu",
+   "channel": "promobit",
+   "postUrl": "https://t.me/ofertasdecomputador/32730",
+   "date": "2026-12-18T12:15:26+00:00",
+   "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 ZT-B50600H-10A",
+   "price": 3194,
+   "card": null,
+   "coupon": "ZAFADINHO10",
+   "store": "kabum",
+   "link": "https://ofertou.ai/pNTZ-Kabum",
+   "resolvedUrl": "https://www.kabum.com.br/produto/1078272",
+   "offerId": null,
+   "foundAt": "2026-12-18T12:20:23.801Z"
+  },
   {
    "itemId": "gpu",
    "channel": "hardwareofertas",
@@ -361,7 +391,7 @@
   "https://www.kabum.com.br/produto/1029699@661.99": "2026-12-18T06:45:22.518Z",
   "https://www.kabum.com.br/produto/1078272@3549.99": "2026-12-18T12:15:25.144Z"
  },
- "checkedAt": "2026-12-18T12:15:25.144Z",
- "hash": "c9ab5b7d798a068da6c4f4641de1647f8b8171ae",
- "lastCommitAt": "2026-12-18T12:15:25.144Z"
+ "checkedAt": "2026-12-18T12:20:23.801Z",
+ "hash": "15a111d39bd0284f9693a11b410f1523e6593d06",
+ "lastCommitAt": "2026-12-18T12:20:23.801Z"
 }

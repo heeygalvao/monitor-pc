@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-19T06:35:20.092Z",
-   "lastOkAt": "2026-12-19T06:35:20.092Z",
+   "fetchedAt": "2026-12-19T06:40:23.811Z",
+   "lastOkAt": "2026-12-19T06:40:23.811Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-19T06:35:20.092Z",
-   "errorCount": 330,
+   "fetchedAt": "2026-12-19T06:40:23.811Z",
+   "errorCount": 331,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-19T06:35:20.092Z",
-   "lastOkAt": "2026-12-19T06:35:20.092Z",
+   "fetchedAt": "2026-12-19T06:40:23.811Z",
+   "lastOkAt": "2026-12-19T06:40:23.811Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-19T06:35:20.092Z",
-   "lastOkAt": "2026-12-19T06:35:20.092Z",
+   "fetchedAt": "2026-12-19T06:40:23.811Z",
+   "lastOkAt": "2026-12-19T06:40:23.811Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-19T06:35:20.092Z",
-   "lastOkAt": "2026-12-19T06:35:20.092Z",
+   "fetchedAt": "2026-12-19T06:40:23.811Z",
+   "lastOkAt": "2026-12-19T06:40:23.811Z",
    "errorCount": 0
   }
  },
@@ -150,20 +150,20 @@
     },
     {
      "store": "kabum",
+     "title": "Placa de Vídeo ASUS Dual RTX 5060 White OC Edition NVIDIA GeForce, 8GB, GDDR7 - DUAL-RTX5060-O8G-WHITE",
+     "pix": 3799.99,
+     "card": 4470.58,
+     "url": "https://www.kabum.com.br/produto/918209"
+    },
+    {
+     "store": "kabum",
      "title": "Placa De Video Zotac RTX 5060 Twin Edge 8GB Oc Gddr7 128bits - Zt-b50600h-10m",
      "pix": 3926.9,
      "card": 4363.22,
      "url": "https://www.kabum.com.br/produto/905255"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo ASUS RTX 5060 Dual OC NVIDIA GeForce, 8GB GDDR7 - 90YV0PS0-M0NA00",
-     "pix": 3999.99,
-     "card": 4705.87,
-     "url": "https://www.kabum.com.br/produto/1052410"
     }
    ],
-   "similarAt": "2026-12-19T06:35:20.092Z",
+   "similarAt": "2026-12-19T06:40:23.811Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-19T06:35:20.092Z",
+   "similarAt": "2026-12-19T06:40:23.811Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-19T06:35:20.092Z",
+   "similarAt": "2026-12-19T06:40:23.811Z",
    "similarError": null
   }
  },
@@ -519,7 +519,7 @@
   "https://www.kabum.com.br/produto/1076356@3699.99": "2026-12-18T21:10:42.260Z",
   "https://www.kabum.com.br/produto/1078272@3799.99": "2026-12-18T21:20:23.989Z"
  },
- "checkedAt": "2026-12-19T06:35:20.092Z",
- "hash": "56014108ad86edd5655121de496f6f46b9199800",
- "lastCommitAt": "2026-12-19T06:35:20.092Z"
+ "checkedAt": "2026-12-19T06:40:23.811Z",
+ "hash": "3e55808c2b33c034eee306d065c11a2825a5a97a",
+ "lastCommitAt": "2026-12-19T06:40:23.811Z"
 }

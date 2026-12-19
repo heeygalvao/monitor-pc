@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "Amazon pediu captcha (tenta de novo na próxima rodada)",
-   "fetchedAt": "2026-12-19T15:20:23.694Z",
+   "fetchedAt": "2026-12-19T15:25:18.290Z",
    "lastOkAt": "2026-12-19T14:45:45.333Z",
-   "errorCount": 7
+   "errorCount": 8
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-19T15:20:23.694Z",
-   "errorCount": 435,
+   "fetchedAt": "2026-12-19T15:25:18.290Z",
+   "errorCount": 436,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-19T15:20:23.694Z",
-   "lastOkAt": "2026-12-19T15:20:23.694Z",
+   "fetchedAt": "2026-12-19T15:25:18.290Z",
+   "lastOkAt": "2026-12-19T15:25:18.290Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-19T15:20:23.694Z",
-   "lastOkAt": "2026-12-19T15:20:23.694Z",
+   "fetchedAt": "2026-12-19T15:25:18.290Z",
+   "lastOkAt": "2026-12-19T15:25:18.290Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-19T15:20:23.694Z",
-   "lastOkAt": "2026-12-19T15:20:23.694Z",
+   "fetchedAt": "2026-12-19T15:25:18.290Z",
+   "lastOkAt": "2026-12-19T15:25:18.290Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/905255"
     }
    ],
-   "similarAt": "2026-12-19T15:20:23.694Z",
+   "similarAt": "2026-12-19T15:25:18.290Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-19T15:20:23.694Z",
+   "similarAt": "2026-12-19T15:25:18.290Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,16 +297,31 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-19T15:20:23.694Z",
+   "similarAt": "2026-12-19T15:25:18.290Z",
    "similarError": null
   }
  },
  "telegram": {
   "promobit": 32802,
-  "pichauofertas": 56246,
+  "pichauofertas": 56247,
   "hardwareofertas": 65865
  },
  "deals": [
+  {
+   "itemId": "ram",
+   "channel": "pichauofertas",
+   "postUrl": "https://t.me/pichauofertas/56247",
+   "date": "2026-12-19T15:21:37+00:00",
+   "title": "Memoria Team Group T-Force Vulcan Z, 8GB (1x8GB), DDR4, 3200MHz, C16, Cinza",
+   "price": 479.99,
+   "card": 564.69,
+   "coupon": null,
+   "store": "pichau",
+   "link": "https://pruuu.me/4ANnj5n",
+   "resolvedUrl": "https://www.pichau.com.br/memoria-team-group-t-force-vulcan-z-8gb-1x8gb-ddr4-3200mhz-c16-cinza-tlzgd48g3200hc16f01",
+   "offerId": null,
+   "foundAt": "2026-12-19T15:25:18.290Z"
+  },
   {
    "itemId": "gpu",
    "channel": "hardwareofertas",
@@ -519,7 +534,7 @@
   "https://www.kabum.com.br/produto/1076356@3699.99": "2026-12-18T21:10:42.260Z",
   "https://www.kabum.com.br/produto/1078272@3799.99": "2026-12-18T21:20:23.989Z"
  },
- "checkedAt": "2026-12-19T15:20:23.694Z",
- "hash": "729934667e780acbc4bf7723d1be50fb0f509817",
- "lastCommitAt": "2026-12-19T15:20:23.694Z"
+ "checkedAt": "2026-12-19T15:25:18.290Z",
+ "hash": "e9d50a1d6aaf3096d47e80519f08fa0e1bd84e3d",
+ "lastCommitAt": "2026-12-19T15:25:18.290Z"
 }

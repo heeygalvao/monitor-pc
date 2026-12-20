@@ -55,8 +55,9 @@ jobs:
           git add data/state.json data/history.json
           git diff --cached --quiet && exit 0
           git commit -m "dados: $(date -u +'%Y-%m-%d %H:%M') UTC" -q
-          for i in 1 2 3; do
+          # quedas de rede do GitHub duram alguns segundos/minutos: insiste por ~2 min
+          for espera in 5 10 20 30 45 0; do
             git pull --rebase -q -X theirs origin dados && git push -q origin HEAD:dados && exit 0
-            sleep 5
+            [ "$espera" -gt 0 ] && sleep "$espera"
           done
           exit 1

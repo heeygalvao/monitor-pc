@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-21T15:25:35.653Z",
+   "fetchedAt": "2026-12-21T15:30:30.457Z",
    "lastOkAt": "2026-12-21T14:40:22.133Z",
-   "errorCount": 9
+   "errorCount": 10
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-21T15:25:35.653Z",
-   "errorCount": 999,
+   "fetchedAt": "2026-12-21T15:30:30.457Z",
+   "errorCount": 1000,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T15:25:35.653Z",
-   "lastOkAt": "2026-12-21T15:25:35.653Z",
+   "fetchedAt": "2026-12-21T15:30:30.457Z",
+   "lastOkAt": "2026-12-21T15:30:30.457Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T15:25:35.653Z",
-   "lastOkAt": "2026-12-21T15:25:35.653Z",
+   "fetchedAt": "2026-12-21T15:30:30.457Z",
+   "lastOkAt": "2026-12-21T15:30:30.457Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T15:25:35.653Z",
-   "lastOkAt": "2026-12-21T15:25:35.653Z",
+   "fetchedAt": "2026-12-21T15:30:30.457Z",
+   "lastOkAt": "2026-12-21T15:30:30.457Z",
    "errorCount": 0
   }
  },
@@ -126,13 +126,6 @@
      "pix": 3799.99,
      "card": 4470.58,
      "url": "https://www.kabum.com.br/produto/1078272"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Video Inno3D RTX 5060 Twin X2 NVIDIA Geforce, 8GB, 128bits, 2497MHz, FP4 e DLSS 4, Ray Tracing - N50602-08D7-195071N",
-     "pix": 3799.99,
-     "card": 4470.58,
-     "url": "https://www.kabum.com.br/produto/777056"
     },
     {
      "store": "kabum",
@@ -161,9 +154,16 @@
      "pix": 3999.99,
      "card": 4444.43,
      "url": "https://www.kabum.com.br/produto/1078275"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo Palit Infinity 2 OC NVIDIA GeForce RTX 5060, 8GB, GDDR7 - NE75060V19P1-GB2051L",
+     "pix": 3999.99,
+     "card": 4444.43,
+     "url": "https://www.kabum.com.br/produto/1080040"
     }
    ],
-   "similarAt": "2026-12-21T15:25:35.653Z",
+   "similarAt": "2026-12-21T15:30:30.457Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-21T15:25:35.653Z",
+   "similarAt": "2026-12-21T15:30:30.457Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,14 +297,14 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-21T15:25:35.653Z",
+   "similarAt": "2026-12-21T15:30:30.457Z",
    "similarError": null
   }
  },
  "telegram": {
   "promobit": 32823,
   "pichauofertas": 56279,
-  "hardwareofertas": 65937
+  "hardwareofertas": 65939
  },
  "deals": [
   {
@@ -564,9 +564,10 @@
   "https://www.kabum.com.br/produto/1076356@3699.99": "2026-12-18T21:10:42.260Z",
   "https://www.kabum.com.br/produto/1078272@3799.99": "2026-12-18T21:20:23.989Z",
   "https://www.kabum.com.br/produto/942518@419": "2026-12-19T19:15:25.092Z",
-  "https://www.kabum.com.br/produto/502626@690": "2026-12-21T14:35:30.141Z"
+  "https://www.kabum.com.br/produto/502626@690": "2026-12-21T14:35:30.141Z",
+  "https://www.kabum.com.br/produto/918209@3799.99": "2026-12-21T15:30:30.457Z"
  },
- "checkedAt": "2026-12-21T15:25:35.653Z",
- "hash": "f2bf55b1024d21f659a4f4ce68693bdd0c7d90cb",
- "lastCommitAt": "2026-12-21T15:25:35.653Z"
+ "checkedAt": "2026-12-21T15:30:30.457Z",
+ "hash": "83c0b4381ad1d764a972c58135f64df1f5c738fa",
+ "lastCommitAt": "2026-12-21T15:30:30.457Z"
 }

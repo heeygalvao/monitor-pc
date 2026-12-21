@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T14:00:37.559Z",
-   "lastOkAt": "2026-12-21T14:00:37.559Z",
+   "fetchedAt": "2026-12-21T14:05:24.534Z",
+   "lastOkAt": "2026-12-21T14:05:24.534Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-21T14:00:37.559Z",
-   "errorCount": 982,
+   "fetchedAt": "2026-12-21T14:05:24.534Z",
+   "errorCount": 983,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,20 +56,20 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T14:00:37.559Z",
-   "lastOkAt": "2026-12-21T14:00:37.559Z",
+   "fetchedAt": "2026-12-21T14:05:24.534Z",
+   "lastOkAt": "2026-12-21T14:05:24.534Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
    "title": "Memória Gamer Xpg Gammix D35 8GB, DDR4, 3200Mhz, Branco - Ax4u32008g16a-swhd35",
-   "pix": 689.97,
-   "card": 741.9,
+   "pix": 659.99,
+   "card": 659.99,
    "installments": {
     "n": 10,
-    "value": 74.19
+    "value": 66
    },
    "available": true,
-   "seller": "GIGANTEC",
+   "seller": "TERABYTE",
    "coupon": null,
    "image": "https://images2.kabum.com.br/produtos/fotos/sync_mirakl/512392/large/Mem-ria-Gamer-Xpg-Gammix-D35-8GB-DDR4-3200Mhz-Branco-Ax4u32008g16a-swhd35_1796867613.jpg",
    "store": "kabum",
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T14:00:37.559Z",
-   "lastOkAt": "2026-12-21T14:00:37.559Z",
+   "fetchedAt": "2026-12-21T14:05:24.534Z",
+   "lastOkAt": "2026-12-21T14:05:24.534Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T14:00:37.559Z",
-   "lastOkAt": "2026-12-21T14:00:37.559Z",
+   "fetchedAt": "2026-12-21T14:05:24.534Z",
+   "lastOkAt": "2026-12-21T14:05:24.534Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1078275"
     }
    ],
-   "similarAt": "2026-12-21T14:00:37.559Z",
+   "similarAt": "2026-12-21T14:05:24.534Z",
    "similarError": null
   },
   "ssd": {
@@ -180,13 +180,6 @@
      "pix": 649.98,
      "card": 649.98,
      "url": "https://www.kabum.com.br/produto/996354"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD Lexar Nm610 Pro, 500gb, M.2 Nvme, Leitura De 3000mbs, Gravação 1700mbs, Preto, Lnm610p500g-rnnng",
-     "pix": 661.99,
-     "card": 848.71,
-     "url": "https://www.kabum.com.br/produto/1029699"
     },
     {
      "store": "kabum",
@@ -229,9 +222,16 @@
      "pix": 796.07,
      "card": 796.07,
      "url": "https://www.kabum.com.br/produto/575477"
+    },
+    {
+     "store": "kabum",
+     "title": "SSD M.2 500gb Evo 980 Nvme 2280",
+     "pix": 799.9,
+     "card": 799.9,
+     "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-21T14:00:37.559Z",
+   "similarAt": "2026-12-21T14:05:24.534Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-21T14:00:37.559Z",
+   "similarAt": "2026-12-21T14:05:24.534Z",
    "similarError": null
   }
  },
@@ -565,7 +565,7 @@
   "https://www.kabum.com.br/produto/1078272@3799.99": "2026-12-18T21:20:23.989Z",
   "https://www.kabum.com.br/produto/942518@419": "2026-12-19T19:15:25.092Z"
  },
- "checkedAt": "2026-12-21T14:00:37.559Z",
- "hash": "598a17896531e16d610f667c45139b937413cc08",
- "lastCommitAt": "2026-12-21T14:00:37.559Z"
+ "checkedAt": "2026-12-21T14:05:24.534Z",
+ "hash": "197493e93f29f84d1594da4de3f9582685455df8",
+ "lastCommitAt": "2026-12-21T14:05:24.534Z"
 }

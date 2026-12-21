@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-21T20:10:28.063Z",
+   "fetchedAt": "2026-12-21T20:15:26.404Z",
    "lastOkAt": "2026-12-21T14:40:22.133Z",
-   "errorCount": 66
+   "errorCount": 67
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-21T20:10:28.063Z",
-   "errorCount": 1056,
+   "fetchedAt": "2026-12-21T20:15:26.404Z",
+   "errorCount": 1057,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T20:10:28.063Z",
-   "lastOkAt": "2026-12-21T20:10:28.063Z",
+   "fetchedAt": "2026-12-21T20:15:26.404Z",
+   "lastOkAt": "2026-12-21T20:15:26.404Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T20:10:28.063Z",
-   "lastOkAt": "2026-12-21T20:10:28.063Z",
+   "fetchedAt": "2026-12-21T20:15:26.404Z",
+   "lastOkAt": "2026-12-21T20:15:26.404Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T20:10:28.063Z",
-   "lastOkAt": "2026-12-21T20:10:28.063Z",
+   "fetchedAt": "2026-12-21T20:15:26.404Z",
+   "lastOkAt": "2026-12-21T20:15:26.404Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1080040"
     }
    ],
-   "similarAt": "2026-12-21T20:10:28.063Z",
+   "similarAt": "2026-12-21T20:15:26.404Z",
    "similarError": null
   },
   "ssd": {
@@ -204,13 +204,6 @@
     },
     {
      "store": "kabum",
-     "title": "SSD Kingston Nv3 500gb M.2 2280 Nvme Gen4, Rápido E Compacto Para Upgrade De PC Ou Notebook – Snv3s/500g",
-     "pix": 764.75,
-     "card": 805,
-     "url": "https://www.kabum.com.br/produto/1021927"
-    },
-    {
-     "store": "kabum",
      "title": "SSD 500gb Kingston Nv3, M.2 2280, PCie 4.0 Nvme, Leitura/gravação: 5000/3000 Mb/s, Snv3s/500g",
      "pix": 784.38,
      "card": 922.8,
@@ -229,9 +222,16 @@
      "pix": 799.9,
      "card": 799.9,
      "url": "https://www.kabum.com.br/produto/1087219"
+    },
+    {
+     "store": "kabum",
+     "title": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
+     "pix": 799.99,
+     "card": 799.99,
+     "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-21T20:10:28.063Z",
+   "similarAt": "2026-12-21T20:15:26.404Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-21T20:10:28.063Z",
+   "similarAt": "2026-12-21T20:15:26.404Z",
    "similarError": null
   }
  },
@@ -612,7 +612,7 @@
   "https://www.kabum.com.br/produto/502626@690": "2026-12-21T14:35:30.141Z",
   "https://www.kabum.com.br/produto/918209@3799.99": "2026-12-21T15:30:30.457Z"
  },
- "checkedAt": "2026-12-21T20:10:28.063Z",
- "hash": "a3c654c59bc4dfa6b94ecaceb08ec5c211d054a6",
- "lastCommitAt": "2026-12-21T20:10:28.063Z"
+ "checkedAt": "2026-12-21T20:15:26.404Z",
+ "hash": "0a28f35c6025ca61f0b07c66b6448eea5b81cfe4",
+ "lastCommitAt": "2026-12-21T20:15:26.404Z"
 }

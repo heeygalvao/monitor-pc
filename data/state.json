@@ -15,12 +15,12 @@
    "store": "amazon",
    "url": "https://www.amazon.com.br/dp/B0F6NK1VXP",
    "itemId": "gpu",
-   "ok": true,
+   "ok": false,
    "source": "auto",
-   "error": null,
-   "fetchedAt": "2026-12-21T13:25:19.978Z",
+   "error": "preço não encontrado (produto sem oferta ativa?)",
+   "fetchedAt": "2026-12-21T13:30:31.177Z",
    "lastOkAt": "2026-12-21T13:25:19.978Z",
-   "errorCount": 0
+   "errorCount": 1
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-21T13:25:19.978Z",
-   "errorCount": 975,
+   "fetchedAt": "2026-12-21T13:30:31.177Z",
+   "errorCount": 976,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,20 +56,20 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T13:25:19.978Z",
-   "lastOkAt": "2026-12-21T13:25:19.978Z",
+   "fetchedAt": "2026-12-21T13:30:31.177Z",
+   "lastOkAt": "2026-12-21T13:30:31.177Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
    "title": "Memória Gamer Xpg Gammix D35 8GB, DDR4, 3200Mhz, Branco - Ax4u32008g16a-swhd35",
-   "pix": 689.97,
-   "card": 741.9,
+   "pix": 659.99,
+   "card": 659.99,
    "installments": {
     "n": 10,
-    "value": 74.19
+    "value": 66
    },
    "available": true,
-   "seller": "GIGANTEC",
+   "seller": "TERABYTE",
    "coupon": null,
    "image": "https://images2.kabum.com.br/produtos/fotos/sync_mirakl/512392/large/Mem-ria-Gamer-Xpg-Gammix-D35-8GB-DDR4-3200Mhz-Branco-Ax4u32008g16a-swhd35_1796867613.jpg",
    "store": "kabum",
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T13:25:19.978Z",
-   "lastOkAt": "2026-12-21T13:25:19.978Z",
+   "fetchedAt": "2026-12-21T13:30:31.177Z",
+   "lastOkAt": "2026-12-21T13:30:31.177Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T13:25:19.978Z",
-   "lastOkAt": "2026-12-21T13:25:19.978Z",
+   "fetchedAt": "2026-12-21T13:30:31.177Z",
+   "lastOkAt": "2026-12-21T13:30:31.177Z",
    "errorCount": 0
   }
  },
@@ -136,13 +136,6 @@
     },
     {
      "store": "kabum",
-     "title": "Placa de Vídeo Palit Infinity 2 OC NVIDIA GeForce RTX 5060, 8GB, GDDR7 - NE75060V19P1-GB2051L",
-     "pix": 3799.99,
-     "card": 4222.21,
-     "url": "https://www.kabum.com.br/produto/1080040"
-    },
-    {
-     "store": "kabum",
      "title": "Placa de Vídeo ASUS Dual RTX 5060 White OC Edition NVIDIA GeForce, 8GB, GDDR7 - DUAL-RTX5060-O8G-WHITE",
      "pix": 3799.99,
      "card": 4470.58,
@@ -157,13 +150,20 @@
     },
     {
      "store": "kabum",
-     "title": "Placa de Vídeo ASUS RTX 5060 Dual OC NVIDIA GeForce, 8GB GDDR7 - 90YV0PS0-M0NA00",
+     "title": "Placa de Vídeo Gigabyte RTX 5060 WINDFORCE MAX OC V2 8GB NVIDIA GeForce, 8GB GDDR7, 128bit,  DLSS, Ray Tracing - GV-N5060WF2MAX OCV2-8GD",
      "pix": 3999.99,
      "card": 4705.87,
-     "url": "https://www.kabum.com.br/produto/1052410"
+     "url": "https://www.kabum.com.br/produto/1053808"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo MSI RTX 5060 Ventus 2X OC White NVIDIA GeForce, 8GB, GDDR7, Dual Fan, Branco - G5060-8V2CW",
+     "pix": 3999.99,
+     "card": 4444.43,
+     "url": "https://www.kabum.com.br/produto/1078275"
     }
    ],
-   "similarAt": "2026-12-21T13:25:19.978Z",
+   "similarAt": "2026-12-21T13:30:31.177Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-21T13:25:19.978Z",
+   "similarAt": "2026-12-21T13:30:31.177Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-21T13:25:19.978Z",
+   "similarAt": "2026-12-21T13:30:31.177Z",
    "similarError": null
   }
  },
@@ -565,7 +565,7 @@
   "https://www.kabum.com.br/produto/1078272@3799.99": "2026-12-18T21:20:23.989Z",
   "https://www.kabum.com.br/produto/942518@419": "2026-12-19T19:15:25.092Z"
  },
- "checkedAt": "2026-12-21T13:25:19.978Z",
- "hash": "cafac2e9967b17e9f98fa096c86352afd2411dc7",
- "lastCommitAt": "2026-12-21T13:25:19.978Z"
+ "checkedAt": "2026-12-21T13:30:31.177Z",
+ "hash": "5a402e7982b024839e03a5672171698ffc202d3a",
+ "lastCommitAt": "2026-12-21T13:30:31.177Z"
 }

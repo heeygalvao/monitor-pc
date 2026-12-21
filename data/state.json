@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "Amazon pediu captcha (tenta de novo na próxima rodada)",
-   "fetchedAt": "2026-12-21T16:35:24.988Z",
+   "fetchedAt": "2026-12-21T16:40:27.560Z",
    "lastOkAt": "2026-12-21T14:40:22.133Z",
-   "errorCount": 23
+   "errorCount": 24
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-21T16:35:24.988Z",
-   "errorCount": 1013,
+   "fetchedAt": "2026-12-21T16:40:27.560Z",
+   "errorCount": 1014,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T16:35:24.988Z",
-   "lastOkAt": "2026-12-21T16:35:24.988Z",
+   "fetchedAt": "2026-12-21T16:40:27.560Z",
+   "lastOkAt": "2026-12-21T16:40:27.560Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T16:35:24.988Z",
-   "lastOkAt": "2026-12-21T16:35:24.988Z",
+   "fetchedAt": "2026-12-21T16:40:27.560Z",
+   "lastOkAt": "2026-12-21T16:40:27.560Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T16:35:24.988Z",
-   "lastOkAt": "2026-12-21T16:35:24.988Z",
+   "fetchedAt": "2026-12-21T16:40:27.560Z",
+   "lastOkAt": "2026-12-21T16:40:27.560Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1080040"
     }
    ],
-   "similarAt": "2026-12-21T16:35:24.988Z",
+   "similarAt": "2026-12-21T16:40:27.560Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-21T16:35:24.988Z",
+   "similarAt": "2026-12-21T16:40:27.560Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,16 +297,31 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-21T16:35:24.988Z",
+   "similarAt": "2026-12-21T16:40:27.560Z",
    "similarError": null
   }
  },
  "telegram": {
   "promobit": 32823,
   "pichauofertas": 56279,
-  "hardwareofertas": 65941
+  "hardwareofertas": 65942
  },
  "deals": [
+  {
+   "itemId": "ram",
+   "channel": "hardwareofertas",
+   "postUrl": "https://t.me/hardwareofertas/65942",
+   "date": "2026-12-21T16:36:10+00:00",
+   "title": "Memória RAM JUHOR DDR4 8GB 3200MHz CL16",
+   "price": 365,
+   "card": null,
+   "coupon": "BDBR2",
+   "store": null,
+   "link": "https://s.click.aliexpress.com/e/_c3r0KQLT",
+   "resolvedUrl": null,
+   "offerId": null,
+   "foundAt": "2026-12-21T16:40:27.560Z"
+  },
   {
    "itemId": "ssd",
    "channel": "pichauofertas",
@@ -567,7 +582,7 @@
   "https://www.kabum.com.br/produto/502626@690": "2026-12-21T14:35:30.141Z",
   "https://www.kabum.com.br/produto/918209@3799.99": "2026-12-21T15:30:30.457Z"
  },
- "checkedAt": "2026-12-21T16:35:24.988Z",
- "hash": "41ba85f657eae8d61af129773bf36cfc1f9b2073",
- "lastCommitAt": "2026-12-21T16:35:24.988Z"
+ "checkedAt": "2026-12-21T16:40:27.560Z",
+ "hash": "6b9e884f52dbae8310efac9345583939eee71565",
+ "lastCommitAt": "2026-12-21T16:40:27.560Z"
 }

@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-21T21:05:21.148Z",
+   "fetchedAt": "2026-12-21T21:10:25.366Z",
    "lastOkAt": "2026-12-21T14:40:22.133Z",
-   "errorCount": 77
+   "errorCount": 78
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-21T21:05:21.148Z",
-   "errorCount": 1067,
+   "fetchedAt": "2026-12-21T21:10:25.366Z",
+   "errorCount": 1068,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T21:05:21.148Z",
-   "lastOkAt": "2026-12-21T21:05:21.148Z",
+   "fetchedAt": "2026-12-21T21:10:25.366Z",
+   "lastOkAt": "2026-12-21T21:10:25.366Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T21:05:21.148Z",
-   "lastOkAt": "2026-12-21T21:05:21.148Z",
+   "fetchedAt": "2026-12-21T21:10:25.366Z",
+   "lastOkAt": "2026-12-21T21:10:25.366Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-21T21:05:21.148Z",
-   "lastOkAt": "2026-12-21T21:05:21.148Z",
+   "fetchedAt": "2026-12-21T21:10:25.366Z",
+   "lastOkAt": "2026-12-21T21:10:25.366Z",
    "errorCount": 0
   }
  },
@@ -126,13 +126,6 @@
      "pix": 3799.99,
      "card": 4470.58,
      "url": "https://www.kabum.com.br/produto/1078272"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo ASUS Dual RTX 5060 White OC Edition NVIDIA GeForce, 8GB, GDDR7 - DUAL-RTX5060-O8G-WHITE",
-     "pix": 3799.99,
-     "card": 4470.58,
-     "url": "https://www.kabum.com.br/produto/918209"
     },
     {
      "store": "kabum",
@@ -161,9 +154,16 @@
      "pix": 3999.99,
      "card": 4444.43,
      "url": "https://www.kabum.com.br/produto/1080040"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo ASUS Dual NVIDIA GeForce RTX 5060 EVO OC Edition, 8GB GDDR7, 128-bits, Dual Fan, DLSS 4, Preto- DUAL-RTX5060-O8G-EVO",
+     "pix": 4099.99,
+     "card": 4555.54,
+     "url": "https://www.kabum.com.br/produto/1076356"
     }
    ],
-   "similarAt": "2026-12-21T21:05:21.148Z",
+   "similarAt": "2026-12-21T21:10:25.366Z",
    "similarError": null
   },
   "ssd": {
@@ -180,13 +180,6 @@
      "pix": 649.98,
      "card": 649.98,
      "url": "https://www.kabum.com.br/produto/996354"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD WD Green Sn350, 500GB, NVME M.2 2280 - Wds500g2g0c",
-     "pix": 690,
-     "card": 690,
-     "url": "https://www.kabum.com.br/produto/502626"
     },
     {
      "store": "kabum",
@@ -229,9 +222,16 @@
      "pix": 799.9,
      "card": 799.9,
      "url": "https://www.kabum.com.br/produto/1087219"
+    },
+    {
+     "store": "kabum",
+     "title": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
+     "pix": 799.99,
+     "card": 799.99,
+     "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-21T21:05:21.148Z",
+   "similarAt": "2026-12-21T21:10:25.366Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -291,13 +291,13 @@
     },
     {
      "store": "kabum",
-     "title": "Memoria Kingston 8GB Ddr4 3200mhz Low Profile Kvr32n22s8l/8wp",
-     "pix": 448.73,
-     "card": 575.29,
-     "url": "https://www.kabum.com.br/produto/994702"
+     "title": "Memória Kingston, 8GB, 3200MHz, DDR4, CL22 - KVR32N22S8/8",
+     "pix": 444.59,
+     "card": 467.99,
+     "url": "https://www.kabum.com.br/produto/309634"
     }
    ],
-   "similarAt": "2026-12-21T21:05:21.148Z",
+   "similarAt": "2026-12-21T21:10:25.366Z",
    "similarError": null
   }
  },
@@ -612,7 +612,7 @@
   "https://www.kabum.com.br/produto/502626@690": "2026-12-21T14:35:30.141Z",
   "https://www.kabum.com.br/produto/918209@3799.99": "2026-12-21T15:30:30.457Z"
  },
- "checkedAt": "2026-12-21T21:05:21.148Z",
- "hash": "d95c575118acc02fbe1cd28ecd3fae6c1996e348",
- "lastCommitAt": "2026-12-21T21:05:21.148Z"
+ "checkedAt": "2026-12-21T21:10:25.366Z",
+ "hash": "aa88c9a55e41b4c6acbccdf8a70a3597f20a352c",
+ "lastCommitAt": "2026-12-21T21:10:25.366Z"
 }

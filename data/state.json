@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-22T20:50:25.934Z",
+   "fetchedAt": "2026-12-22T20:55:22.804Z",
    "lastOkAt": "2026-12-22T00:40:22.967Z",
-   "errorCount": 245
+   "errorCount": 246
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-22T20:50:25.934Z",
-   "errorCount": 1355,
+   "fetchedAt": "2026-12-22T20:55:22.804Z",
+   "errorCount": 1356,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T20:50:25.934Z",
-   "lastOkAt": "2026-12-22T20:50:25.934Z",
+   "fetchedAt": "2026-12-22T20:55:22.804Z",
+   "lastOkAt": "2026-12-22T20:55:22.804Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T20:50:25.934Z",
-   "lastOkAt": "2026-12-22T20:50:25.934Z",
+   "fetchedAt": "2026-12-22T20:55:22.804Z",
+   "lastOkAt": "2026-12-22T20:55:22.804Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T20:50:25.934Z",
-   "lastOkAt": "2026-12-22T20:50:25.934Z",
+   "fetchedAt": "2026-12-22T20:55:22.804Z",
+   "lastOkAt": "2026-12-22T20:55:22.804Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/777056"
     }
    ],
-   "similarAt": "2026-12-22T20:50:25.934Z",
+   "similarAt": "2026-12-22T20:55:22.804Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-22T20:50:25.934Z",
+   "similarAt": "2026-12-22T20:55:22.804Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -263,6 +263,13 @@
     },
     {
      "store": "kabum",
+     "title": "Memória RAM Husky Impulse, 8GB, 3200MHz, DDR4, CL22, Preto - HRM001083222PT",
+     "pix": 399.99,
+     "card": 470.58,
+     "url": "https://www.kabum.com.br/produto/922165"
+    },
+    {
+     "store": "kabum",
      "title": "Memória Ram Samsung 8GB Ddr4 3200mhz Sodimm1.2v M471a1k43db1",
      "pix": 419,
      "card": 419,
@@ -288,16 +295,9 @@
      "pix": 441.47,
      "card": 441.47,
      "url": "https://www.kabum.com.br/produto/1093440"
-    },
-    {
-     "store": "kabum",
-     "title": "Memória Kingston, 8GB, 3200MHz, DDR4, CL22 - KVR32N22S8/8",
-     "pix": 444.59,
-     "card": 467.99,
-     "url": "https://www.kabum.com.br/produto/309634"
     }
    ],
-   "similarAt": "2026-12-22T20:50:25.934Z",
+   "similarAt": "2026-12-22T20:55:22.804Z",
    "similarError": null
   }
  },
@@ -617,9 +617,10 @@
   "https://www.kabum.com.br/produto/986001@3476.05": "2026-12-22T19:30:31.691Z",
   "https://www.kabum.com.br/produto/882316@3665.06": "2026-12-22T19:30:31.691Z",
   "https://www.kabum.com.br/produto/1008787@3611.44": "2026-12-22T20:20:26.419Z",
-  "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z"
+  "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z",
+  "https://www.kabum.com.br/produto/922165@399.99": "2026-12-22T20:55:22.804Z"
  },
- "checkedAt": "2026-12-22T20:50:25.934Z",
- "hash": "70dc5be94ea9126dadc8d39f459b8372e36c0130",
- "lastCommitAt": "2026-12-22T20:50:25.934Z"
+ "checkedAt": "2026-12-22T20:55:22.804Z",
+ "hash": "e19963585483adcfc13c2d0830d0f526556e6cca",
+ "lastCommitAt": "2026-12-22T20:55:22.804Z"
 }

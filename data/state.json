@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-22T17:35:41.095Z",
+   "fetchedAt": "2026-12-22T17:40:25.479Z",
    "lastOkAt": "2026-12-22T00:40:22.967Z",
-   "errorCount": 205
+   "errorCount": 206
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-22T17:35:41.095Z",
-   "errorCount": 1315,
+   "fetchedAt": "2026-12-22T17:40:25.479Z",
+   "errorCount": 1316,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T17:35:41.095Z",
-   "lastOkAt": "2026-12-22T17:35:41.095Z",
+   "fetchedAt": "2026-12-22T17:40:25.479Z",
+   "lastOkAt": "2026-12-22T17:40:25.479Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T17:35:41.095Z",
-   "lastOkAt": "2026-12-22T17:35:41.095Z",
+   "fetchedAt": "2026-12-22T17:40:25.479Z",
+   "lastOkAt": "2026-12-22T17:40:25.479Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T17:35:41.095Z",
-   "lastOkAt": "2026-12-22T17:35:41.095Z",
+   "fetchedAt": "2026-12-22T17:40:25.479Z",
+   "lastOkAt": "2026-12-22T17:40:25.479Z",
    "errorCount": 0
   }
  },
@@ -120,13 +120,6 @@
    },
    "targetAlerted": false,
    "similar": [
-    {
-     "store": "kabum",
-     "title": "Placa De Vídeo Gigabyte Nvidia Geforce RTX 5060 Gaming Oc V2, 8GB, Gddr7, Dlss, Ray Tracing, Gv-n5060gaming Ocv2-8gd",
-     "pix": 3414.99,
-     "card": 3414.99,
-     "url": "https://www.kabum.com.br/produto/1069578"
-    },
     {
      "store": "kabum",
      "title": "Placa De Video Palit Geforce RTX 5060 Dual 8GB Gddr7 128bits Ne75060019p1-gb2063d",
@@ -161,9 +154,16 @@
      "pix": 3999.99,
      "card": 4705.87,
      "url": "https://www.kabum.com.br/produto/1053808"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo MSI RTX 5060 Ventus 2X OC White NVIDIA GeForce, 8GB, GDDR7, Dual Fan, Branco - G5060-8V2CW",
+     "pix": 3999.99,
+     "card": 4444.43,
+     "url": "https://www.kabum.com.br/produto/1078275"
     }
    ],
-   "similarAt": "2026-12-22T17:35:41.095Z",
+   "similarAt": "2026-12-22T17:40:25.479Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-22T17:35:41.095Z",
+   "similarAt": "2026-12-22T17:40:25.479Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/309634"
     }
    ],
-   "similarAt": "2026-12-22T17:35:41.095Z",
+   "similarAt": "2026-12-22T17:40:25.479Z",
    "similarError": null
   }
  },
@@ -615,7 +615,7 @@
   "https://www.kabum.com.br/produto/934697@3679": "2026-12-22T14:05:42.223Z",
   "https://www.kabum.com.br/produto/1069578@3414.99": "2026-12-22T17:05:23.194Z"
  },
- "checkedAt": "2026-12-22T17:35:41.095Z",
- "hash": "964a94446f9af0f7abc1f3bdbe13c0ca2bb3b584",
- "lastCommitAt": "2026-12-22T17:35:41.095Z"
+ "checkedAt": "2026-12-22T17:40:25.479Z",
+ "hash": "17f6683b2eae1a31794779dae7c0b9f75118518e",
+ "lastCommitAt": "2026-12-22T17:40:25.479Z"
 }

@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-22T13:45:40.077Z",
+   "fetchedAt": "2026-12-22T13:50:25.216Z",
    "lastOkAt": "2026-12-22T00:40:22.967Z",
-   "errorCount": 159
+   "errorCount": 160
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-22T13:45:40.077Z",
-   "errorCount": 1269,
+   "fetchedAt": "2026-12-22T13:50:25.216Z",
+   "errorCount": 1270,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T13:45:40.077Z",
-   "lastOkAt": "2026-12-22T13:45:40.077Z",
+   "fetchedAt": "2026-12-22T13:50:25.216Z",
+   "lastOkAt": "2026-12-22T13:50:25.216Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T13:45:40.077Z",
-   "lastOkAt": "2026-12-22T13:45:40.077Z",
+   "fetchedAt": "2026-12-22T13:50:25.216Z",
+   "lastOkAt": "2026-12-22T13:50:25.216Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T13:45:40.077Z",
-   "lastOkAt": "2026-12-22T13:45:40.077Z",
+   "fetchedAt": "2026-12-22T13:50:25.216Z",
+   "lastOkAt": "2026-12-22T13:50:25.216Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1078275"
     }
    ],
-   "similarAt": "2026-12-22T13:45:40.077Z",
+   "similarAt": "2026-12-22T13:50:25.216Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-22T13:45:40.077Z",
+   "similarAt": "2026-12-22T13:50:25.216Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/309634"
     }
    ],
-   "similarAt": "2026-12-22T13:45:40.077Z",
+   "similarAt": "2026-12-22T13:50:25.216Z",
    "similarError": null
   }
  },
@@ -613,7 +613,7 @@
   "https://www.kabum.com.br/produto/918209@3799.99": "2026-12-21T15:30:30.457Z",
   "https://www.kabum.com.br/produto/777056@3899.99": "2026-12-22T11:35:39.254Z"
  },
- "checkedAt": "2026-12-22T13:45:40.077Z",
- "hash": "98a725d644d440ef2e7c47c72ad982a3312307ad",
- "lastCommitAt": "2026-12-22T13:45:40.077Z"
+ "checkedAt": "2026-12-22T13:50:25.216Z",
+ "hash": "e4f3529407117dc5dfc7531ab79220f7634aee96",
+ "lastCommitAt": "2026-12-22T13:50:25.216Z"
 }

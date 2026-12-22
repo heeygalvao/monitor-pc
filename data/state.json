@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-22T17:30:31.934Z",
+   "fetchedAt": "2026-12-22T17:35:41.095Z",
    "lastOkAt": "2026-12-22T00:40:22.967Z",
-   "errorCount": 204
+   "errorCount": 205
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-22T17:30:31.934Z",
-   "errorCount": 1314,
+   "fetchedAt": "2026-12-22T17:35:41.095Z",
+   "errorCount": 1315,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T17:30:31.934Z",
-   "lastOkAt": "2026-12-22T17:30:31.934Z",
+   "fetchedAt": "2026-12-22T17:35:41.095Z",
+   "lastOkAt": "2026-12-22T17:35:41.095Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T17:30:31.934Z",
-   "lastOkAt": "2026-12-22T17:30:31.934Z",
+   "fetchedAt": "2026-12-22T17:35:41.095Z",
+   "lastOkAt": "2026-12-22T17:35:41.095Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T17:30:31.934Z",
-   "lastOkAt": "2026-12-22T17:30:31.934Z",
+   "fetchedAt": "2026-12-22T17:35:41.095Z",
+   "lastOkAt": "2026-12-22T17:35:41.095Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1053808"
     }
    ],
-   "similarAt": "2026-12-22T17:30:31.934Z",
+   "similarAt": "2026-12-22T17:35:41.095Z",
    "similarError": null
   },
   "ssd": {
@@ -180,13 +180,6 @@
      "pix": 649.98,
      "card": 649.98,
      "url": "https://www.kabum.com.br/produto/996354"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD Lexar Nm610 Pro, 500gb, M.2 Nvme, Leitura De 3000mbs, Gravação 1700mbs, Preto, Lnm610p500g-rnnng",
-     "pix": 661.99,
-     "card": 848.71,
-     "url": "https://www.kabum.com.br/produto/1029699"
     },
     {
      "store": "kabum",
@@ -229,9 +222,16 @@
      "pix": 796.07,
      "card": 796.07,
      "url": "https://www.kabum.com.br/produto/575477"
+    },
+    {
+     "store": "kabum",
+     "title": "SSD M.2 500gb Evo 980 Nvme 2280",
+     "pix": 799.9,
+     "card": 799.9,
+     "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-22T17:30:31.934Z",
+   "similarAt": "2026-12-22T17:35:41.095Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/309634"
     }
    ],
-   "similarAt": "2026-12-22T17:30:31.934Z",
+   "similarAt": "2026-12-22T17:35:41.095Z",
    "similarError": null
   }
  },
@@ -615,7 +615,7 @@
   "https://www.kabum.com.br/produto/934697@3679": "2026-12-22T14:05:42.223Z",
   "https://www.kabum.com.br/produto/1069578@3414.99": "2026-12-22T17:05:23.194Z"
  },
- "checkedAt": "2026-12-22T17:30:31.934Z",
- "hash": "fbe288fcda55e6fd7de13c9aed86ee0ed9f0d573",
- "lastCommitAt": "2026-12-22T17:30:31.934Z"
+ "checkedAt": "2026-12-22T17:35:41.095Z",
+ "hash": "964a94446f9af0f7abc1f3bdbe13c0ca2bb3b584",
+ "lastCommitAt": "2026-12-22T17:35:41.095Z"
 }

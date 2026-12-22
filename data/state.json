@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-22T20:25:20.626Z",
+   "fetchedAt": "2026-12-22T20:30:30.580Z",
    "lastOkAt": "2026-12-22T00:40:22.967Z",
-   "errorCount": 240
+   "errorCount": 241
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-22T20:25:20.626Z",
-   "errorCount": 1350,
+   "fetchedAt": "2026-12-22T20:30:30.580Z",
+   "errorCount": 1351,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T20:25:20.626Z",
-   "lastOkAt": "2026-12-22T20:25:20.626Z",
+   "fetchedAt": "2026-12-22T20:30:30.580Z",
+   "lastOkAt": "2026-12-22T20:30:30.580Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T20:25:20.626Z",
-   "lastOkAt": "2026-12-22T20:25:20.626Z",
+   "fetchedAt": "2026-12-22T20:30:30.580Z",
+   "lastOkAt": "2026-12-22T20:30:30.580Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-22T20:25:20.626Z",
-   "lastOkAt": "2026-12-22T20:25:20.626Z",
+   "fetchedAt": "2026-12-22T20:30:30.580Z",
+   "lastOkAt": "2026-12-22T20:30:30.580Z",
    "errorCount": 0
   }
  },
@@ -122,17 +122,17 @@
    "similar": [
     {
      "store": "kabum",
+     "title": "Placa De Vídeo PCyes Nvidia Geforce RTX 5060, 8GB, Gddr7, Dlss, Ray Tracing, PvRTX5060b2f128",
+     "pix": 3303.78,
+     "card": 3886.8,
+     "url": "https://www.kabum.com.br/produto/1008787"
+    },
+    {
+     "store": "kabum",
      "title": "Placa De Video Gigabyte Geforce RTX 5060 Windforce Oc Max 8GB Gddr7 128 Bits - Gv-n5060wf2max Oc-8gd",
      "pix": 3476.05,
      "card": 3659,
      "url": "https://www.kabum.com.br/produto/986001"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa De Vídeo PCyes Nvidia Geforce RTX 5060, 8GB, Gddr7, Dlss, Ray Tracing, PvRTX5060b2f128",
-     "pix": 3611.44,
-     "card": 4248.75,
-     "url": "https://www.kabum.com.br/produto/1008787"
     },
     {
      "store": "kabum",
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/777056"
     }
    ],
-   "similarAt": "2026-12-22T20:25:20.626Z",
+   "similarAt": "2026-12-22T20:30:30.580Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/575477"
     }
    ],
-   "similarAt": "2026-12-22T20:25:20.626Z",
+   "similarAt": "2026-12-22T20:30:30.580Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/309634"
     }
    ],
-   "similarAt": "2026-12-22T20:25:20.626Z",
+   "similarAt": "2026-12-22T20:30:30.580Z",
    "similarError": null
   }
  },
@@ -616,9 +616,10 @@
   "https://www.kabum.com.br/produto/1069578@3414.99": "2026-12-22T17:05:23.194Z",
   "https://www.kabum.com.br/produto/986001@3476.05": "2026-12-22T19:30:31.691Z",
   "https://www.kabum.com.br/produto/882316@3665.06": "2026-12-22T19:30:31.691Z",
-  "https://www.kabum.com.br/produto/1008787@3611.44": "2026-12-22T20:20:26.419Z"
+  "https://www.kabum.com.br/produto/1008787@3611.44": "2026-12-22T20:20:26.419Z",
+  "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z"
  },
- "checkedAt": "2026-12-22T20:25:20.626Z",
- "hash": "5597f1971389bbc6a83f0d831dd0b33f33c03924",
- "lastCommitAt": "2026-12-22T20:25:20.626Z"
+ "checkedAt": "2026-12-22T20:30:30.580Z",
+ "hash": "26ecadab2f1ca07c929d0e4ad58c952a5b006b92",
+ "lastCommitAt": "2026-12-22T20:30:30.580Z"
 }

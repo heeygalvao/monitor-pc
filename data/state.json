@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T04:40:24.458Z",
-   "lastOkAt": "2026-12-23T04:40:24.458Z",
+   "fetchedAt": "2026-12-23T04:45:25.664Z",
+   "lastOkAt": "2026-12-23T04:45:25.664Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T04:40:24.458Z",
-   "errorCount": 1450,
+   "fetchedAt": "2026-12-23T04:45:25.664Z",
+   "errorCount": 1451,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -53,12 +53,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/909006",
    "itemId": "ram",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-23T04:40:24.458Z",
-   "lastOkAt": "2026-12-23T04:35:20.105Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-23T04:45:25.664Z",
+   "lastOkAt": "2026-12-23T04:45:25.664Z",
+   "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
    "title": "Memória Gamer Xpg Gammix D35 8GB, DDR4, 3200Mhz, Branco - Ax4u32008g16a-swhd35",
@@ -75,12 +75,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/512392",
    "itemId": "ram",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-23T04:40:24.458Z",
-   "lastOkAt": "2026-12-23T04:35:20.105Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-23T04:45:25.664Z",
+   "lastOkAt": "2026-12-23T04:45:25.664Z",
+   "errorCount": 0
   },
   "ram-kabum-risemode-z": {
    "title": "Memória RAM Rise Mode Z 8GB 3200MHz DDR4 CL19 Branco - RM-D4-8G-3200ZW",
@@ -97,12 +97,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/564708",
    "itemId": "ram",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-23T04:40:24.458Z",
-   "lastOkAt": "2026-12-23T04:35:20.105Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-23T04:45:25.664Z",
+   "lastOkAt": "2026-12-23T04:45:25.664Z",
+   "errorCount": 0
   }
  },
  "items": {
@@ -163,8 +163,8 @@
      "url": "https://www.kabum.com.br/produto/777056"
     }
    ],
-   "similarAt": "2026-12-23T04:35:20.105Z",
-   "similarError": "HTTP 403"
+   "similarAt": "2026-12-23T04:45:25.664Z",
+   "similarError": null
   },
   "ssd": {
    "best": {
@@ -231,8 +231,8 @@
      "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-23T04:35:20.105Z",
-   "similarError": "HTTP 403",
+   "similarAt": "2026-12-23T04:45:25.664Z",
+   "similarError": null,
    "lowestEver": {
     "pix": 829.99,
     "at": "2026-12-18T02:00:52.070Z",
@@ -297,8 +297,8 @@
      "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-23T04:35:20.105Z",
-   "similarError": "HTTP 403"
+   "similarAt": "2026-12-23T04:45:25.664Z",
+   "similarError": null
   }
  },
  "telegram": {
@@ -650,7 +650,7 @@
   "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z",
   "https://www.kabum.com.br/produto/922165@399.99": "2026-12-22T20:55:22.804Z"
  },
- "checkedAt": "2026-12-23T04:40:24.458Z",
- "hash": "96119e775bc3cb69d9428d4d6c10c7dacd7fff49",
- "lastCommitAt": "2026-12-23T04:40:24.458Z"
+ "checkedAt": "2026-12-23T04:45:25.664Z",
+ "hash": "a722f37a3c9a7938451030c27d6aefbc27b4b5bb",
+ "lastCommitAt": "2026-12-23T04:45:25.664Z"
 }

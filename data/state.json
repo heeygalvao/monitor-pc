@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-23T20:48:26.763Z",
+   "fetchedAt": "2026-12-23T20:49:27.158Z",
    "lastOkAt": "2026-12-23T16:35:23.734Z",
-   "errorCount": 52
+   "errorCount": 53
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T20:48:26.763Z",
-   "errorCount": 1646,
+   "fetchedAt": "2026-12-23T20:49:27.158Z",
+   "errorCount": 1647,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T20:48:26.763Z",
-   "lastOkAt": "2026-12-23T20:48:26.763Z",
+   "fetchedAt": "2026-12-23T20:49:27.158Z",
+   "lastOkAt": "2026-12-23T20:49:27.158Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T20:48:26.763Z",
-   "lastOkAt": "2026-12-23T20:48:26.763Z",
+   "fetchedAt": "2026-12-23T20:49:27.158Z",
+   "lastOkAt": "2026-12-23T20:49:27.158Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T20:48:26.763Z",
-   "lastOkAt": "2026-12-23T20:48:26.763Z",
+   "fetchedAt": "2026-12-23T20:49:27.158Z",
+   "lastOkAt": "2026-12-23T20:49:27.158Z",
    "errorCount": 0
   },
   "gpu-pichau-my0ltp2lov1": {
@@ -110,23 +110,29 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T20:48:26.763Z",
-   "errorCount": 2,
-   "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac"
+   "fetchedAt": "2026-12-23T20:49:27.158Z",
+   "errorCount": 3,
+   "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
+   "available": true,
+   "pix": 3899.99,
+   "card": 4588.22,
+   "source": "manual",
+   "manualAt": "2026-12-23T20:49:12.378Z",
+   "installments": null
   }
  },
  "items": {
   "gpu": {
    "best": {
-    "offerId": "gpu-amz-gigabyte-aero",
-    "store": "amazon",
-    "pix": 4073.64,
-    "card": 4073.64
+    "offerId": "gpu-pichau-my0ltp2lov1",
+    "store": "pichau",
+    "pix": 3899.99,
+    "card": 4588.22
    },
    "lowestEver": {
-    "pix": 4048.88,
-    "at": "2026-12-18T01:59:39.565Z",
-    "store": "amazon"
+    "pix": 3899.99,
+    "at": "2026-12-23T20:49:27.158Z",
+    "store": "pichau"
    },
    "targetAlerted": false,
    "similar": [
@@ -173,7 +179,7 @@
      "url": "https://www.kabum.com.br/produto/1000741"
     }
    ],
-   "similarAt": "2026-12-23T20:48:26.763Z",
+   "similarAt": "2026-12-23T20:49:27.158Z",
    "similarError": null
   },
   "ssd": {
@@ -241,7 +247,7 @@
      "url": "https://www.kabum.com.br/produto/400945"
     }
    ],
-   "similarAt": "2026-12-23T20:48:26.763Z",
+   "similarAt": "2026-12-23T20:49:27.158Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -307,7 +313,7 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-23T20:48:26.763Z",
+   "similarAt": "2026-12-23T20:49:27.158Z",
    "similarError": null
   }
  },
@@ -739,7 +745,7 @@
   "https://www.kabum.com.br/produto/632571@632.38": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z"
  },
- "checkedAt": "2026-12-23T20:48:26.763Z",
- "hash": "63edc05743ce37e84fe3cb89146be08abf4e72a4",
- "lastCommitAt": "2026-12-23T20:48:26.763Z"
+ "checkedAt": "2026-12-23T20:49:27.158Z",
+ "hash": "54cda49007fa07372d7715455dabfb3a377a49eb",
+ "lastCommitAt": "2026-12-23T20:49:27.158Z"
 }

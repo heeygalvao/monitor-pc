@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T12:55:22.420Z",
-   "lastOkAt": "2026-12-23T12:55:22.420Z",
+   "fetchedAt": "2026-12-23T13:00:35.820Z",
+   "lastOkAt": "2026-12-23T13:00:35.820Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T12:55:22.420Z",
-   "errorCount": 1550,
+   "fetchedAt": "2026-12-23T13:00:35.820Z",
+   "errorCount": 1551,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T12:55:22.420Z",
-   "lastOkAt": "2026-12-23T12:55:22.420Z",
+   "fetchedAt": "2026-12-23T13:00:35.820Z",
+   "lastOkAt": "2026-12-23T13:00:35.820Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T12:55:22.420Z",
-   "lastOkAt": "2026-12-23T12:55:22.420Z",
+   "fetchedAt": "2026-12-23T13:00:35.820Z",
+   "lastOkAt": "2026-12-23T13:00:35.820Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T12:55:22.420Z",
-   "lastOkAt": "2026-12-23T12:55:22.420Z",
+   "fetchedAt": "2026-12-23T13:00:35.820Z",
+   "lastOkAt": "2026-12-23T13:00:35.820Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1000741"
     }
    ],
-   "similarAt": "2026-12-23T12:55:22.420Z",
+   "similarAt": "2026-12-23T13:00:35.820Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-23T12:55:22.420Z",
+   "similarAt": "2026-12-23T13:00:35.820Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-23T12:55:22.420Z",
+   "similarAt": "2026-12-23T13:00:35.820Z",
    "similarError": null
   }
  },
@@ -650,7 +650,7 @@
   "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z",
   "https://www.kabum.com.br/produto/922165@399.99": "2026-12-22T20:55:22.804Z"
  },
- "checkedAt": "2026-12-23T12:55:22.420Z",
- "hash": "41af0e3722c4c3b8b3bf0a08293a85a04b5c8478",
- "lastCommitAt": "2026-12-23T12:55:22.420Z"
+ "checkedAt": "2026-12-23T13:00:35.820Z",
+ "hash": "1b0375f761b7c6c56d10c2ea0a7078d35df3d865",
+ "lastCommitAt": "2026-12-23T13:00:35.820Z"
 }

@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T16:25:20.707Z",
-   "lastOkAt": "2026-12-23T16:25:20.707Z",
+   "fetchedAt": "2026-12-23T16:30:33.352Z",
+   "lastOkAt": "2026-12-23T16:30:33.352Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T16:25:20.707Z",
-   "errorCount": 1592,
+   "fetchedAt": "2026-12-23T16:30:33.352Z",
+   "errorCount": 1593,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T16:25:20.707Z",
-   "lastOkAt": "2026-12-23T16:25:20.707Z",
+   "fetchedAt": "2026-12-23T16:30:33.352Z",
+   "lastOkAt": "2026-12-23T16:30:33.352Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T16:25:20.707Z",
-   "lastOkAt": "2026-12-23T16:25:20.707Z",
+   "fetchedAt": "2026-12-23T16:30:33.352Z",
+   "lastOkAt": "2026-12-23T16:30:33.352Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T16:25:20.707Z",
-   "lastOkAt": "2026-12-23T16:25:20.707Z",
+   "fetchedAt": "2026-12-23T16:30:33.352Z",
+   "lastOkAt": "2026-12-23T16:30:33.352Z",
    "errorCount": 0
   }
  },
@@ -136,13 +136,6 @@
     },
     {
      "store": "kabum",
-     "title": "Placa De Video Palit Geforce RTX 5060 Dual 8GB Gddr7 128bits Ne75060019p1-gb2063d",
-     "pix": 3679,
-     "card": 3679,
-     "url": "https://www.kabum.com.br/produto/934697"
-    },
-    {
-     "store": "kabum",
      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - ZT-B50600H-10A",
      "pix": 3799.99,
      "card": 4470.58,
@@ -161,9 +154,16 @@
      "pix": 3899.99,
      "card": 4588.22,
      "url": "https://www.kabum.com.br/produto/777056"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",
+     "pix": 3999.99,
+     "card": 3999.99,
+     "url": "https://www.kabum.com.br/produto/1000741"
     }
    ],
-   "similarAt": "2026-12-23T16:25:20.707Z",
+   "similarAt": "2026-12-23T16:30:33.352Z",
    "similarError": null
   },
   "ssd": {
@@ -180,6 +180,13 @@
      "pix": 649.98,
      "card": 649.98,
      "url": "https://www.kabum.com.br/produto/996354"
+    },
+    {
+     "store": "kabum",
+     "title": "SSD Lexar Nm610 Pro, 500gb, M.2 Nvme, Leitura De 3000mbs, Gravação 1700mbs, Preto, Lnm610p500g-rnnng",
+     "pix": 661.99,
+     "card": 848.71,
+     "url": "https://www.kabum.com.br/produto/1029699"
     },
     {
      "store": "kabum",
@@ -222,16 +229,9 @@
      "pix": 796.07,
      "card": 796.07,
      "url": "https://www.kabum.com.br/produto/575477"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD M.2 500gb Evo 980 Nvme 2280",
-     "pix": 799.9,
-     "card": 799.9,
-     "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-23T16:25:20.707Z",
+   "similarAt": "2026-12-23T16:30:33.352Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-23T16:25:20.707Z",
+   "similarAt": "2026-12-23T16:30:33.352Z",
    "similarError": null
   }
  },
@@ -695,7 +695,7 @@
   "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z",
   "https://www.kabum.com.br/produto/922165@399.99": "2026-12-22T20:55:22.804Z"
  },
- "checkedAt": "2026-12-23T16:25:20.707Z",
- "hash": "83947adca2c4e62ee0bb3ee9c19f58574bc241e2",
- "lastCommitAt": "2026-12-23T16:25:20.707Z"
+ "checkedAt": "2026-12-23T16:30:33.352Z",
+ "hash": "884c91a49fbc49b73eb4ca2b743b42f7d17af279",
+ "lastCommitAt": "2026-12-23T16:30:33.352Z"
 }

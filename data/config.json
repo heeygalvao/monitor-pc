@@ -47,7 +47,12 @@
         },
         {
           "id": "gpu-pichau-my0ltp2lov1",
-          "url": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac"
+          "url": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
+          "manual": {
+            "pix": 3899.99,
+            "card": 4588.22,
+            "at": "2026-12-23T20:49:12.378Z"
+          }
         }
       ]
     },

@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-23T20:52:15.908Z",
+   "fetchedAt": "2026-12-23T20:52:52.432Z",
    "lastOkAt": "2026-12-23T16:35:23.734Z",
-   "errorCount": 56
+   "errorCount": 57
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T20:52:15.908Z",
-   "errorCount": 1650,
+   "fetchedAt": "2026-12-23T20:52:52.432Z",
+   "errorCount": 1651,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T20:52:15.908Z",
-   "lastOkAt": "2026-12-23T20:52:15.908Z",
+   "fetchedAt": "2026-12-23T20:52:52.432Z",
+   "lastOkAt": "2026-12-23T20:52:52.432Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T20:52:15.908Z",
-   "lastOkAt": "2026-12-23T20:52:15.908Z",
+   "fetchedAt": "2026-12-23T20:52:52.432Z",
+   "lastOkAt": "2026-12-23T20:52:52.432Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T20:52:15.908Z",
-   "lastOkAt": "2026-12-23T20:52:15.908Z",
+   "fetchedAt": "2026-12-23T20:52:52.432Z",
+   "lastOkAt": "2026-12-23T20:52:52.432Z",
    "errorCount": 0
   },
   "gpu-pichau-my0ltp2lov1": {
@@ -110,8 +110,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T20:52:15.908Z",
-   "errorCount": 6,
+   "fetchedAt": "2026-12-23T20:52:52.432Z",
+   "errorCount": 7,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -126,8 +126,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T20:52:15.908Z",
-   "errorCount": 2,
+   "fetchedAt": "2026-12-23T20:52:52.432Z",
+   "errorCount": 3,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -135,6 +135,30 @@
    "source": "manual",
    "manualAt": "2026-12-23T20:52:02.628Z",
    "installments": null
+  },
+  "gpu-kabum-my0lzzgi8p2": {
+   "title": "Placa de Vídeo MSI RTX 5060 Ventus 2X OC White NVIDIA GeForce, 8GB, GDDR7, Dual Fan, Branco - G5060-8V2CW",
+   "pix": 3999.99,
+   "card": 4444.43,
+   "installments": {
+    "n": 10,
+    "value": 444.44
+   },
+   "available": true,
+   "seller": "KaBuM!",
+   "coupon": {
+    "text": "Oferta Ninja ativa"
+   },
+   "image": "https://images5.kabum.com.br/produtos/fotos/1078275/placa-de-video-nvidia-msi-rtx-5060-8gb-gddr7-128bits-ventus-2x-oc-white-msi-912-v537-018_1792671276_g.jpg",
+   "store": "kabum",
+   "url": "https://www.kabum.com.br/produto/1078275/placa-de-video-msi-rtx-5060-ventus-2x-oc-white-nvidia-geforce-8gb-gddr7-dual-fan-branco-g5060-8v2cw",
+   "itemId": "gpu",
+   "ok": true,
+   "source": "auto",
+   "error": null,
+   "fetchedAt": "2026-12-23T20:52:52.432Z",
+   "lastOkAt": "2026-12-23T20:52:52.432Z",
+   "errorCount": 0
   }
  },
  "items": {
@@ -195,7 +219,7 @@
      "url": "https://www.kabum.com.br/produto/1000741"
     }
    ],
-   "similarAt": "2026-12-23T20:52:15.908Z",
+   "similarAt": "2026-12-23T20:52:52.432Z",
    "similarError": null
   },
   "ssd": {
@@ -263,7 +287,7 @@
      "url": "https://www.kabum.com.br/produto/400945"
     }
    ],
-   "similarAt": "2026-12-23T20:52:15.908Z",
+   "similarAt": "2026-12-23T20:52:52.432Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -329,7 +353,7 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-23T20:52:15.908Z",
+   "similarAt": "2026-12-23T20:52:52.432Z",
    "similarError": null
   },
   "kit-ryzen-7-5700x": {
@@ -775,7 +799,7 @@
   "https://www.kabum.com.br/produto/632571@632.38": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z"
  },
- "checkedAt": "2026-12-23T20:52:15.908Z",
- "hash": "6b3cc193949cc07cb68ab0d5a0c3db513008a954",
- "lastCommitAt": "2026-12-23T20:52:15.908Z"
+ "checkedAt": "2026-12-23T20:52:52.432Z",
+ "hash": "f5035ec90cf0853b9ad7044179bbc43404dee3f0",
+ "lastCommitAt": "2026-12-23T20:52:52.432Z"
 }

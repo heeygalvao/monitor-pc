@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T13:35:22.391Z",
-   "lastOkAt": "2026-12-23T13:35:22.391Z",
+   "fetchedAt": "2026-12-23T13:40:27.615Z",
+   "lastOkAt": "2026-12-23T13:40:27.615Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T13:35:22.391Z",
-   "errorCount": 1558,
+   "fetchedAt": "2026-12-23T13:40:27.615Z",
+   "errorCount": 1559,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T13:35:22.391Z",
-   "lastOkAt": "2026-12-23T13:35:22.391Z",
+   "fetchedAt": "2026-12-23T13:40:27.615Z",
+   "lastOkAt": "2026-12-23T13:40:27.615Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T13:35:22.391Z",
-   "lastOkAt": "2026-12-23T13:35:22.391Z",
+   "fetchedAt": "2026-12-23T13:40:27.615Z",
+   "lastOkAt": "2026-12-23T13:40:27.615Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T13:35:22.391Z",
-   "lastOkAt": "2026-12-23T13:35:22.391Z",
+   "fetchedAt": "2026-12-23T13:40:27.615Z",
+   "lastOkAt": "2026-12-23T13:40:27.615Z",
    "errorCount": 0
   }
  },
@@ -157,13 +157,13 @@
     },
     {
      "store": "kabum",
-     "title": "Placa De Video Msi RTX 5060 Ventus 2x Oc 8GB Gddr7 128bits - 912-v537-017",
-     "pix": 3919.99,
-     "card": 3919.99,
-     "url": "https://www.kabum.com.br/produto/882789"
+     "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",
+     "pix": 3999.99,
+     "card": 3999.99,
+     "url": "https://www.kabum.com.br/produto/1000741"
     }
    ],
-   "similarAt": "2026-12-23T13:35:22.391Z",
+   "similarAt": "2026-12-23T13:40:27.615Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/575477"
     }
    ],
-   "similarAt": "2026-12-23T13:35:22.391Z",
+   "similarAt": "2026-12-23T13:40:27.615Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-23T13:35:22.391Z",
+   "similarAt": "2026-12-23T13:40:27.615Z",
    "similarError": null
   }
  },
@@ -650,7 +650,7 @@
   "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z",
   "https://www.kabum.com.br/produto/922165@399.99": "2026-12-22T20:55:22.804Z"
  },
- "checkedAt": "2026-12-23T13:35:22.391Z",
- "hash": "be8ee289a9edba591d69b1c3e0f7ccbeaee9e140",
- "lastCommitAt": "2026-12-23T13:35:22.391Z"
+ "checkedAt": "2026-12-23T13:40:27.615Z",
+ "hash": "358e02cfe2bf07d668a765811c219e33a78d534b",
+ "lastCommitAt": "2026-12-23T13:40:27.615Z"
 }

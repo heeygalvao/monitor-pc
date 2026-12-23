@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-23T20:05:22.893Z",
+   "fetchedAt": "2026-12-23T20:10:30.740Z",
    "lastOkAt": "2026-12-23T16:35:23.734Z",
-   "errorCount": 42
+   "errorCount": 43
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T20:05:22.893Z",
-   "errorCount": 1636,
+   "fetchedAt": "2026-12-23T20:10:30.740Z",
+   "errorCount": 1637,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T20:05:22.893Z",
-   "lastOkAt": "2026-12-23T20:05:22.893Z",
+   "fetchedAt": "2026-12-23T20:10:30.740Z",
+   "lastOkAt": "2026-12-23T20:10:30.740Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T20:05:22.893Z",
-   "lastOkAt": "2026-12-23T20:05:22.893Z",
+   "fetchedAt": "2026-12-23T20:10:30.740Z",
+   "lastOkAt": "2026-12-23T20:10:30.740Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T20:05:22.893Z",
-   "lastOkAt": "2026-12-23T20:05:22.893Z",
+   "fetchedAt": "2026-12-23T20:10:30.740Z",
+   "lastOkAt": "2026-12-23T20:10:30.740Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1000741"
     }
    ],
-   "similarAt": "2026-12-23T20:05:22.893Z",
+   "similarAt": "2026-12-23T20:10:30.740Z",
    "similarError": null
   },
   "ssd": {
@@ -174,6 +174,20 @@
     "card": 976.46
    },
    "similar": [
+    {
+     "store": "kabum",
+     "title": "SSD M.2 PCIe 3.0  Sandisk Plus 500GB, NVMe, Leitura 2400MB/s,  Gravação 1500MB/s -  Sdssda3n-500g-g26",
+     "pix": 564.59,
+     "card": 564.59,
+     "url": "https://www.kabum.com.br/produto/575477"
+    },
+    {
+     "store": "kabum",
+     "title": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 Leitura 5000mb/s Gravação 6000mb/s- Snv3s/500g",
+     "pix": 632.38,
+     "card": 632.38,
+     "url": "https://www.kabum.com.br/produto/632571"
+    },
     {
      "store": "kabum",
      "title": "SSD Nvme M2 500Gb Netac 2280 pcie3.0x4 disco de estado sólido interno",
@@ -215,23 +229,9 @@
      "pix": 784.38,
      "card": 922.8,
      "url": "https://www.kabum.com.br/produto/645681"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD Kingston Nv2 500GB, M.2 2280, NVME PCIE 4.0 X4, Leitura 3500MB/s E Gravação 2100MB/s, Preto - Snv2s/500g",
-     "pix": 794,
-     "card": 794,
-     "url": "https://www.kabum.com.br/produto/400945"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD M.2 PCIe 3.0  Sandisk Plus 500GB, NVMe, Leitura 2400MB/s,  Gravação 1500MB/s -  Sdssda3n-500g-g26",
-     "pix": 796.07,
-     "card": 796.07,
-     "url": "https://www.kabum.com.br/produto/575477"
     }
    ],
-   "similarAt": "2026-12-23T20:05:22.893Z",
+   "similarAt": "2026-12-23T20:10:30.740Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -254,6 +254,13 @@
    },
    "targetAlerted": false,
    "similar": [
+    {
+     "store": "kabum",
+     "title": "Memória 8GB Kingston, Ddr4, 3200mhz, Cl22 - Kvr32n22s8/8",
+     "pix": 313.1,
+     "card": 313.1,
+     "url": "https://www.kabum.com.br/produto/1093440"
+    },
     {
      "store": "kabum",
      "title": "Memória Macrovip Intel, 8GB, Ddr4, 3200mhz, Cl22, Preto, Mv32n22/8i",
@@ -288,16 +295,9 @@
      "pix": 432.31,
      "card": 554.24,
      "url": "https://www.kabum.com.br/produto/587876"
-    },
-    {
-     "store": "kabum",
-     "title": "Memória 8GB Kingston, Ddr4, 3200mhz, Cl22 - Kvr32n22s8/8",
-     "pix": 441.47,
-     "card": 441.47,
-     "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-23T20:05:22.893Z",
+   "similarAt": "2026-12-23T20:10:30.740Z",
    "similarError": null
   }
  },
@@ -724,9 +724,12 @@
   "https://www.kabum.com.br/produto/1008787@3611.44": "2026-12-22T20:20:26.419Z",
   "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z",
   "https://www.kabum.com.br/produto/922165@399.99": "2026-12-22T20:55:22.804Z",
-  "https://www.kabum.com.br/produto/1060997@698": "2026-12-23T17:10:25.338Z"
+  "https://www.kabum.com.br/produto/1060997@698": "2026-12-23T17:10:25.338Z",
+  "https://www.kabum.com.br/produto/575477@564.59": "2026-12-23T20:10:30.740Z",
+  "https://www.kabum.com.br/produto/632571@632.38": "2026-12-23T20:10:30.740Z",
+  "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z"
  },
- "checkedAt": "2026-12-23T20:05:22.893Z",
- "hash": "857e911e2ee0569f62c869301350fb5a1254406b",
- "lastCommitAt": "2026-12-23T20:05:22.893Z"
+ "checkedAt": "2026-12-23T20:10:30.740Z",
+ "hash": "f87c7872689a179e65c11a3ccf999cc9cbbd63ad",
+ "lastCommitAt": "2026-12-23T20:10:30.740Z"
 }

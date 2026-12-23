@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-23T16:40:25.041Z",
+   "fetchedAt": "2026-12-23T16:45:28.388Z",
    "lastOkAt": "2026-12-23T16:35:23.734Z",
-   "errorCount": 1
+   "errorCount": 2
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T16:40:25.041Z",
-   "errorCount": 1595,
+   "fetchedAt": "2026-12-23T16:45:28.388Z",
+   "errorCount": 1596,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T16:40:25.041Z",
-   "lastOkAt": "2026-12-23T16:40:25.041Z",
+   "fetchedAt": "2026-12-23T16:45:28.388Z",
+   "lastOkAt": "2026-12-23T16:45:28.388Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T16:40:25.041Z",
-   "lastOkAt": "2026-12-23T16:40:25.041Z",
+   "fetchedAt": "2026-12-23T16:45:28.388Z",
+   "lastOkAt": "2026-12-23T16:45:28.388Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T16:40:25.041Z",
-   "lastOkAt": "2026-12-23T16:40:25.041Z",
+   "fetchedAt": "2026-12-23T16:45:28.388Z",
+   "lastOkAt": "2026-12-23T16:45:28.388Z",
    "errorCount": 0
   }
  },
@@ -136,6 +136,13 @@
     },
     {
      "store": "kabum",
+     "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - ZT-B50600H-10A",
+     "pix": 3699.99,
+     "card": 4352.93,
+     "url": "https://www.kabum.com.br/produto/1078272"
+    },
+    {
+     "store": "kabum",
      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, DLSS 4 - ZT-B50600H-10M",
      "pix": 3799.99,
      "card": 4222.21,
@@ -154,16 +161,9 @@
      "pix": 3999.99,
      "card": 3999.99,
      "url": "https://www.kabum.com.br/produto/1000741"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo Gigabyte RTX 5060 WINDFORCE MAX OC V2 8GB NVIDIA GeForce, 8GB GDDR7, 128bit,  DLSS, Ray Tracing - GV-N5060WF2MAX OCV2-8GD",
-     "pix": 3999.99,
-     "card": 4705.87,
-     "url": "https://www.kabum.com.br/produto/1053808"
     }
    ],
-   "similarAt": "2026-12-23T16:40:25.041Z",
+   "similarAt": "2026-12-23T16:45:28.388Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/575477"
     }
    ],
-   "similarAt": "2026-12-23T16:40:25.041Z",
+   "similarAt": "2026-12-23T16:45:28.388Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-23T16:40:25.041Z",
+   "similarAt": "2026-12-23T16:45:28.388Z",
    "similarError": null
   }
  },
@@ -695,7 +695,7 @@
   "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z",
   "https://www.kabum.com.br/produto/922165@399.99": "2026-12-22T20:55:22.804Z"
  },
- "checkedAt": "2026-12-23T16:40:25.041Z",
- "hash": "ed7921d2ef7ad791dc6e859ef541af1901595ec8",
- "lastCommitAt": "2026-12-23T16:40:25.041Z"
+ "checkedAt": "2026-12-23T16:45:28.388Z",
+ "hash": "4506a661b986d1d07171daeffe3a924dc16b3410",
+ "lastCommitAt": "2026-12-23T16:45:28.388Z"
 }

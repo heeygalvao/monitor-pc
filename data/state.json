@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-23T19:05:27.713Z",
+   "fetchedAt": "2026-12-23T19:10:39.808Z",
    "lastOkAt": "2026-12-23T16:35:23.734Z",
-   "errorCount": 30
+   "errorCount": 31
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T19:05:27.713Z",
-   "errorCount": 1624,
+   "fetchedAt": "2026-12-23T19:10:39.808Z",
+   "errorCount": 1625,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T19:05:27.713Z",
-   "lastOkAt": "2026-12-23T19:05:27.713Z",
+   "fetchedAt": "2026-12-23T19:10:39.808Z",
+   "lastOkAt": "2026-12-23T19:10:39.808Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T19:05:27.713Z",
-   "lastOkAt": "2026-12-23T19:05:27.713Z",
+   "fetchedAt": "2026-12-23T19:10:39.808Z",
+   "lastOkAt": "2026-12-23T19:10:39.808Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T19:05:27.713Z",
-   "lastOkAt": "2026-12-23T19:05:27.713Z",
+   "fetchedAt": "2026-12-23T19:10:39.808Z",
+   "lastOkAt": "2026-12-23T19:10:39.808Z",
    "errorCount": 0
   }
  },
@@ -136,17 +136,17 @@
     },
     {
      "store": "kabum",
-     "title": "Placa De Video Palit Geforce RTX 5060 Dual 8GB Gddr7 128bits Ne75060019p1-gb2063d",
-     "pix": 3679,
-     "card": 3679,
-     "url": "https://www.kabum.com.br/produto/934697"
-    },
-    {
-     "store": "kabum",
      "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - ZT-B50600H-10A",
      "pix": 3699.99,
      "card": 4352.93,
      "url": "https://www.kabum.com.br/produto/1078272"
+    },
+    {
+     "store": "kabum",
+     "title": "Placa de Vídeo MSI RTX 5060 8G SHADOW 2X OC Geforce NVIDIA, 8GB GDDR7, 128 bits, 2535 MHz, DLSS 4, Ray Tracing - G5060-8S2C",
+     "pix": 3799.99,
+     "card": 4470.58,
+     "url": "https://www.kabum.com.br/produto/877566"
     },
     {
      "store": "kabum",
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1000741"
     }
    ],
-   "similarAt": "2026-12-23T19:05:27.713Z",
+   "similarAt": "2026-12-23T19:10:39.808Z",
    "similarError": null
   },
   "ssd": {
@@ -231,7 +231,7 @@
      "url": "https://www.kabum.com.br/produto/575477"
     }
    ],
-   "similarAt": "2026-12-23T19:05:27.713Z",
+   "similarAt": "2026-12-23T19:10:39.808Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-23T19:05:27.713Z",
+   "similarAt": "2026-12-23T19:10:39.808Z",
    "similarError": null
   }
  },
@@ -711,7 +711,7 @@
   "https://www.kabum.com.br/produto/922165@399.99": "2026-12-22T20:55:22.804Z",
   "https://www.kabum.com.br/produto/1060997@698": "2026-12-23T17:10:25.338Z"
  },
- "checkedAt": "2026-12-23T19:05:27.713Z",
- "hash": "2e2a28578fdd8d03a620d74857d068b684a44712",
- "lastCommitAt": "2026-12-23T19:05:27.713Z"
+ "checkedAt": "2026-12-23T19:10:39.808Z",
+ "hash": "2ab0bbec2fd5b409b57022363c5c1fda8ab08592",
+ "lastCommitAt": "2026-12-23T19:10:39.808Z"
 }

@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T14:50:27.613Z",
-   "lastOkAt": "2026-12-23T14:50:27.613Z",
+   "fetchedAt": "2026-12-23T14:55:24.599Z",
+   "lastOkAt": "2026-12-23T14:55:24.599Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-23T14:50:27.613Z",
-   "errorCount": 1573,
+   "fetchedAt": "2026-12-23T14:55:24.599Z",
+   "errorCount": 1574,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T14:50:27.613Z",
-   "lastOkAt": "2026-12-23T14:50:27.613Z",
+   "fetchedAt": "2026-12-23T14:55:24.599Z",
+   "lastOkAt": "2026-12-23T14:55:24.599Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T14:50:27.613Z",
-   "lastOkAt": "2026-12-23T14:50:27.613Z",
+   "fetchedAt": "2026-12-23T14:55:24.599Z",
+   "lastOkAt": "2026-12-23T14:55:24.599Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-23T14:50:27.613Z",
-   "lastOkAt": "2026-12-23T14:50:27.613Z",
+   "fetchedAt": "2026-12-23T14:55:24.599Z",
+   "lastOkAt": "2026-12-23T14:55:24.599Z",
    "errorCount": 0
   }
  },
@@ -163,7 +163,7 @@
      "url": "https://www.kabum.com.br/produto/1000741"
     }
    ],
-   "similarAt": "2026-12-23T14:50:27.613Z",
+   "similarAt": "2026-12-23T14:55:24.599Z",
    "similarError": null
   },
   "ssd": {
@@ -183,13 +183,6 @@
     },
     {
      "store": "kabum",
-     "title": "SSD Lexar Nm610 Pro, 500gb, M.2 Nvme, Leitura De 3000mbs, Gravação 1700mbs, Preto, Lnm610p500g-rnnng",
-     "pix": 661.99,
-     "card": 848.71,
-     "url": "https://www.kabum.com.br/produto/1029699"
-    },
-    {
-     "store": "kabum",
      "title": "SSD M.2 PCie 3.0 Sandisk Plus 500gb, Nvme, Leitura 2400mb/s, Gravação 1500mb/s - Sdssda3n-500g-g26",
      "pix": 717.21,
      "card": 796.9,
@@ -201,13 +194,6 @@
      "pix": 730.56,
      "card": 936.61,
      "url": "https://www.kabum.com.br/produto/934694"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD Kingston Nv2 500GB, M.2 2280, NVME PCIE 4.0 X4, Leitura 3500MB/s E Gravação 2100MB/s, Preto - Snv2s/500g",
-     "pix": 738.7,
-     "card": 830,
-     "url": "https://www.kabum.com.br/produto/400945"
     },
     {
      "store": "kabum",
@@ -225,13 +211,27 @@
     },
     {
      "store": "kabum",
+     "title": "SSD Kingston Nv2 500GB, M.2 2280, NVME PCIE 4.0 X4, Leitura 3500MB/s E Gravação 2100MB/s, Preto - Snv2s/500g",
+     "pix": 794,
+     "card": 794,
+     "url": "https://www.kabum.com.br/produto/400945"
+    },
+    {
+     "store": "kabum",
      "title": "SSD M.2 PCIe 3.0  Sandisk Plus 500GB, NVMe, Leitura 2400MB/s,  Gravação 1500MB/s -  Sdssda3n-500g-g26",
      "pix": 796.07,
      "card": 796.07,
      "url": "https://www.kabum.com.br/produto/575477"
+    },
+    {
+     "store": "kabum",
+     "title": "SSD M.2 500gb Evo 980 Nvme 2280",
+     "pix": 799.9,
+     "card": 799.9,
+     "url": "https://www.kabum.com.br/produto/1087219"
     }
    ],
-   "similarAt": "2026-12-23T14:50:27.613Z",
+   "similarAt": "2026-12-23T14:55:24.599Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -297,7 +297,7 @@
      "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-23T14:50:27.613Z",
+   "similarAt": "2026-12-23T14:55:24.599Z",
    "similarError": null
   }
  },
@@ -680,7 +680,7 @@
   "https://www.kabum.com.br/produto/1008787@3303.78": "2026-12-22T20:30:30.580Z",
   "https://www.kabum.com.br/produto/922165@399.99": "2026-12-22T20:55:22.804Z"
  },
- "checkedAt": "2026-12-23T14:50:27.613Z",
- "hash": "610a6b4bb869f8bf13f9c7958986804270e830e0",
- "lastCommitAt": "2026-12-23T14:50:27.613Z"
+ "checkedAt": "2026-12-23T14:55:24.599Z",
+ "hash": "77204d6fb5395b5d250daaa60bb1b744f5028c46",
+ "lastCommitAt": "2026-12-23T14:55:24.599Z"
 }

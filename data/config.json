@@ -199,11 +199,29 @@
       "keywords": [
         {
           "all": [
-            "memoria",
-            "ram",
-            "branca",
-            "16gb",
-            "3200mhz"
+            "memoria|ddr4",
+            "16gb|16 gb",
+            "3200",
+            "branca|branco|white"
+          ],
+          "none": [
+            "notebook",
+            "sodimm",
+            "computador",
+            "pc gamer",
+            "kit",
+            "placa mae",
+            "rtx",
+            "ssd",
+            "ddr5",
+            "32gb",
+            "2x8gb",
+            "2x 8gb",
+            "2x 8 gb",
+            "2 x 8gb",
+            "2x16gb",
+            "2x 16gb",
+            "2 x 16gb"
           ]
         }
       ],

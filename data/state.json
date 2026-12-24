@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:13:24.259Z",
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
    "errorCount": 0
   },
   "gpu-pichau-my0ltp2lov1": {
@@ -28,8 +28,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "errorCount": 245,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 246,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -44,8 +44,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "errorCount": 241,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 242,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -71,12 +71,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/1078275/placa-de-video-msi-rtx-5060-ventus-2x-oc-white-nvidia-geforce-8gb-gddr7-dual-fan-branco-g5060-8v2cw",
    "itemId": "gpu",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:10:22.992Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
    "title": "Placa de Video Palit GeForce RTX 5060 WHITE OC 8GB GDDR7 128bit 3-DP e HDMI - NE75060U19P1-GB2063M",
@@ -93,12 +93,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/989624/placa-de-video-palit-geforce-rtx-5060-white-oc-8gb-gddr7-128bit-3-dp-e-hdmi-ne75060u19p1-gb2063m",
    "itemId": "gpu",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:10:22.992Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
    "title": "Placa-Mãe ASUS TUF Gaming B550M-Plus, mATX, DDR4 + Processador AMD Ryzen 7 5700X  + Water Cooler MACH1 Logic, RGB, 240mm",
@@ -115,12 +115,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/1059507/placa-mae-asus-tuf-gaming-b550m-plus-matx-ddr4-processador-amd-ryzen-7-5700x-water-cooler-mach1-logic-rgb-240mm",
    "itemId": "kit-ryzen-7-5700x",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:10:22.992Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 0
   },
   "fonte-750-pichau-my11z7vkc4n": {
    "store": "pichau",
@@ -128,8 +128,8 @@
    "itemId": "fonte-750",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "errorCount": 145,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 146,
    "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br",
    "available": true,
    "pix": 399.99,
@@ -153,8 +153,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:13:24.259Z",
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
    "errorCount": 0
   },
   "gpu-amazon-my120zyolxi": {
@@ -172,8 +172,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:13:24.259Z",
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao062pt": {
@@ -191,12 +191,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/580130/memoria-rise-mode-z-cl16-ddr4-3200mhz-com-dissipador-branco-rm-d4-16g-3200zw",
    "itemId": "memoria-ram-16gb-3200mhz-branc",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:10:22.992Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao06oxk": {
    "title": "Memória Ddr4 Rise Mode Aura, 16gb, ARGB, 3200mhz, Cl19, Branca, Rm-d4aw-16g-3200aRGB",
@@ -213,12 +213,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/909073/memoria-rise-mode-aura-16gb-3200mhz-ddr4-argb-rm-d4aw-16g-3200argb",
    "itemId": "memoria-ram-16gb-3200mhz-branc",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:10:22.992Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-pichau-my12ao06poe": {
    "store": "pichau",
@@ -226,8 +226,8 @@
    "itemId": "memoria-ram-16gb-3200mhz-branc",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "errorCount": 139,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 140,
    "title": "https://www.pichau.com.br/memoria-adata-xpg-spectrix-d35g-rgb-16gb-1x16gb-ddr4-3200mhz-c16-branco-ax4u320016g16a-swhd35g",
    "available": true,
    "pix": 1299.99,
@@ -251,12 +251,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/643301/memoria-16gb-ddr4-3200mhz-hiksemi-armor-branca-hsc416u32e2",
    "itemId": "memoria-ram-16gb-3200mhz-branc",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:10:22.992Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 0
   },
   "fonte-750-kabum-my12ml9po94": {
    "title": "Fonte Corsair CX Series CX750, 750W, 80 Plus Bronze, Com Cabo, Preto - CP-9020279-BR",
@@ -275,12 +275,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/516057/fonte-corsair-cx-series-cx750-750w-80-plus-bronze-com-cabo-preto-cp-9020279-br",
    "itemId": "fonte-750",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:10:22.992Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 0
   },
   "fonte-750-kabum-my12n1e04k7": {
    "title": "Fonte Xpg Kyber, 750w, 80 Plus Gold, Cybenetics Gold, Atx 3.1, Pfc Ativo, Kyber750g-bkctw",
@@ -297,12 +297,12 @@
    "store": "kabum",
    "url": "https://www.kabum.com.br/produto/600259/fonte-xpg-kyber-750w-80-plus-gold-com-cabo-preto-kyber750g-bkcbr",
    "itemId": "fonte-750",
-   "ok": false,
+   "ok": true,
    "source": "auto",
-   "error": "HTTP 403",
-   "fetchedAt": "2026-12-24T15:13:24.259Z",
-   "lastOkAt": "2026-12-24T15:10:22.992Z",
-   "errorCount": 1
+   "error": null,
+   "fetchedAt": "2026-12-24T15:20:26.504Z",
+   "lastOkAt": "2026-12-24T15:20:26.504Z",
+   "errorCount": 0
   }
  },
  "items": {
@@ -335,8 +335,8 @@
      "url": "https://www.kabum.com.br/produto/990064"
     }
    ],
-   "similarAt": "2026-12-24T15:10:22.992Z",
-   "similarError": "HTTP 403"
+   "similarAt": "2026-12-24T15:20:26.504Z",
+   "similarError": null
   },
   "kit-ryzen-7-5700x": {
    "best": {
@@ -430,8 +430,8 @@
      "url": "https://www.kabum.com.br/produto/512397"
     }
    ],
-   "similarAt": "2026-12-24T15:10:22.992Z",
-   "similarError": "HTTP 403"
+   "similarAt": "2026-12-24T15:20:26.504Z",
+   "similarError": null
   }
  },
  "telegram": {
@@ -774,7 +774,7 @@
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/643301@1016.73": "2026-12-24T04:30:00.809Z"
  },
- "checkedAt": "2026-12-24T15:13:24.259Z",
- "hash": "71082c4e4434d63573c032312b6732b7dff99dc3",
- "lastCommitAt": "2026-12-24T15:13:24.259Z"
+ "checkedAt": "2026-12-24T15:20:26.504Z",
+ "hash": "83af70aa532aad2882e72394fd07221347106f3f",
+ "lastCommitAt": "2026-12-24T15:20:26.504Z"
 }

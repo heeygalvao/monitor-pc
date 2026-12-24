@@ -207,7 +207,30 @@
           ]
         }
       ],
-      "similar": null,
+      "similar": {
+        "query": "memoria ddr4 16gb 3200mhz branca",
+        "menu": "Hardware/Memória RAM",
+        "include": [
+          "16gb",
+          "3200",
+          "ddr4"
+        ],
+        "exclude": [
+          "notebook",
+          "sodimm",
+          "kit",
+          "2x8gb",
+          "2x 8gb",
+          "2x16gb",
+          "2x 16gb",
+          "2 x 8gb",
+          "2 x 16gb",
+          "4x16gb",
+          "32gb",
+          "64gb"
+        ],
+        "limit": 6
+      },
       "offers": [
         {
           "id": "memoria-ram-16gb-3200mhz-branc-kabum-my12ao062pt",

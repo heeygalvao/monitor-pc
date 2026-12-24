@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "gpu-pichau-my0ltp2lov1": {
@@ -28,8 +28,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "errorCount": 242,
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "errorCount": 243,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -44,8 +44,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "errorCount": 238,
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "errorCount": 239,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -74,8 +74,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
@@ -96,8 +96,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
@@ -118,8 +118,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "fonte-750-pichau-my11z7vkc4n": {
@@ -128,8 +128,8 @@
    "itemId": "fonte-750",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "errorCount": 142,
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "errorCount": 143,
    "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br",
    "available": true,
    "pix": 399.99,
@@ -153,8 +153,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "gpu-amazon-my120zyolxi": {
@@ -172,8 +172,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao062pt": {
@@ -194,8 +194,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao06oxk": {
@@ -216,8 +216,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-pichau-my12ao06poe": {
@@ -226,8 +226,8 @@
    "itemId": "memoria-ram-16gb-3200mhz-branc",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "errorCount": 136,
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "errorCount": 137,
    "title": "https://www.pichau.com.br/memoria-adata-xpg-spectrix-d35g-rgb-16gb-1x16gb-ddr4-3200mhz-c16-branco-ax4u320016g16a-swhd35g",
    "available": true,
    "pix": 1299.99,
@@ -254,8 +254,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "fonte-750-kabum-my12ml9po94": {
@@ -278,8 +278,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   },
   "fonte-750-kabum-my12n1e04k7": {
@@ -300,8 +300,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T15:00:34.639Z",
-   "lastOkAt": "2026-12-24T15:00:34.639Z",
+   "fetchedAt": "2026-12-24T15:05:21.010Z",
+   "lastOkAt": "2026-12-24T15:05:21.010Z",
    "errorCount": 0
   }
  },
@@ -335,7 +335,7 @@
      "url": "https://www.kabum.com.br/produto/990064"
     }
    ],
-   "similarAt": "2026-12-24T15:00:34.639Z",
+   "similarAt": "2026-12-24T15:05:21.010Z",
    "similarError": null
   },
   "kit-ryzen-7-5700x": {
@@ -430,15 +430,15 @@
      "url": "https://www.kabum.com.br/produto/512397"
     }
    ],
-   "similarAt": "2026-12-24T15:00:34.639Z",
+   "similarAt": "2026-12-24T15:05:21.010Z",
    "similarError": null
   }
  },
  "telegram": {
   "promobit": 32912,
   "pichauofertas": 56292,
-  "hardwareofertas": 66151,
-  "peperaiohardware": 130868
+  "hardwareofertas": 66152,
+  "peperaiohardware": 130869
  },
  "deals": [
   {
@@ -774,7 +774,7 @@
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/643301@1016.73": "2026-12-24T04:30:00.809Z"
  },
- "checkedAt": "2026-12-24T15:00:34.639Z",
- "hash": "2e3ec96580d267d6aeb8a0b279f95c9a4b771139",
- "lastCommitAt": "2026-12-24T15:00:34.639Z"
+ "checkedAt": "2026-12-24T15:05:21.010Z",
+ "hash": "22362c806229cf4bb0702fe2053598fa0f224240",
+ "lastCommitAt": "2026-12-24T15:05:21.010Z"
 }

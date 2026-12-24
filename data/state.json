@@ -18,25 +18,9 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "lastOkAt": "2026-12-24T04:35:20.990Z",
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "lastOkAt": "2026-12-24T04:37:40.069Z",
    "errorCount": 0
-  },
-  "ssd-pichau-sandisk-5100": {
-   "store": "pichau",
-   "url": "https://www.pichau.com.br/ssd-sandisk-optimus-5100-500-gb-m-2-2280-pcie-nvme-leitura-6600-mb-s-gravacao-5600-mb-s-sdsp51500gan-000e0",
-   "itemId": "ssd",
-   "ok": false,
-   "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "errorCount": 1756,
-   "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
-   "pix": 829.99,
-   "card": 976.46,
-   "available": true,
-   "source": "manual",
-   "manualAt": "2026-12-23T20:49:39.066Z",
-   "installments": null
   },
   "gpu-pichau-my0ltp2lov1": {
    "store": "pichau",
@@ -44,8 +28,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "errorCount": 112,
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "errorCount": 113,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -60,8 +44,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "errorCount": 108,
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "errorCount": 109,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -90,8 +74,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "lastOkAt": "2026-12-24T04:35:20.990Z",
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "lastOkAt": "2026-12-24T04:37:40.069Z",
    "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
@@ -112,8 +96,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "lastOkAt": "2026-12-24T04:35:20.990Z",
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "lastOkAt": "2026-12-24T04:37:40.069Z",
    "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
@@ -134,8 +118,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "lastOkAt": "2026-12-24T04:35:20.990Z",
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "lastOkAt": "2026-12-24T04:37:40.069Z",
    "errorCount": 0
   },
   "fonte-750-pichau-my11z7vkc4n": {
@@ -144,8 +128,8 @@
    "itemId": "fonte-750",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "errorCount": 12,
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "errorCount": 13,
    "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br"
   },
   "gpu-amazon-my120fmisu5": {
@@ -163,8 +147,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "lastOkAt": "2026-12-24T04:35:20.990Z",
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "lastOkAt": "2026-12-24T04:37:40.069Z",
    "errorCount": 0
   },
   "gpu-amazon-my120zyolxi": {
@@ -182,8 +166,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "lastOkAt": "2026-12-24T04:35:20.990Z",
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "lastOkAt": "2026-12-24T04:37:40.069Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao062pt": {
@@ -204,8 +188,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "lastOkAt": "2026-12-24T04:35:20.990Z",
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "lastOkAt": "2026-12-24T04:37:40.069Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao06oxk": {
@@ -226,8 +210,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "lastOkAt": "2026-12-24T04:35:20.990Z",
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "lastOkAt": "2026-12-24T04:37:40.069Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-pichau-my12ao06poe": {
@@ -236,8 +220,8 @@
    "itemId": "memoria-ram-16gb-3200mhz-branc",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "errorCount": 6,
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "errorCount": 7,
    "title": "https://www.pichau.com.br/memoria-adata-xpg-spectrix-d35g-rgb-16gb-1x16gb-ddr4-3200mhz-c16-branco-ax4u320016g16a-swhd35g"
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12dbcjhxz": {
@@ -258,8 +242,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:35:20.990Z",
-   "lastOkAt": "2026-12-24T04:35:20.990Z",
+   "fetchedAt": "2026-12-24T04:37:40.069Z",
+   "lastOkAt": "2026-12-24T04:37:40.069Z",
    "errorCount": 0
   }
  },
@@ -293,82 +277,8 @@
      "url": "https://www.kabum.com.br/produto/990064"
     }
    ],
-   "similarAt": "2026-12-24T04:35:20.990Z",
+   "similarAt": "2026-12-24T04:37:40.069Z",
    "similarError": null
-  },
-  "ssd": {
-   "best": {
-    "offerId": "ssd-pichau-sandisk-5100",
-    "store": "pichau",
-    "pix": 829.99,
-    "card": 976.46
-   },
-   "similar": [
-    {
-     "store": "kabum",
-     "title": "SSD Lexar Nm610 Pro 500gb, M.2 2280, PCie Gen3 X4, Nvme 1.4, Leitura Até 3300 Mb/s - Lnmn610p500g-rnnn",
-     "pix": 698,
-     "card": 698,
-     "url": "https://www.kabum.com.br/produto/1060997"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD M.2 PCie 3.0 Sandisk Plus 500gb, Nvme, Leitura 2400mb/s, Gravação 1500mb/s - Sdssda3n-500g-g26",
-     "pix": 717.21,
-     "card": 796.9,
-     "url": "https://www.kabum.com.br/produto/538417"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD Wd Green Sn3000, 500gb, M.2 Nvme, Leitura 5000mb/s E Gravação 4100mb/s, Wds500g4g0e",
-     "pix": 730.56,
-     "card": 936.61,
-     "url": "https://www.kabum.com.br/produto/934694"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD Kingston Nv3 500gb M.2 2280 Nvme Gen4, Rápido E Compacto Para Upgrade De PC Ou Notebook – Snv3s/500g",
-     "pix": 764.75,
-     "card": 805,
-     "url": "https://www.kabum.com.br/produto/1021927"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD 500gb Kingston Nv3, M.2 2280, PCie 4.0 Nvme, Leitura/gravação: 5000/3000 Mb/s, Snv3s/500g",
-     "pix": 784.38,
-     "card": 922.8,
-     "url": "https://www.kabum.com.br/produto/645681"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD Kingston Nv2 500GB, M.2 2280, NVME PCIE 4.0 X4, Leitura 3500MB/s E Gravação 2100MB/s, Preto - Snv2s/500g",
-     "pix": 794,
-     "card": 794,
-     "url": "https://www.kabum.com.br/produto/400945"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD M.2 500gb Evo 980 Nvme 2280",
-     "pix": 799.9,
-     "card": 799.9,
-     "url": "https://www.kabum.com.br/produto/1087219"
-    },
-    {
-     "store": "kabum",
-     "title": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 5000 MB/s, Gravação: 3000 MB/s, Azul - SNV3S/500G",
-     "pix": 799.99,
-     "card": 799.99,
-     "url": "https://www.kabum.com.br/produto/621161"
-    }
-   ],
-   "similarAt": "2026-12-24T04:35:20.990Z",
-   "similarError": null,
-   "lowestEver": {
-    "pix": 829.99,
-    "at": "2026-12-18T02:00:52.070Z",
-    "store": "pichau"
-   },
-   "targetAlerted": false
   },
   "kit-ryzen-7-5700x": {
    "best": {
@@ -430,7 +340,7 @@
      "url": "https://www.kabum.com.br/produto/698845"
     }
    ],
-   "similarAt": "2026-12-24T04:35:20.990Z",
+   "similarAt": "2026-12-24T04:37:40.069Z",
    "similarError": null
   }
  },
@@ -469,21 +379,6 @@
    "resolvedUrl": null,
    "offerId": null,
    "foundAt": "2026-12-23T17:25:23.026Z"
-  },
-  {
-   "itemId": "ssd",
-   "channel": "hardwareofertas",
-   "postUrl": "https://t.me/hardwareofertas/66096",
-   "date": "2026-12-23T15:47:20+00:00",
-   "title": "Deixe seu Comentário ou Dúvidas aqui",
-   "price": 348,
-   "card": null,
-   "coupon": "BDBR2",
-   "store": null,
-   "link": "https://s.click.aliexpress.com/e/_c3cdZR8W",
-   "resolvedUrl": null,
-   "offerId": null,
-   "foundAt": "2026-12-23T15:50:24.880Z"
   },
   {
    "itemId": "gpu",
@@ -561,21 +456,6 @@
    "foundAt": "2026-12-21T19:10:45.848Z"
   },
   {
-   "itemId": "ssd",
-   "channel": "pichauofertas",
-   "postUrl": "https://t.me/pichauofertas/56266",
-   "date": "2026-12-20T14:40:51+00:00",
-   "title": "SSD Mancer Alastore A3, 512GB, M.2 2280, PCIe NVMe, Leitura 3000MB/s, Gravação 2500MB/s",
-   "price": 689.99,
-   "card": 811.75,
-   "coupon": null,
-   "store": "pichau",
-   "link": "https://pruuu.me/4AXVnfc",
-   "resolvedUrl": "https://www.pichau.com.br/ssd-mancer-alastore-a3-512gb-m-2-2280-pcie-nvme-leitura-3000mb-s-gravac-o-2500mb-s-mcr-alta3-512",
-   "offerId": null,
-   "foundAt": "2026-12-20T14:45:21.135Z"
-  },
-  {
    "itemId": "gpu",
    "channel": "hardwareofertas",
    "postUrl": "https://t.me/hardwareofertas/65868",
@@ -634,21 +514,6 @@
    "resolvedUrl": null,
    "offerId": null,
    "foundAt": "2026-12-18T21:05:23.524Z"
-  },
-  {
-   "itemId": "ssd",
-   "channel": "hardwareofertas",
-   "postUrl": "https://t.me/hardwareofertas/65803",
-   "date": "2026-12-18T17:03:54+00:00",
-   "title": "Deixe seu Comentário ou Dúvidas aqui",
-   "price": 358,
-   "card": null,
-   "coupon": "SNBR07",
-   "store": null,
-   "link": "https://s.click.aliexpress.com/e/_c3ZKE05n",
-   "resolvedUrl": null,
-   "offerId": null,
-   "foundAt": "2026-12-18T17:05:21.867Z"
   },
   {
    "itemId": "gpu",
@@ -773,7 +638,7 @@
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/643301@1016.73": "2026-12-24T04:30:00.809Z"
  },
- "checkedAt": "2026-12-24T04:35:20.990Z",
- "hash": "eaac32e9ab5dcc51703a1fb6e07960e9c4a6404e",
- "lastCommitAt": "2026-12-24T04:35:20.990Z"
+ "checkedAt": "2026-12-24T04:37:40.069Z",
+ "hash": "55a1b4a61e739de3cacea81586d4c9f59c05a16f",
+ "lastCommitAt": "2026-12-24T04:37:40.069Z"
 }

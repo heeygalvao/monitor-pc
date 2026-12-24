@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "lastOkAt": "2026-12-24T04:24:10.404Z",
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "lastOkAt": "2026-12-24T04:26:56.504Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "errorCount": 1749,
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "errorCount": 1750,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -38,80 +38,14 @@
    "manualAt": "2026-12-23T20:49:39.066Z",
    "installments": null
   },
-  "ram-kabum-risemode-aura": {
-   "title": "Memória RAM Gamer Rise Mode Aura, ARGB, 8GB, 3200MHz, DDR4, CL19, Branco - RM-D4AW-8G-3200ARGB",
-   "pix": 650.91,
-   "card": 699.9,
-   "installments": {
-    "n": 10,
-    "value": 69.99
-   },
-   "available": true,
-   "seller": "GIGANTEC",
-   "coupon": null,
-   "image": "https://images6.kabum.com.br/produtos/fotos/sync_mirakl/909006/large/Mem-ria-RAM-Gamer-Rise-Mode-Aura-ARGB-8GB-3200MHz-DDR4-CL19-Branco-RM-D4AW-8G-3200ARGB_1787332118.jpg",
-   "store": "kabum",
-   "url": "https://www.kabum.com.br/produto/909006",
-   "itemId": "ram",
-   "ok": true,
-   "source": "auto",
-   "error": null,
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "lastOkAt": "2026-12-24T04:24:10.404Z",
-   "errorCount": 0
-  },
-  "ram-kabum-xpg-d35": {
-   "title": "Memória Gamer Xpg Gammix D35 8GB, DDR4, 3200Mhz, Branco - Ax4u32008g16a-swhd35",
-   "pix": 689.97,
-   "card": 741.9,
-   "installments": {
-    "n": 10,
-    "value": 74.19
-   },
-   "available": true,
-   "seller": "GIGANTEC",
-   "coupon": null,
-   "image": "https://images2.kabum.com.br/produtos/fotos/sync_mirakl/512392/large/Mem-ria-Gamer-Xpg-Gammix-D35-8GB-DDR4-3200Mhz-Branco-Ax4u32008g16a-swhd35_1796867613.jpg",
-   "store": "kabum",
-   "url": "https://www.kabum.com.br/produto/512392",
-   "itemId": "ram",
-   "ok": true,
-   "source": "auto",
-   "error": null,
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "lastOkAt": "2026-12-24T04:24:10.404Z",
-   "errorCount": 0
-  },
-  "ram-kabum-risemode-z": {
-   "title": "Memória RAM Rise Mode Z 8GB 3200MHz DDR4 CL19 Branco - RM-D4-8G-3200ZW",
-   "pix": 585.81,
-   "card": 629.9,
-   "installments": {
-    "n": 10,
-    "value": 62.99
-   },
-   "available": true,
-   "seller": "GIGANTEC",
-   "coupon": null,
-   "image": "https://images8.kabum.com.br/produtos/fotos/sync_mirakl/564708/large/Mem-ria-RAM-Rise-Mode-Z-8GB-3200MHz-DDR4-CL19-Branco-RM-D4-8G-3200ZW_1788271418.jpg",
-   "store": "kabum",
-   "url": "https://www.kabum.com.br/produto/564708",
-   "itemId": "ram",
-   "ok": true,
-   "source": "auto",
-   "error": null,
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "lastOkAt": "2026-12-24T04:24:10.404Z",
-   "errorCount": 0
-  },
   "gpu-pichau-my0ltp2lov1": {
    "store": "pichau",
    "url": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "errorCount": 105,
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "errorCount": 106,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -126,8 +60,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "errorCount": 101,
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "errorCount": 102,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -156,8 +90,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "lastOkAt": "2026-12-24T04:24:10.404Z",
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "lastOkAt": "2026-12-24T04:26:56.504Z",
    "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
@@ -178,8 +112,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "lastOkAt": "2026-12-24T04:24:10.404Z",
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "lastOkAt": "2026-12-24T04:26:56.504Z",
    "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
@@ -200,8 +134,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "lastOkAt": "2026-12-24T04:24:10.404Z",
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "lastOkAt": "2026-12-24T04:26:56.504Z",
    "errorCount": 0
   },
   "fonte-750-pichau-my11z7vkc4n": {
@@ -210,8 +144,8 @@
    "itemId": "fonte-750",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "errorCount": 5,
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "errorCount": 6,
    "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br"
   },
   "gpu-amazon-my120fmisu5": {
@@ -229,8 +163,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "lastOkAt": "2026-12-24T04:24:10.404Z",
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "lastOkAt": "2026-12-24T04:26:56.504Z",
    "errorCount": 0
   },
   "gpu-amazon-my120zyolxi": {
@@ -248,8 +182,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:24:10.404Z",
-   "lastOkAt": "2026-12-24T04:24:10.404Z",
+   "fetchedAt": "2026-12-24T04:26:56.504Z",
+   "lastOkAt": "2026-12-24T04:26:56.504Z",
    "errorCount": 0
   }
  },
@@ -283,7 +217,7 @@
      "url": "https://www.kabum.com.br/produto/990064"
     }
    ],
-   "similarAt": "2026-12-24T04:24:10.404Z",
+   "similarAt": "2026-12-24T04:26:56.504Z",
    "similarError": null
   },
   "ssd": {
@@ -351,7 +285,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-24T04:24:10.404Z",
+   "similarAt": "2026-12-24T04:26:56.504Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -359,66 +293,6 @@
     "store": "pichau"
    },
    "targetAlerted": false
-  },
-  "ram": {
-   "best": {
-    "offerId": "ram-kabum-risemode-z",
-    "store": "kabum",
-    "pix": 585.81,
-    "card": 629.9
-   },
-   "lowestEver": {
-    "pix": 585.81,
-    "at": "2026-12-18T01:59:39.565Z",
-    "store": "kabum"
-   },
-   "targetAlerted": false,
-   "similar": [
-    {
-     "store": "kabum",
-     "title": "Memória Macrovip Intel, 8GB, Ddr4, 3200mhz, Cl22, Preto, Mv32n22/8i",
-     "pix": 388.89,
-     "card": 441.92,
-     "url": "https://www.kabum.com.br/produto/1050725"
-    },
-    {
-     "store": "kabum",
-     "title": "Memória Ram Samsung 8GB Ddr4 3200mhz Sodimm1.2v M471a1k43db1",
-     "pix": 419,
-     "card": 419,
-     "url": "https://www.kabum.com.br/produto/942518"
-    },
-    {
-     "store": "kabum",
-     "title": "Memória Ram Keepdata 8GB Ddr4 3200mhz Dimm Desktop Para PC",
-     "pix": 427.41,
-     "card": 449.9,
-     "url": "https://www.kabum.com.br/produto/1058889"
-    },
-    {
-     "store": "kabum",
-     "title": "Memória  Hikvision 8GB 3200mhz DDR4 Preta",
-     "pix": 432.31,
-     "card": 554.24,
-     "url": "https://www.kabum.com.br/produto/587876"
-    },
-    {
-     "store": "kabum",
-     "title": "Memoria Kingston 8GB Ddr4 3200mhz Low Profile Kvr32n22s8l/8wp",
-     "pix": 448.73,
-     "card": 575.29,
-     "url": "https://www.kabum.com.br/produto/994702"
-    },
-    {
-     "store": "kabum",
-     "title": "Memória 8GB Kingston, Ddr4, 3200mhz, Cl22 - Kvr32n22s8/8",
-     "pix": 454,
-     "card": 454,
-     "url": "https://www.kabum.com.br/produto/1093440"
-    }
-   ],
-   "similarAt": "2026-12-24T04:24:10.404Z",
-   "similarError": null
   },
   "kit-ryzen-7-5700x": {
    "best": {
@@ -488,21 +362,6 @@
    "resolvedUrl": null,
    "offerId": null,
    "foundAt": "2026-12-23T15:50:24.880Z"
-  },
-  {
-   "itemId": "ram",
-   "channel": "hardwareofertas",
-   "postUrl": "https://t.me/hardwareofertas/66085",
-   "date": "2026-12-23T14:47:21+00:00",
-   "title": "Deixe seu Comentário ou Dúvidas aqui",
-   "price": 316,
-   "card": null,
-   "coupon": "BDBR2",
-   "store": null,
-   "link": "https://s.click.aliexpress.com/e/_c41BDvP4",
-   "resolvedUrl": null,
-   "offerId": null,
-   "foundAt": "2026-12-23T14:50:27.613Z"
   },
   {
    "itemId": "gpu",
@@ -580,21 +439,6 @@
    "foundAt": "2026-12-21T19:10:45.848Z"
   },
   {
-   "itemId": "ram",
-   "channel": "hardwareofertas",
-   "postUrl": "https://t.me/hardwareofertas/65942",
-   "date": "2026-12-21T16:36:10+00:00",
-   "title": "Memória RAM JUHOR DDR4 8GB 3200MHz CL16",
-   "price": 365,
-   "card": null,
-   "coupon": "BDBR2",
-   "store": null,
-   "link": "https://s.click.aliexpress.com/e/_c3r0KQLT",
-   "resolvedUrl": null,
-   "offerId": null,
-   "foundAt": "2026-12-21T16:40:27.560Z"
-  },
-  {
    "itemId": "ssd",
    "channel": "pichauofertas",
    "postUrl": "https://t.me/pichauofertas/56266",
@@ -623,21 +467,6 @@
    "resolvedUrl": "https://www.amazon.com.br/dp/B09729YMPT?tag=cmdias-20&linkCode=ogi&th=1&psc=1",
    "offerId": null,
    "foundAt": "2026-12-19T16:20:36.205Z"
-  },
-  {
-   "itemId": "ram",
-   "channel": "pichauofertas",
-   "postUrl": "https://t.me/pichauofertas/56247",
-   "date": "2026-12-19T15:21:37+00:00",
-   "title": "Memoria Team Group T-Force Vulcan Z, 8GB (1x8GB), DDR4, 3200MHz, C16, Cinza",
-   "price": 479.99,
-   "card": 564.69,
-   "coupon": null,
-   "store": "pichau",
-   "link": "https://pruuu.me/4ANnj5n",
-   "resolvedUrl": "https://www.pichau.com.br/memoria-team-group-t-force-vulcan-z-8gb-1x8gb-ddr4-3200mhz-c16-cinza-tlzgd48g3200hc16f01",
-   "offerId": null,
-   "foundAt": "2026-12-19T15:25:18.290Z"
   },
   {
    "itemId": "gpu",
@@ -698,36 +527,6 @@
    "resolvedUrl": null,
    "offerId": null,
    "foundAt": "2026-12-18T17:05:21.867Z"
-  },
-  {
-   "itemId": "ram",
-   "channel": "hardwareofertas",
-   "postUrl": "https://t.me/hardwareofertas/65787",
-   "date": "2026-12-18T14:20:58+00:00",
-   "title": "Memória DDR4 16GB (2x 8GB) / 3.200MHz Corsair Vengeance LPX CMK16GX4M2B3200C16 Preto",
-   "price": 338,
-   "card": null,
-   "coupon": null,
-   "store": "amazon",
-   "link": "https://www.amazon.com.br/dp/B0143UM4TC?tag=cmdias-20&linkCode=ogi&th=1&psc=1",
-   "resolvedUrl": "https://www.amazon.com.br/dp/B0143UM4TC?tag=cmdias-20&linkCode=ogi&th=1&psc=1",
-   "offerId": null,
-   "foundAt": "2026-12-18T14:25:20.044Z"
-  },
-  {
-   "itemId": "ram",
-   "channel": "promobit",
-   "postUrl": "https://t.me/ofertasdecomputador/32747",
-   "date": "2026-12-18T14:20:35+00:00",
-   "title": "Memória DDR4 16GB (2x 8GB) / 3.200MHz Corsair Vengeance LPX CMK16GX4M2B3200C16 Preto",
-   "price": 350,
-   "card": null,
-   "coupon": "HTTPS",
-   "store": "amazon",
-   "link": "https://link.amazon/B03mVhctf",
-   "resolvedUrl": "https://www.amazon.com.br/dp/B0143UM4TC?tag=nerd-ofertas-20&linkCode=ll1&language=pt-BR&ascsubtag=srctok-6c35b411d7c67a52&btn_type=ss&btn_ref=srctok-6c35b411d7c67a52",
-   "offerId": null,
-   "foundAt": "2026-12-18T14:25:20.044Z"
   },
   {
    "itemId": "gpu",
@@ -805,21 +604,6 @@
    "foundAt": "2026-12-18T02:19:19.472Z"
   },
   {
-   "itemId": "ram",
-   "channel": "hardwareofertas",
-   "postUrl": "https://t.me/hardwareofertas/65732",
-   "date": "2026-12-17T19:45:56+00:00",
-   "title": "Memória RAM JUHOR DDR4 8GB 3200MHz CL16 de Alto Desempenho para Desktop",
-   "price": 349,
-   "card": null,
-   "coupon": "SNBR07",
-   "store": null,
-   "link": "https://s.click.aliexpress.com/e/_c3KQ2PmH",
-   "resolvedUrl": null,
-   "offerId": null,
-   "foundAt": "2026-12-18T02:19:19.472Z"
-  },
-  {
    "itemId": "gpu",
    "channel": "promobit",
    "postUrl": "https://t.me/ofertasdecomputador/32705",
@@ -866,7 +650,7 @@
   "https://www.kabum.com.br/produto/632571@632.38": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z"
  },
- "checkedAt": "2026-12-24T04:24:10.404Z",
- "hash": "fa511d6820ed49bdd2c04b3df5bd5c834b974b8e",
- "lastCommitAt": "2026-12-24T04:24:10.404Z"
+ "checkedAt": "2026-12-24T04:26:56.504Z",
+ "hash": "967864e16d7b06c9fe812083b393593f1ef52f48",
+ "lastCommitAt": "2026-12-24T04:26:56.504Z"
 }

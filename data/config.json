@@ -117,7 +117,12 @@
       "offers": [
         {
           "id": "fonte-750-pichau-my11z7vkc4n",
-          "url": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br"
+          "url": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br",
+          "manual": {
+            "pix": 399.99,
+            "card": 470.58,
+            "at": "2026-12-24T04:37:47.157Z"
+          }
         }
       ]
     },

@@ -18,9 +18,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
    "lastOkAt": "2026-12-23T16:35:23.734Z",
-   "errorCount": 99
+   "errorCount": 100
   },
   "ssd-pichau-sandisk-5100": {
    "store": "pichau",
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
-   "errorCount": 1693,
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
+   "errorCount": 1694,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
-   "lastOkAt": "2026-12-24T00:10:23.062Z",
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
+   "lastOkAt": "2026-12-24T00:15:24.785Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
-   "lastOkAt": "2026-12-24T00:10:23.062Z",
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
+   "lastOkAt": "2026-12-24T00:15:24.785Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
-   "lastOkAt": "2026-12-24T00:10:23.062Z",
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
+   "lastOkAt": "2026-12-24T00:15:24.785Z",
    "errorCount": 0
   },
   "gpu-pichau-my0ltp2lov1": {
@@ -110,8 +110,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
-   "errorCount": 49,
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
+   "errorCount": 50,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -126,8 +126,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
-   "errorCount": 45,
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
+   "errorCount": 46,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -156,8 +156,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
-   "lastOkAt": "2026-12-24T00:10:23.062Z",
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
+   "lastOkAt": "2026-12-24T00:15:24.785Z",
    "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
@@ -178,8 +178,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
-   "lastOkAt": "2026-12-24T00:10:23.062Z",
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
+   "lastOkAt": "2026-12-24T00:15:24.785Z",
    "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
@@ -200,8 +200,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T00:10:23.062Z",
-   "lastOkAt": "2026-12-24T00:10:23.062Z",
+   "fetchedAt": "2026-12-24T00:15:24.785Z",
+   "lastOkAt": "2026-12-24T00:15:24.785Z",
    "errorCount": 0
   }
  },
@@ -263,7 +263,7 @@
      "url": "https://www.kabum.com.br/produto/1053808"
     }
    ],
-   "similarAt": "2026-12-24T00:10:23.062Z",
+   "similarAt": "2026-12-24T00:15:24.785Z",
    "similarError": null
   },
   "ssd": {
@@ -331,7 +331,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-24T00:10:23.062Z",
+   "similarAt": "2026-12-24T00:15:24.785Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -397,7 +397,7 @@
      "url": "https://www.kabum.com.br/produto/994702"
     }
    ],
-   "similarAt": "2026-12-24T00:10:23.062Z",
+   "similarAt": "2026-12-24T00:15:24.785Z",
    "similarError": null
   },
   "kit-ryzen-7-5700x": {
@@ -418,7 +418,7 @@
  "telegram": {
   "promobit": 32902,
   "pichauofertas": 56288,
-  "hardwareofertas": 66131
+  "hardwareofertas": 66132
  },
  "deals": [
   {
@@ -843,7 +843,7 @@
   "https://www.kabum.com.br/produto/632571@632.38": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z"
  },
- "checkedAt": "2026-12-24T00:10:23.062Z",
- "hash": "1432a693bae2c4e8ef84bc8dfc3e3178838032b6",
- "lastCommitAt": "2026-12-24T00:10:23.062Z"
+ "checkedAt": "2026-12-24T00:15:24.785Z",
+ "hash": "77c13de15c8358c4b994c05ed4f018a4f387611a",
+ "lastCommitAt": "2026-12-24T00:15:24.785Z"
 }

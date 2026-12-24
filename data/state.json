@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "lastOkAt": "2026-12-24T04:37:40.069Z",
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "lastOkAt": "2026-12-24T04:38:17.731Z",
    "errorCount": 0
   },
   "gpu-pichau-my0ltp2lov1": {
@@ -28,8 +28,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "errorCount": 113,
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "errorCount": 114,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -44,8 +44,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "errorCount": 109,
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "errorCount": 110,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -74,8 +74,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "lastOkAt": "2026-12-24T04:37:40.069Z",
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "lastOkAt": "2026-12-24T04:38:17.731Z",
    "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
@@ -96,8 +96,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "lastOkAt": "2026-12-24T04:37:40.069Z",
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "lastOkAt": "2026-12-24T04:38:17.731Z",
    "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
@@ -118,8 +118,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "lastOkAt": "2026-12-24T04:37:40.069Z",
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "lastOkAt": "2026-12-24T04:38:17.731Z",
    "errorCount": 0
   },
   "fonte-750-pichau-my11z7vkc4n": {
@@ -128,9 +128,15 @@
    "itemId": "fonte-750",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "errorCount": 13,
-   "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br"
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "errorCount": 14,
+   "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br",
+   "available": true,
+   "pix": 399.99,
+   "card": 470.58,
+   "source": "manual",
+   "manualAt": "2026-12-24T04:37:47.157Z",
+   "installments": null
   },
   "gpu-amazon-my120fmisu5": {
    "title": "Gigabyte Placa gráfica GeForce RTX 5060 EAGLE OC ICE 8G - 8GB GDDR7, 128 bits, PCI-E 5.0, 2550 MHz Core Clock, 3 x DisplayPort, 1 x HDMI, GV-N5060EAGLEOC ICE-8GD",
@@ -147,8 +153,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "lastOkAt": "2026-12-24T04:37:40.069Z",
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "lastOkAt": "2026-12-24T04:38:17.731Z",
    "errorCount": 0
   },
   "gpu-amazon-my120zyolxi": {
@@ -166,8 +172,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "lastOkAt": "2026-12-24T04:37:40.069Z",
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "lastOkAt": "2026-12-24T04:38:17.731Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao062pt": {
@@ -188,8 +194,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "lastOkAt": "2026-12-24T04:37:40.069Z",
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "lastOkAt": "2026-12-24T04:38:17.731Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao06oxk": {
@@ -210,8 +216,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "lastOkAt": "2026-12-24T04:37:40.069Z",
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "lastOkAt": "2026-12-24T04:38:17.731Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-pichau-my12ao06poe": {
@@ -220,8 +226,8 @@
    "itemId": "memoria-ram-16gb-3200mhz-branc",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "errorCount": 7,
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "errorCount": 8,
    "title": "https://www.pichau.com.br/memoria-adata-xpg-spectrix-d35g-rgb-16gb-1x16gb-ddr4-3200mhz-c16-branco-ax4u320016g16a-swhd35g"
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12dbcjhxz": {
@@ -242,8 +248,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:37:40.069Z",
-   "lastOkAt": "2026-12-24T04:37:40.069Z",
+   "fetchedAt": "2026-12-24T04:38:17.731Z",
+   "lastOkAt": "2026-12-24T04:38:17.731Z",
    "errorCount": 0
   }
  },
@@ -277,7 +283,7 @@
      "url": "https://www.kabum.com.br/produto/990064"
     }
    ],
-   "similarAt": "2026-12-24T04:37:40.069Z",
+   "similarAt": "2026-12-24T04:38:17.731Z",
    "similarError": null
   },
   "kit-ryzen-7-5700x": {
@@ -295,7 +301,18 @@
    "targetAlerted": false
   },
   "fonte-750": {
-   "best": null
+   "best": {
+    "offerId": "fonte-750-pichau-my11z7vkc4n",
+    "store": "pichau",
+    "pix": 399.99,
+    "card": 470.58
+   },
+   "lowestEver": {
+    "pix": 399.99,
+    "at": "2026-12-24T04:38:17.731Z",
+    "store": "pichau"
+   },
+   "targetAlerted": false
   },
   "memoria-ram-16gb-3200mhz-branc": {
    "best": {
@@ -338,9 +355,30 @@
      "pix": 1287.59,
      "card": 1430.66,
      "url": "https://www.kabum.com.br/produto/698845"
+    },
+    {
+     "store": "kabum",
+     "title": "Memoria Ram Hiksemi Future RGB White, Ddr4, 3200mhz, 16gb, Hsc416u32f4",
+     "pix": 1392.53,
+     "card": 1392.53,
+     "url": "https://www.kabum.com.br/produto/984741"
+    },
+    {
+     "store": "kabum",
+     "title": "Memoria Gamer PCyes Udimm 16gb Ddr4 3200mhz White Com RGB",
+     "pix": 1430.93,
+     "card": 1589.92,
+     "url": "https://www.kabum.com.br/produto/698844"
+    },
+    {
+     "store": "kabum",
+     "title": "Memória Gamer Xpg Spectrix D35g 16GB, RGB, DDR4, 3200 Mhz, Branco - Ax4u320016g16a-swhd35g",
+     "pix": 1595.2,
+     "card": 1595.2,
+     "url": "https://www.kabum.com.br/produto/512397"
     }
    ],
-   "similarAt": "2026-12-24T04:37:40.069Z",
+   "similarAt": "2026-12-24T04:38:17.731Z",
    "similarError": null
   }
  },
@@ -638,7 +676,7 @@
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/643301@1016.73": "2026-12-24T04:30:00.809Z"
  },
- "checkedAt": "2026-12-24T04:37:40.069Z",
- "hash": "55a1b4a61e739de3cacea81586d4c9f59c05a16f",
- "lastCommitAt": "2026-12-24T04:37:40.069Z"
+ "checkedAt": "2026-12-24T04:38:17.731Z",
+ "hash": "e7bcd5eddb3212a2f61812757fa66477d927c251",
+ "lastCommitAt": "2026-12-24T04:38:17.731Z"
 }

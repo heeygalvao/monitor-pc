@@ -189,6 +189,39 @@
           "url": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br"
         }
       ]
+    },
+    {
+      "id": "memoria-ram-16gb-3200mhz-branc",
+      "name": "Memoria ram 16gb 3200mhz branca",
+      "category": "Memória Ram",
+      "qty": 1,
+      "targetPix": null,
+      "keywords": [
+        {
+          "all": [
+            "memoria",
+            "ram",
+            "branca",
+            "16gb",
+            "3200mhz"
+          ]
+        }
+      ],
+      "similar": null,
+      "offers": [
+        {
+          "id": "memoria-ram-16gb-3200mhz-branc-kabum-my12ao062pt",
+          "url": "https://www.kabum.com.br/produto/580130/memoria-rise-mode-z-cl16-ddr4-3200mhz-com-dissipador-branco-rm-d4-16g-3200zw"
+        },
+        {
+          "id": "memoria-ram-16gb-3200mhz-branc-kabum-my12ao06oxk",
+          "url": "https://www.kabum.com.br/produto/909073/memoria-rise-mode-aura-16gb-3200mhz-ddr4-argb-rm-d4aw-16g-3200argb"
+        },
+        {
+          "id": "memoria-ram-16gb-3200mhz-branc-pichau-my12ao06poe",
+          "url": "https://www.pichau.com.br/memoria-adata-xpg-spectrix-d35g-rgb-16gb-1x16gb-ddr4-3200mhz-c16-branco-ax4u320016g16a-swhd35g"
+        }
+      ]
     }
   ]
 }

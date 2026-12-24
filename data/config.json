@@ -216,6 +216,16 @@
           "url": "https://www.kabum.com.br/produto/1059507/placa-mae-asus-tuf-gaming-b550m-plus-matx-ddr4-processador-amd-ryzen-7-5700x-water-cooler-mach1-logic-rgb-240mm"
         }
       ]
+    },
+    {
+      "id": "fonte-750",
+      "name": "Fonte 750",
+      "category": "fonte",
+      "qty": 1,
+      "targetPix": null,
+      "keywords": [],
+      "similar": null,
+      "offers": []
     }
   ]
 }

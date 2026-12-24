@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "lastOkAt": "2026-12-24T04:20:53.743Z",
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "lastOkAt": "2026-12-24T04:21:17.510Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "errorCount": 1745,
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "errorCount": 1746,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "lastOkAt": "2026-12-24T04:20:53.743Z",
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "lastOkAt": "2026-12-24T04:21:17.510Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "lastOkAt": "2026-12-24T04:20:53.743Z",
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "lastOkAt": "2026-12-24T04:21:17.510Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "lastOkAt": "2026-12-24T04:20:53.743Z",
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "lastOkAt": "2026-12-24T04:21:17.510Z",
    "errorCount": 0
   },
   "gpu-pichau-my0ltp2lov1": {
@@ -110,8 +110,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "errorCount": 101,
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "errorCount": 102,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -126,8 +126,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "errorCount": 97,
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "errorCount": 98,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -156,8 +156,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "lastOkAt": "2026-12-24T04:20:53.743Z",
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "lastOkAt": "2026-12-24T04:21:17.510Z",
    "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
@@ -178,8 +178,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "lastOkAt": "2026-12-24T04:20:53.743Z",
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "lastOkAt": "2026-12-24T04:21:17.510Z",
    "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
@@ -200,8 +200,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "lastOkAt": "2026-12-24T04:20:53.743Z",
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "lastOkAt": "2026-12-24T04:21:17.510Z",
    "errorCount": 0
   },
   "fonte-750-pichau-my11z7vkc4n": {
@@ -210,23 +210,42 @@
    "itemId": "fonte-750",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:20:53.743Z",
-   "errorCount": 1,
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "errorCount": 2,
    "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br"
+  },
+  "gpu-amazon-my120fmisu5": {
+   "title": "Gigabyte Placa gráfica GeForce RTX 5060 EAGLE OC ICE 8G - 8GB GDDR7, 128 bits, PCI-E 5.0, 2550 MHz Core Clock, 3 x DisplayPort, 1 x HDMI, GV-N5060EAGLEOC ICE-8GD",
+   "pix": 3699.99,
+   "card": 3699.99,
+   "installments": null,
+   "available": true,
+   "seller": null,
+   "coupon": null,
+   "image": "https://m.media-amazon.com/images/I/71HWoRXkLtL._AC_SL1500_.jpg",
+   "store": "amazon",
+   "url": "https://www.amazon.com.br/Gigabyte-Placa-gr%C3%A1fica-GeForce-EAGLE/dp/B0F6NP452Y/ref=sr_1_13?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3APNYPI4O9U38&dib=eyJ2IjoiMSJ9.-X9dqnuTSIFjlaMsR7N4grlpHfvt7e0QyM0hkodrrmjoaV4cFk6dlyw55HHyaa-IfGVai73INkbsHYoQzbcgNN3Qr5r8CkMQSZOLp0db7FgXTUku4RbMuqyGgzdvFvc-u3tYE7uTSFujcxP8FEP3fs_tcaFgS0jWURZxuLpzq67wOFyXYZiGOADetMJwBxJJAZ2R0PII0ia0bj5LqDDxw7chene_LCUiFwQlisubNUsYma5nUlPgSoaLxgJo6e--BZijLXXBVIqtioyAz0RZbxzMh40iRMZ8Rq1CiN7cqBY.S0DNU524KeSHZ4UeymsSFFizJTrPPwF0Tc52QJ3Eu94&dib_tag=se&keywords=5060&qid=1798086030&sprefix=5060%2Caps%2C196&sr=8-13&ufe=app_do%3Aamzn1.fos.38059ce3-943c-48af-9fc9-22d85542b02c",
+   "itemId": "gpu",
+   "ok": true,
+   "source": "auto",
+   "error": null,
+   "fetchedAt": "2026-12-24T04:21:17.510Z",
+   "lastOkAt": "2026-12-24T04:21:17.510Z",
+   "errorCount": 0
   }
  },
  "items": {
   "gpu": {
    "best": {
-    "offerId": "gpu-pichau-my0ltp2lov1",
-    "store": "pichau",
-    "pix": 3899.99,
-    "card": 4588.22
+    "offerId": "gpu-amazon-my120fmisu5",
+    "store": "amazon",
+    "pix": 3699.99,
+    "card": 3699.99
    },
    "lowestEver": {
-    "pix": 3899.99,
-    "at": "2026-12-23T20:49:27.158Z",
-    "store": "pichau"
+    "pix": 3699.99,
+    "at": "2026-12-24T04:21:17.510Z",
+    "store": "amazon"
    },
    "targetAlerted": false,
    "similar": [
@@ -273,7 +292,7 @@
      "url": "https://www.kabum.com.br/produto/1053808"
     }
    ],
-   "similarAt": "2026-12-24T04:20:53.743Z",
+   "similarAt": "2026-12-24T04:21:17.510Z",
    "similarError": null
   },
   "ssd": {
@@ -341,7 +360,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-24T04:20:53.743Z",
+   "similarAt": "2026-12-24T04:21:17.510Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -407,7 +426,7 @@
      "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-24T04:20:53.743Z",
+   "similarAt": "2026-12-24T04:21:17.510Z",
    "similarError": null
   },
   "kit-ryzen-7-5700x": {
@@ -856,7 +875,7 @@
   "https://www.kabum.com.br/produto/632571@632.38": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z"
  },
- "checkedAt": "2026-12-24T04:20:53.743Z",
- "hash": "86c80294cb652ad5502f073942d7bd1af1ef8775",
- "lastCommitAt": "2026-12-24T04:20:53.743Z"
+ "checkedAt": "2026-12-24T04:21:17.510Z",
+ "hash": "4c47be1b99ce2b9575aac3749956b57e11efd62f",
+ "lastCommitAt": "2026-12-24T04:21:17.510Z"
 }

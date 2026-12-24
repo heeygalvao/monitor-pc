@@ -205,7 +205,12 @@
         },
         {
           "id": "memoria-ram-16gb-3200mhz-branc-pichau-my12ao06poe",
-          "url": "https://www.pichau.com.br/memoria-adata-xpg-spectrix-d35g-rgb-16gb-1x16gb-ddr4-3200mhz-c16-branco-ax4u320016g16a-swhd35g"
+          "url": "https://www.pichau.com.br/memoria-adata-xpg-spectrix-d35g-rgb-16gb-1x16gb-ddr4-3200mhz-c16-branco-ax4u320016g16a-swhd35g",
+          "manual": {
+            "pix": 1299.99,
+            "card": 1529.4,
+            "at": "2026-12-24T04:49:53.227Z"
+          }
         },
         {
           "id": "memoria-ram-16gb-3200mhz-branc-kabum-my12dbcjhxz",

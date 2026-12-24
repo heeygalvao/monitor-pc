@@ -199,19 +199,37 @@ export async function scrapeOffer(url) {
 
 // ---------------- Busca de similares na KaBuM ----------------
 // similar = { query, include: [...], exclude: [...], anyOf: [...], menu: "Hardware/SSD", limit }
+// Se a query tiver "branca/branco/white", só entram produtos brancos (ex.: "rtx 5060 branca").
+const WHITE_WORD = /\b(branc[oa]s?|white)\b/;
+export function isWhite(title) {
+  const t = norm(title)
+    .replace(/80\s*(plus|\+)\s*white/g, ' ') // selo de eficiência de fonte, não é cor
+    .replace(/\bleds?\s+(branc[oa]s?|white)/g, ' '); // cor da luz, não da peça
+  // a Gigabyte não escreve "white": as linhas brancas dela são AERO e ICE
+  return WHITE_WORD.test(t) || /\bsnow\b/.test(t) || (t.includes('gigabyte') && /\b(aero|ice)\b/.test(t));
+}
+
 export async function kabumSearch(similar) {
-  const q = encodeURIComponent(similar.query);
-  const d = await fetchJson(`${KABUM_API}/catalog/v2/products?query=${q}&page_size=100&page_number=1`);
-  const inc = (similar.include || []).map(norm);
+  const white = WHITE_WORD.test(norm(similar.query));
+  const base = norm(similar.query).split(/\s+/).filter((w) => !WHITE_WORD.test(w)).join(' ');
+  // a busca da KaBuM devolve só 100 por vez: com cor, procura também pelo nome da cor
+  const queries = white ? [base, `${base} white`, `${base} branco`] : [similar.query];
+  const found = new Map();
+  for (const q of queries) {
+    const d = await fetchJson(`${KABUM_API}/catalog/v2/products?query=${encodeURIComponent(q)}&page_size=100&page_number=1`);
+    for (const x of d.data || []) if (!found.has(x.id)) found.set(x.id, x);
+  }
+  const inc = (similar.include || []).map(norm).filter((w) => !WHITE_WORD.test(w));
   const exc = (similar.exclude || []).map(norm);
   const any = (similar.anyOf || []).map(norm);
   const menu = similar.menu ? norm(similar.menu) : null;
-  return (d.data || [])
+  return [...found.values()]
     .map((x) => x.attributes && { id: x.id, ...x.attributes })
     .filter(Boolean)
     .filter((a) => a.available)
     .filter((a) => {
       const t = norm(a.title);
+      if (white && !isWhite(a.title)) return false;
       if (menu && !norm(a.menu).startsWith(menu)) return false;
       if (inc.some((w) => !t.includes(w))) return false;
       if (exc.some((w) => new RegExp(`\\b${w}\\b`).test(t))) return false;

@@ -58,7 +58,7 @@ externo grátis chama o painel a cada 5 min, e o painel manda o GitHub rodar o r
    - Use **Test run**: a resposta deve ser `{"ok":true}` ou `{"skipped":…}`. `401` = chave errada; `503` = falta `TICK_KEY`.
 
 ## Como usar o painel
-- **+ Nova peça**: nome, links (um por linha), palavras pra achar promoção no Telegram e termo de busca de similares.
+- **+ Nova peça**: nome, links (um por linha), palavras pra achar promoção no Telegram e termo de busca de similares (com "branca" ou "branco" no termo, só entram peças brancas).
 - **Colar link de outra loja**: adiciona a mesma peça em outra loja, pra comparar o carrinho por loja.
 - **+ monitorar** nos similares: passa a acompanhar aquele produto.
 - **✏️**: preço manual (pra quando a loja bloquear o robô).

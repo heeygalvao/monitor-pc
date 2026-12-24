@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "lastOkAt": "2026-12-24T04:22:58.539Z",
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "lastOkAt": "2026-12-24T04:24:10.404Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "errorCount": 1748,
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "errorCount": 1749,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -56,8 +56,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "lastOkAt": "2026-12-24T04:22:58.539Z",
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "lastOkAt": "2026-12-24T04:24:10.404Z",
    "errorCount": 0
   },
   "ram-kabum-xpg-d35": {
@@ -78,8 +78,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "lastOkAt": "2026-12-24T04:22:58.539Z",
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "lastOkAt": "2026-12-24T04:24:10.404Z",
    "errorCount": 0
   },
   "ram-kabum-risemode-z": {
@@ -100,8 +100,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "lastOkAt": "2026-12-24T04:22:58.539Z",
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "lastOkAt": "2026-12-24T04:24:10.404Z",
    "errorCount": 0
   },
   "gpu-pichau-my0ltp2lov1": {
@@ -110,8 +110,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "errorCount": 104,
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "errorCount": 105,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -126,8 +126,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "errorCount": 100,
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "errorCount": 101,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -156,8 +156,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "lastOkAt": "2026-12-24T04:22:58.539Z",
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "lastOkAt": "2026-12-24T04:24:10.404Z",
    "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
@@ -178,8 +178,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "lastOkAt": "2026-12-24T04:22:58.539Z",
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "lastOkAt": "2026-12-24T04:24:10.404Z",
    "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
@@ -200,8 +200,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "lastOkAt": "2026-12-24T04:22:58.539Z",
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "lastOkAt": "2026-12-24T04:24:10.404Z",
    "errorCount": 0
   },
   "fonte-750-pichau-my11z7vkc4n": {
@@ -210,8 +210,8 @@
    "itemId": "fonte-750",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "errorCount": 4,
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "errorCount": 5,
    "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br"
   },
   "gpu-amazon-my120fmisu5": {
@@ -229,8 +229,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "lastOkAt": "2026-12-24T04:22:58.539Z",
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "lastOkAt": "2026-12-24T04:24:10.404Z",
    "errorCount": 0
   },
   "gpu-amazon-my120zyolxi": {
@@ -248,8 +248,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:22:58.539Z",
-   "lastOkAt": "2026-12-24T04:22:58.539Z",
+   "fetchedAt": "2026-12-24T04:24:10.404Z",
+   "lastOkAt": "2026-12-24T04:24:10.404Z",
    "errorCount": 0
   }
  },
@@ -270,48 +270,20 @@
    "similar": [
     {
      "store": "kabum",
-     "title": "Placa De Video Gigabyte Geforce RTX 5060 Windforce Oc Max 8GB Gddr7 128 Bits - Gv-n5060wf2max Oc-8gd",
-     "pix": 3476.05,
-     "card": 3659,
-     "url": "https://www.kabum.com.br/produto/986001"
+     "title": "Placa de Vídeo ASUS Dual RTX 5060 White OC Edition NVIDIA GeForce, 8GB, GDDR7 - 90YV0N15-M0AA00",
+     "pix": 4999.99,
+     "card": 5555.54,
+     "url": "https://www.kabum.com.br/produto/1096226"
     },
     {
      "store": "kabum",
-     "title": "Placa De Video Palit Geforce RTX 5060 Dual 8GB Gddr7 128bits Ne75060019p1-gb2063d",
-     "pix": 3679,
-     "card": 3679,
-     "url": "https://www.kabum.com.br/produto/934697"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - ZT-B50600H-10A",
-     "pix": 3699.99,
-     "card": 4352.93,
-     "url": "https://www.kabum.com.br/produto/1078272"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Video Inno3D RTX 5060 Twin X2 NVIDIA Geforce, 8GB, 128bits, 2497MHz, FP4 e DLSS 4, Ray Tracing - N50602-08D7-195071N",
-     "pix": 3899.99,
-     "card": 4588.22,
-     "url": "https://www.kabum.com.br/produto/777056"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA GeForce, 8GB, GDDR7, 128-bit - 912-V537-038",
-     "pix": 3999.99,
-     "card": 3999.99,
-     "url": "https://www.kabum.com.br/produto/1000741"
-    },
-    {
-     "store": "kabum",
-     "title": "Placa de Vídeo Gigabyte RTX 5060 WINDFORCE MAX OC V2 8GB NVIDIA GeForce, 8GB GDDR7, 128bit,  DLSS, Ray Tracing - GV-N5060WF2MAX OCV2-8GD",
-     "pix": 3999.99,
-     "card": 4705.87,
-     "url": "https://www.kabum.com.br/produto/1053808"
+     "title": "Placa De Vídeo Msi Nvidia Geforce RTX 5060 Ventus 2x Oc White, 8GB, Gddr7, Dlss, Ray Tracing, 912-v537-018",
+     "pix": 5219.99,
+     "card": 5219.99,
+     "url": "https://www.kabum.com.br/produto/990064"
     }
    ],
-   "similarAt": "2026-12-24T04:22:58.539Z",
+   "similarAt": "2026-12-24T04:24:10.404Z",
    "similarError": null
   },
   "ssd": {
@@ -379,7 +351,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-24T04:22:58.539Z",
+   "similarAt": "2026-12-24T04:24:10.404Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -445,7 +417,7 @@
      "url": "https://www.kabum.com.br/produto/1093440"
     }
    ],
-   "similarAt": "2026-12-24T04:22:58.539Z",
+   "similarAt": "2026-12-24T04:24:10.404Z",
    "similarError": null
   },
   "kit-ryzen-7-5700x": {
@@ -894,7 +866,7 @@
   "https://www.kabum.com.br/produto/632571@632.38": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z"
  },
- "checkedAt": "2026-12-24T04:22:58.539Z",
- "hash": "ca9b41b63867adcf07bab86df3d5806ab83a3ef9",
- "lastCommitAt": "2026-12-24T04:22:58.539Z"
+ "checkedAt": "2026-12-24T04:24:10.404Z",
+ "hash": "fa511d6820ed49bdd2c04b3df5bd5c834b974b8e",
+ "lastCommitAt": "2026-12-24T04:24:10.404Z"
 }

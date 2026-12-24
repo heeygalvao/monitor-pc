@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "lastOkAt": "2026-12-24T04:29:05.219Z",
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "lastOkAt": "2026-12-24T04:30:00.809Z",
    "errorCount": 0
   },
   "ssd-pichau-sandisk-5100": {
@@ -28,8 +28,8 @@
    "itemId": "ssd",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "errorCount": 1751,
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "errorCount": 1752,
    "title": "SSD Sandisk Optimus 5100, 500 GB, M.2 2280, PCIe NVMe",
    "pix": 829.99,
    "card": 976.46,
@@ -44,8 +44,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "errorCount": 107,
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "errorCount": 108,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -60,8 +60,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "errorCount": 103,
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "errorCount": 104,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1859.99,
@@ -90,8 +90,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "lastOkAt": "2026-12-24T04:29:05.219Z",
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "lastOkAt": "2026-12-24T04:30:00.809Z",
    "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
@@ -112,8 +112,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "lastOkAt": "2026-12-24T04:29:05.219Z",
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "lastOkAt": "2026-12-24T04:30:00.809Z",
    "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
@@ -134,8 +134,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "lastOkAt": "2026-12-24T04:29:05.219Z",
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "lastOkAt": "2026-12-24T04:30:00.809Z",
    "errorCount": 0
   },
   "fonte-750-pichau-my11z7vkc4n": {
@@ -144,8 +144,8 @@
    "itemId": "fonte-750",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "errorCount": 7,
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "errorCount": 8,
    "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br"
   },
   "gpu-amazon-my120fmisu5": {
@@ -163,8 +163,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "lastOkAt": "2026-12-24T04:29:05.219Z",
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "lastOkAt": "2026-12-24T04:30:00.809Z",
    "errorCount": 0
   },
   "gpu-amazon-my120zyolxi": {
@@ -182,8 +182,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "lastOkAt": "2026-12-24T04:29:05.219Z",
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "lastOkAt": "2026-12-24T04:30:00.809Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao062pt": {
@@ -204,8 +204,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "lastOkAt": "2026-12-24T04:29:05.219Z",
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "lastOkAt": "2026-12-24T04:30:00.809Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao06oxk": {
@@ -226,8 +226,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "lastOkAt": "2026-12-24T04:29:05.219Z",
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "lastOkAt": "2026-12-24T04:30:00.809Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-pichau-my12ao06poe": {
@@ -236,8 +236,8 @@
    "itemId": "memoria-ram-16gb-3200mhz-branc",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-24T04:29:05.219Z",
-   "errorCount": 1,
+   "fetchedAt": "2026-12-24T04:30:00.809Z",
+   "errorCount": 2,
    "title": "https://www.pichau.com.br/memoria-adata-xpg-spectrix-d35g-rgb-16gb-1x16gb-ddr4-3200mhz-c16-branco-ax4u320016g16a-swhd35g"
   }
  },
@@ -271,7 +271,7 @@
      "url": "https://www.kabum.com.br/produto/990064"
     }
    ],
-   "similarAt": "2026-12-24T04:29:05.219Z",
+   "similarAt": "2026-12-24T04:30:00.809Z",
    "similarError": null
   },
   "ssd": {
@@ -339,7 +339,7 @@
      "url": "https://www.kabum.com.br/produto/621161"
     }
    ],
-   "similarAt": "2026-12-24T04:29:05.219Z",
+   "similarAt": "2026-12-24T04:30:00.809Z",
    "similarError": null,
    "lowestEver": {
     "pix": 829.99,
@@ -377,7 +377,46 @@
     "at": "2026-12-24T04:29:05.219Z",
     "store": "kabum"
    },
-   "targetAlerted": false
+   "targetAlerted": false,
+   "similar": [
+    {
+     "store": "kabum",
+     "title": "Memória Ddr4 Hiksemi Armor U10, 16gb, 3200mhz, Branco",
+     "pix": 1016.73,
+     "card": 1303.5,
+     "url": "https://www.kabum.com.br/produto/643301"
+    },
+    {
+     "store": "kabum",
+     "title": "Memória 16gb Ddr4 3200mhz Redragon - Cl16 - Branco - Gm-712",
+     "pix": 1105.53,
+     "card": 1417.35,
+     "url": "https://www.kabum.com.br/produto/729807"
+    },
+    {
+     "store": "kabum",
+     "title": "Memória Gamer Xpg Gammix D35 16GB, DDR4, 3200 Mhz, Branco - Ax4u320016g16a-swhd35",
+     "pix": 1174.84,
+     "card": 1506.2,
+     "url": "https://www.kabum.com.br/produto/512396"
+    },
+    {
+     "store": "kabum",
+     "title": "Memória RAM PCYes RGB, 16GB, 3200MHz, DDR4, CL16, UDIMM, Branco - PM163200D4WR",
+     "pix": 1199.99,
+     "card": 1333.32,
+     "url": "https://www.kabum.com.br/produto/1078536"
+    },
+    {
+     "store": "kabum",
+     "title": "Memoria Gamer PCyes Udimm 16gb Ddr4 3200mhz White",
+     "pix": 1287.59,
+     "card": 1430.66,
+     "url": "https://www.kabum.com.br/produto/698845"
+    }
+   ],
+   "similarAt": "2026-12-24T04:30:00.809Z",
+   "similarError": null
   }
  },
  "telegram": {
@@ -716,9 +755,10 @@
   "https://www.kabum.com.br/produto/1060997@698": "2026-12-23T17:10:25.338Z",
   "https://www.kabum.com.br/produto/575477@564.59": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/632571@632.38": "2026-12-23T20:10:30.740Z",
-  "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z"
+  "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z",
+  "https://www.kabum.com.br/produto/643301@1016.73": "2026-12-24T04:30:00.809Z"
  },
- "checkedAt": "2026-12-24T04:29:05.219Z",
- "hash": "f574643acbc93e36ff5dbc39e2feac9bdaae2a25",
- "lastCommitAt": "2026-12-24T04:29:05.219Z"
+ "checkedAt": "2026-12-24T04:30:00.809Z",
+ "hash": "294414745db745f2c42cea515a0b3e73532f1ebb",
+ "lastCommitAt": "2026-12-24T04:30:00.809Z"
 }

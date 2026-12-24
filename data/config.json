@@ -142,56 +142,6 @@
       ]
     },
     {
-      "id": "ram",
-      "name": "Memória RAM DDR4 8GB 3200MHz",
-      "category": "RAM",
-      "qty": 1,
-      "targetPix": null,
-      "keywords": [
-        {
-          "all": [
-            "ddr4",
-            "8gb",
-            "3200"
-          ],
-          "none": [
-            "notebook",
-            "sodimm"
-          ]
-        }
-      ],
-      "similar": {
-        "query": "memoria ddr4 8gb 3200mhz",
-        "menu": "Hardware/Memória RAM",
-        "include": [
-          "8gb",
-          "3200"
-        ],
-        "exclude": [
-          "notebook",
-          "sodimm",
-          "kit",
-          "16gb",
-          "2x8gb"
-        ],
-        "limit": 6
-      },
-      "offers": [
-        {
-          "id": "ram-kabum-risemode-aura",
-          "url": "https://www.kabum.com.br/produto/909006"
-        },
-        {
-          "id": "ram-kabum-xpg-d35",
-          "url": "https://www.kabum.com.br/produto/512392"
-        },
-        {
-          "id": "ram-kabum-risemode-z",
-          "url": "https://www.kabum.com.br/produto/564708"
-        }
-      ]
-    },
-    {
       "id": "kit-ryzen-7-5700x",
       "name": "Kit Ryzen 7 5700x",
       "category": "Processador",

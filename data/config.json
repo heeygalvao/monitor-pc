@@ -167,18 +167,18 @@
         "exclude": [
           "notebook",
           "sodimm",
-          "kit",
+          "8gb",
+          "2x8",
           "2x8gb",
-          "2x 8gb",
-          "2x16gb",
-          "2x 16gb",
-          "2 x 8gb",
-          "2 x 16gb",
+          "4x8gb",
           "4x16gb",
-          "32gb",
           "64gb"
         ],
-        "limit": 6
+        "limit": 12,
+        "kits": true,
+        "also": [
+          "kit memoria 2x16gb ddr4 3200mhz branco"
+        ]
       },
       "offers": [
         {

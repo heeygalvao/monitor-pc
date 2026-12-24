@@ -197,13 +197,13 @@ for (const item of config.items || []) {
       is.similar = found;
       is.similarAt = nowIso;
       is.similarError = null;
-      const cheaper = found.filter((s) => is.best && s.pix <= is.best.pix * dropFactor);
+      const cheaper = found.filter((s) => is.best && s.pix / (s.units || 1) <= is.best.pix * dropFactor);
       for (const s of cheaper.slice(0, 2)) {
         const key = `${s.url}@${s.pix}`;
         if (state.seenSimilar[key]) continue;
         state.seenSimilar[key] = nowIso;
         if (!firstRun)
-          alerts.push(`🔎 <b>Similar mais barato</b> para ${esc(item.name)}\n${esc(s.title)}\n💸 Pix: <b>${brl(s.pix)}</b> · 💳 ${brl(s.card)} (KaBuM!)\nAtual melhor: ${brl(is.best.pix)}\n${s.url}`);
+          alerts.push(`🔎 <b>Similar mais barato</b> para ${esc(item.name)}\n${esc(s.title)}\n💸 Pix: <b>${brl(s.pix)}</b> · 💳 ${brl(s.card)} (KaBuM!)${s.units ? `\n📦 Kit com ${s.units}: <b>${brl(s.pix / s.units)}</b> cada` : ''}\nAtual melhor: ${brl(is.best.pix)}\n${s.url}`);
       }
     } catch (e) {
       is.similarError = e.message;

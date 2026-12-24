@@ -440,10 +440,10 @@ function renderItem(it) {
       <button class="small" data-act="addlink" data-item="${esc(it.id)}">+ Adicionar link</button>
       <button class="small ghost" data-act="rmitem" data-item="${esc(it.id)}" title="Remover peça">🗑 peça</button>
     </div>
-    ${is.similar?.length ? `<details><summary>🔎 ${is.similar.length} similares na KaBuM${best ? ` · ${is.similar.filter((s) => s.pix < best.pix).length} mais baratos que o seu melhor` : ''} <span class="muted">(${ago(is.similarAt)})</span></summary>
+    ${is.similar?.length ? `<details><summary>🔎 ${is.similar.length} similares na KaBuM${best ? ` · ${is.similar.filter((s) => s.pix / (s.units || 1) < best.pix).length} mais baratos que o seu melhor` : ''} <span class="muted">(${ago(is.similarAt)})</span></summary>
       <table style="margin-top:6px"><tbody>${is.similar.map((s) => `<tr>
         <td class="title-cell"><a href="${esc(s.url)}" target="_blank" rel="noopener"><span class="t">${esc(s.title)}</span></a></td>
-        <td class="num"><b style="color:${best && s.pix < best.pix ? 'var(--green)' : 'inherit'}">${brl(s.pix)}</b></td><td class="num muted">${brl(s.card)}</td>
+        <td class="num"><b style="color:${best && s.pix / (s.units || 1) < best.pix ? 'var(--green)' : 'inherit'}">${brl(s.pix)}</b>${s.units ? `<div class="muted" style="font-size:12px">${brl(s.pix / s.units)} cada (kit com ${s.units})</div>` : ''}</td><td class="num muted">${brl(s.card)}</td>
         <td><button class="small" data-act="track" data-item="${esc(it.id)}" data-url="${esc(s.url)}" data-title="${esc(s.title)}">+ monitorar</button></td></tr>`).join('')}</tbody></table></details>` : ''}
   </article>`;
 }

@@ -209,11 +209,16 @@ export function isWhite(title) {
   return WHITE_WORD.test(t) || /\bsnow\b/.test(t) || (t.includes('gigabyte') && /\b(aero|ice)\b/.test(t));
 }
 
+/** quantas peças vêm no anúncio: "2x16GB" / "2 x 16 GB" = 2 */
+export const kitUnits = (title) => +(norm(title).match(/\b([2-4])\s*x\s*\d+\s*gb/)?.[1] || 1);
+
+// similar.also = buscas extras; similar.kits = compara kits pelo preço de cada peça (campo units)
 export async function kabumSearch(similar) {
   const white = WHITE_WORD.test(norm(similar.query));
   const base = norm(similar.query).split(/\s+/).filter((w) => !WHITE_WORD.test(w)).join(' ');
   // a busca da KaBuM devolve só 100 por vez: com cor, procura também pelo nome da cor
   const queries = white ? [base, `${base} white`, `${base} branco`] : [similar.query];
+  queries.push(...(similar.also || []));
   const found = new Map();
   for (const q of queries) {
     const d = await fetchJson(`${KABUM_API}/catalog/v2/products?query=${encodeURIComponent(q)}&page_size=100&page_number=1`);
@@ -245,8 +250,9 @@ export async function kabumSearch(similar) {
         pix,
         card,
         url: `https://www.kabum.com.br/produto/${a.id}`,
+        ...(similar.kits && kitUnits(a.title) > 1 ? { units: kitUnits(a.title) } : {}),
       };
     })
-    .sort((a, b) => a.pix - b.pix)
+    .sort((a, b) => a.pix / (a.units || 1) - b.pix / (b.units || 1))
     .slice(0, similar.limit || 8);
 }

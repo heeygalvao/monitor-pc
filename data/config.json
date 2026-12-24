@@ -3,7 +3,8 @@
     "telegramChannels": [
       "promobit",
       "pichauofertas",
-      "hardwareofertas"
+      "hardwareofertas",
+      "peperaiohardware"
     ],
     "minDropPercent": 2,
     "alertOnPromoPosts": true

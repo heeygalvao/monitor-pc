@@ -18,8 +18,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   },
   "gpu-pichau-my0ltp2lov1": {
@@ -28,8 +28,8 @@
    "itemId": "gpu",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "errorCount": 1635,
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "errorCount": 1636,
    "title": "https://www.pichau.com.br/placa-de-video-msi-geforce-rtx-5060-ventus-2x-oc-white-8gb-gddr7-128-bit-g5060-8v2cw-nac",
    "available": true,
    "pix": 3899.99,
@@ -44,8 +44,8 @@
    "itemId": "kit-ryzen-7-5700x",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "errorCount": 1631,
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "errorCount": 1632,
    "title": "https://www.pichau.com.br/pichau-kit-upgrade-amd-ryzen-7-5700x-b550m-ddr4-59241",
    "available": true,
    "pix": 1499.98,
@@ -74,8 +74,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   },
   "gpu-kabum-my0m0bf1s0j": {
@@ -96,8 +96,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   },
   "kit-ryzen-7-5700x-kabum-my0m144sh3i": {
@@ -118,8 +118,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   },
   "fonte-750-pichau-my11z7vkc4n": {
@@ -128,8 +128,8 @@
    "itemId": "fonte-750",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "errorCount": 1535,
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "errorCount": 1536,
    "title": "https://www.pichau.com.br/fonte-corsair-cx750-750w-80-plus-bronze-preto-cp-9020279-br",
    "available": true,
    "pix": 399.99,
@@ -153,9 +153,9 @@
    "ok": false,
    "source": "auto",
    "error": "preço não encontrado (produto sem oferta ativa?)",
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
    "lastOkAt": "2026-12-29T03:55:19.629Z",
-   "errorCount": 79
+   "errorCount": 80
   },
   "gpu-amazon-my120zyolxi": {
    "title": "MSI Placa gráfica NVIDIA GeForce RTX 5060 8G Ventus 2X OC branca GDDR7 de 128 bits, frequência de aumento de até 2535MHz, PCIe Gen 5, DLSS 4, DP 2.1 x 3, HDMI 2.1 x 1, SFF Ready",
@@ -175,8 +175,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao062pt": {
@@ -197,8 +197,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-kabum-my12ao06oxk": {
@@ -219,8 +219,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   },
   "memoria-ram-16gb-3200mhz-branc-pichau-my12ao06poe": {
@@ -229,8 +229,8 @@
    "itemId": "memoria-ram-16gb-3200mhz-branc",
    "ok": false,
    "error": "Pichau bloqueou o robô (403) — use ✏️ preço manual",
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "errorCount": 1529,
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "errorCount": 1530,
    "title": "https://www.pichau.com.br/memoria-adata-xpg-spectrix-d35g-rgb-16gb-1x16gb-ddr4-3200mhz-c16-branco-ax4u320016g16a-swhd35g",
    "available": true,
    "pix": 1299.99,
@@ -257,8 +257,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   },
   "fonte-750-kabum-my12ml9po94": {
@@ -279,8 +279,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   },
   "fonte-750-kabum-my12n1e04k7": {
@@ -301,8 +301,8 @@
    "ok": true,
    "source": "auto",
    "error": null,
-   "fetchedAt": "2026-12-29T12:30:31.747Z",
-   "lastOkAt": "2026-12-29T12:30:31.747Z",
+   "fetchedAt": "2026-12-29T12:35:24.219Z",
+   "lastOkAt": "2026-12-29T12:35:24.219Z",
    "errorCount": 0
   }
  },
@@ -336,7 +336,7 @@
      "url": "https://www.kabum.com.br/produto/990064"
     }
    ],
-   "similarAt": "2026-12-29T12:30:31.747Z",
+   "similarAt": "2026-12-29T12:35:24.219Z",
    "similarError": null
   },
   "kit-ryzen-7-5700x": {
@@ -424,7 +424,7 @@
      "url": "https://www.kabum.com.br/produto/512397"
     }
    ],
-   "similarAt": "2026-12-29T12:30:31.747Z",
+   "similarAt": "2026-12-29T12:35:24.219Z",
    "similarError": null
   }
  },
@@ -432,9 +432,24 @@
   "promobit": 32943,
   "pichauofertas": 56327,
   "hardwareofertas": 66248,
-  "peperaiohardware": 130986
+  "peperaiohardware": 130987
  },
  "deals": [
+  {
+   "itemId": "gpu",
+   "channel": "peperaiohardware",
+   "postUrl": "https://t.me/peperaiohardware/130987",
+   "date": "2026-12-29T12:32:56+00:00",
+   "title": "Placa de Video MSI RTX 5060 Shadow 2X OC, 8GB, GDDR7-912-V537-037 | 8GB GDDR7 (28Gbps/128-bit), PCIe 5.0 - HDMI 2.1b, 3 x DisplayPort 2.1b",
+   "price": 3519,
+   "card": null,
+   "coupon": null,
+   "store": "amazon",
+   "link": "https://www.amazon.com.br/dp/B09729YMPT?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+   "resolvedUrl": "https://www.amazon.com.br/dp/B09729YMPT?tag=aceleratag-20&linkCode=ogi&language=pt-BR&th=1",
+   "offerId": null,
+   "foundAt": "2026-12-29T12:35:24.219Z"
+  },
   {
    "itemId": "gpu",
    "channel": "peperaiohardware",
@@ -1068,7 +1083,7 @@
   "https://www.kabum.com.br/produto/1093440@313.1": "2026-12-23T20:10:30.740Z",
   "https://www.kabum.com.br/produto/643301@1016.73": "2026-12-24T04:30:00.809Z"
  },
- "checkedAt": "2026-12-29T12:30:31.747Z",
- "hash": "a8232eec8068fa3018844b716f60818d6d75e962",
- "lastCommitAt": "2026-12-29T12:30:31.747Z"
+ "checkedAt": "2026-12-29T12:35:24.219Z",
+ "hash": "34c58e48c1087c50a344e22a511c1673b9fac15d",
+ "lastCommitAt": "2026-12-29T12:35:24.219Z"
 }
